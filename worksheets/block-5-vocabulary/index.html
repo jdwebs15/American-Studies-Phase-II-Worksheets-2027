@@ -1,152 +1,56 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>American Studies Phase II</title><link rel="stylesheet" href="styles.css"></head><body><main>
-<header><p class="eyebrow">AMERICAN STUDIES • PHASE II</p><h1 id="pageTitle">Assignment</h1><p id="pageDescription"></p><div class="rule"><strong>How this assignment is scored:</strong> <span id="scoringText"></span></div></header>
-<section class="panel" id="studentPanel"><h2>Student information</h2><div class="form"><label>Full name<input id="studentName" autocomplete="name"></label><label>Class period<select id="period"><option value="">Choose</option><option>Period 1</option><option>Period 2</option><option>Period 3</option><option>Period 4</option><option>Period 5</option><option>Period 6</option><option>Period 7</option><option>Period 8</option></select></label><label>School email<input id="email" type="email" autocomplete="email"></label></div><div class="actions"><button id="startBtn">Start / Continue</button><button id="loadBtn" class="secondary">Load previous work</button><button id="saveBtn" class="secondary">Save progress</button><button id="resetBtn" class="danger">Reset assignment</button></div><p id="saveStatus" class="status"></p></section>
-<section class="panel practice"><strong>Practice focus:</strong> <span id="practiceText"></span></section>
-<section id="workspace" class="hidden"><div class="stats"><div><span>Mastered</span><strong id="progressStat">0 / 0</strong></div><div><span id="scoreLabel">Accuracy</span><strong id="scoreStat">100%</strong></div><div><span>Active time</span><strong id="runtimeStat">0:00</strong></div></div><article id="questionCard" class="question"></article></section>
-<section id="completion" class="panel completion hidden"><p class="eyebrow">MASTERY TICKET</p><h2>Assignment mastered</h2><p id="completionSummary"></p><button id="submitBtn">Submit mastery ticket</button><p id="submitStatus" class="status"></p></section>
-</main><script id="assignment-data" type="application/json">{
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>American Studies Phase II</title><link rel="stylesheet" href="../../shared/styles.css"></head><body><main><a href="../../index.html">← All assignments</a><header><p class="eyebrow">American Studies / Phase II</p><h1 id="title"></h1><p id="description"></p></header><form id="identity"><h2>Ready to begin?</h2><label>Student name<input id="studentName" autocomplete="name" required maxlength="100"></label><label>Class period<select id="period" required><option value="">Select a period</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option></select></label><label>School email<input id="email" type="email" autocomplete="email" required maxlength="254"></label><div class="actions"><button type="submit">Start / Continue</button><button type="button" id="loadCloud" class="secondary">Load Previous from server</button><label class="fileLabel">Load progress file<input type="file" id="loadFile" accept=".json,application/json"></label></div><p>Start / Continue restores saved work on this device. Use your school email consistently. Progress files let you move work between devices.</p></form><section id="workspace" hidden><p id="stats" aria-live="polite"></p><p id="runStatus" role="status"></p><article id="questionCard" class="card"></article><section id="ticket" aria-label="Assignment result" hidden></section><div class="actions"><button id="save">Save Progress</button><button id="download" class="secondary">Download progress</button><button id="restart" class="secondary">New reshuffled run</button></div></section><p id="saveStatus" role="status" aria-live="polite"></p></main><script id="assignment-data" type="application/json">{
   "config": {
-    "assignmentKey": "AS-P2-B5-CS19–21-VOCAB-2027",
+    "assignmentKey": "AS-P2-B5-CS19–21-VOCAB-2027-V4",
     "title": "Block 5 Vocabulary — Depression, World War II, and Mobilization",
     "description": "CS 19–21 • Phase II correctable vocabulary mastery • 28 questions.",
-    "practice": "Use feedback and hints to master the essential vocabulary for CS 19–21."
+    "practice": "Use feedback and hints to master the essential vocabulary for CS 19–21.",
+    "type": "vocabulary"
   },
   "questions": [
     {
-      "id": "v01",
+      "id": "v13",
       "cs": "CS 19",
-      "topic": "Stock speculation",
-      "prompt": "Which term matches this definition: Risky purchasing of shares in hopes of rapid profit, often using borrowed money?",
-      "choices": [
-        "Stock speculation",
-        "Unemployment",
-        "SEC",
-        "Pearl Harbor"
-      ],
-      "answer": 0,
-      "source": "https://www.loc.gov/classroom-materials/united-states-history-primary-source-timeline/great-depression-and-world-war-ii-1929-1945/",
-      "where": "Use the source overview and locate the described policy, event, or condition.",
-      "explanation": "Stock speculation means risky purchasing of shares in hopes of rapid profit, often using borrowed money.",
-      "hint": "Look for the term connected to this clue: An investor buys shares with little cash and assumes prices can only rise."
-    },
-    {
-      "id": "v02",
-      "cs": "CS 19",
-      "topic": "Buying on margin",
-      "prompt": "Which term matches this definition: Purchasing stock with borrowed money while paying only part of its price?",
-      "choices": [
-        "New Deal",
-        "Buying on margin",
-        "Public works",
-        "War Production Board"
-      ],
-      "answer": 1,
-      "source": "https://www.loc.gov/classroom-materials/united-states-history-primary-source-timeline/great-depression-and-world-war-ii-1929-1945/",
-      "where": "Use the source overview and locate the described policy, event, or condition.",
-      "explanation": "Buying on margin means purchasing stock with borrowed money while paying only part of its price.",
-      "hint": "Look for the term connected to this clue: A broker lends most of a stock's purchase price, magnifying gains and losses."
-    },
-    {
-      "id": "v03",
-      "cs": "CS 19",
-      "topic": "Overproduction",
-      "prompt": "Which term matches this definition: Producing more goods than consumers can afford or want to buy?",
-      "choices": [
-        "Relief",
-        "Isolationism",
-        "Overproduction",
-        "Rationing"
-      ],
-      "answer": 2,
-      "source": "https://www.loc.gov/classroom-materials/united-states-history-primary-source-timeline/great-depression-and-world-war-ii-1929-1945/",
-      "where": "Use the source overview and locate the described policy, event, or condition.",
-      "explanation": "Overproduction means producing more goods than consumers can afford or want to buy.",
-      "hint": "Look for the term connected to this clue: Factories and farms create surpluses while unsold inventories grow."
-    },
-    {
-      "id": "v04",
-      "cs": "CS 19",
-      "topic": "Unequal distribution of wealth",
-      "prompt": "Which term matches this definition: Concentration of income that limits purchasing power for much of the population?",
-      "choices": [
-        "Recovery",
-        "Neutrality Acts",
-        "Double V Campaign",
-        "Unequal distribution of wealth"
-      ],
-      "answer": 3,
-      "source": "https://www.loc.gov/classroom-materials/united-states-history-primary-source-timeline/great-depression-and-world-war-ii-1929-1945/",
-      "where": "Use the source overview and locate the described policy, event, or condition.",
-      "explanation": "Unequal distribution of wealth means concentration of income that limits purchasing power for much of the population.",
-      "hint": "Look for the term connected to this clue: Productivity rises but many families lack income to buy the goods produced."
-    },
-    {
-      "id": "v05",
-      "cs": "CS 19",
-      "topic": "Bank failure",
-      "prompt": "Which term matches this definition: Collapse of a bank that can destroy uninsured deposits and reduce credit?",
-      "choices": [
-        "Bank failure",
-        "Reform",
-        "Cash-and-carry",
-        "Japanese American internment"
-      ],
-      "answer": 0,
-      "source": "https://www.loc.gov/classroom-materials/united-states-history-primary-source-timeline/great-depression-and-world-war-ii-1929-1945/",
-      "where": "Use the source overview and locate the described policy, event, or condition.",
-      "explanation": "Bank failure means collapse of a bank that can destroy uninsured deposits and reduce credit.",
-      "hint": "Look for the term connected to this clue: Depositors rush to withdraw funds and the institution cannot meet demands."
-    },
-    {
-      "id": "v06",
-      "cs": "CS 19",
-      "topic": "Stock Market Crash",
-      "prompt": "Which term matches this definition: The severe 1929 collapse in share prices that deepened economic fear?",
+      "topic": "Social Security Act",
+      "prompt": "Which term matches this definition: Federal law establishing old-age pensions and other social insurance?",
       "choices": [
         "Social Security Act",
         "Stock Market Crash",
-        "Lend-Lease Act",
-        "Navajo Code Talkers"
+        "Navajo Code Talkers",
+        "Lend-Lease Act"
       ],
-      "answer": 1,
-      "source": "https://www.loc.gov/classroom-materials/united-states-history-primary-source-timeline/great-depression-and-world-war-ii-1929-1945/",
-      "where": "Use the source overview and locate the described policy, event, or condition.",
-      "explanation": "Stock Market Crash means the severe 1929 collapse in share prices that deepened economic fear.",
-      "hint": "Look for the term connected to this clue: A rapid fall in Wall Street prices wipes out wealth and confidence."
+      "answer": 0,
+      "explanation": "Social Security Act means federal law establishing old-age pensions and other social insurance.",
+      "hint": "Look for the term connected to this clue: Workers and employers contribute to a national retirement-support system."
     },
     {
-      "id": "v07",
-      "cs": "CS 19",
-      "topic": "Great Depression",
-      "prompt": "Which term matches this definition: The prolonged economic collapse marked by unemployment, poverty, and declining production?",
+      "id": "v17",
+      "cs": "CS 20",
+      "topic": "Isolationism",
+      "prompt": "Which term matches this definition: Policy of avoiding political and military entanglement in overseas conflicts?",
       "choices": [
-        "FDIC",
-        "Atlantic Charter",
-        "Great Depression",
-        "Bracero Program"
-      ],
-      "answer": 2,
-      "source": "https://www.loc.gov/classroom-materials/united-states-history-primary-source-timeline/great-depression-and-world-war-ii-1929-1945/",
-      "where": "Use the source overview and locate the described policy, event, or condition.",
-      "explanation": "Great Depression means the prolonged economic collapse marked by unemployment, poverty, and declining production.",
-      "hint": "Look for the term connected to this clue: Factories close, banks fail, and millions cannot find work."
-    },
-    {
-      "id": "v08",
-      "cs": "CS 19",
-      "topic": "Unemployment",
-      "prompt": "Which term matches this definition: The condition of willing workers being unable to find jobs?",
-      "choices": [
-        "SEC",
-        "Pearl Harbor",
-        "Stock speculation",
-        "Unemployment"
+        "Relief",
+        "Overproduction",
+        "Rationing",
+        "Isolationism"
       ],
       "answer": 3,
-      "source": "https://www.loc.gov/classroom-materials/united-states-history-primary-source-timeline/great-depression-and-world-war-ii-1929-1945/",
-      "where": "Use the source overview and locate the described policy, event, or condition.",
-      "explanation": "Unemployment means the condition of willing workers being unable to find jobs.",
-      "hint": "Look for the term connected to this clue: A laid-off factory worker searches for work during a severe downturn."
+      "explanation": "Isolationism means policy of avoiding political and military entanglement in overseas conflicts.",
+      "hint": "Look for the term connected to this clue: Congress tries to keep the nation outside wars spreading in Europe and Asia."
+    },
+    {
+      "id": "v11",
+      "cs": "CS 19",
+      "topic": "Recovery",
+      "prompt": "Which term matches this definition: Policies intended to restart production, employment, and economic activity?",
+      "choices": [
+        "Neutrality Acts",
+        "Unequal distribution of wealth",
+        "Double V Campaign",
+        "Recovery"
+      ],
+      "answer": 3,
+      "explanation": "Recovery means policies intended to restart production, employment, and economic activity.",
+      "hint": "Look for the term connected to this clue: Government spending and rules aim to revive business and demand."
     },
     {
       "id": "v09",
@@ -156,99 +60,237 @@
       "choices": [
         "New Deal",
         "Public works",
-        "War Production Board",
-        "Buying on margin"
+        "Buying on margin",
+        "War Production Board"
       ],
       "answer": 0,
-      "source": "https://www.archives.gov/milestone-documents/social-security-act",
-      "where": "Use the source overview and locate the described policy, event, or condition.",
       "explanation": "New Deal means franklin Roosevelt's collection of relief, recovery, and reform programs.",
       "hint": "Look for the term connected to this clue: The federal government creates agencies to aid people and stabilize capitalism."
     },
     {
-      "id": "v10",
+      "id": "v02",
       "cs": "CS 19",
-      "topic": "Relief",
-      "prompt": "Which term matches this definition: Immediate assistance to people suffering during an economic emergency?",
+      "topic": "Buying on margin",
+      "prompt": "Which term matches this definition: Purchasing stock with borrowed money while paying only part of its price?",
       "choices": [
-        "Isolationism",
-        "Relief",
-        "Rationing",
-        "Overproduction"
-      ],
-      "answer": 1,
-      "source": "https://www.archives.gov/milestone-documents/social-security-act",
-      "where": "Use the source overview and locate the described policy, event, or condition.",
-      "explanation": "Relief means immediate assistance to people suffering during an economic emergency.",
-      "hint": "Look for the term connected to this clue: A work program provides wages and food to families in crisis."
-    },
-    {
-      "id": "v11",
-      "cs": "CS 19",
-      "topic": "Recovery",
-      "prompt": "Which term matches this definition: Policies intended to restart production, employment, and economic activity?",
-      "choices": [
-        "Neutrality Acts",
-        "Double V Campaign",
-        "Recovery",
-        "Unequal distribution of wealth"
-      ],
-      "answer": 2,
-      "source": "https://www.archives.gov/milestone-documents/social-security-act",
-      "where": "Use the source overview and locate the described policy, event, or condition.",
-      "explanation": "Recovery means policies intended to restart production, employment, and economic activity.",
-      "hint": "Look for the term connected to this clue: Government spending and rules aim to revive business and demand."
-    },
-    {
-      "id": "v12",
-      "cs": "CS 19",
-      "topic": "Reform",
-      "prompt": "Which term matches this definition: Long-term changes intended to prevent another economic collapse?",
-      "choices": [
-        "Cash-and-carry",
-        "Japanese American internment",
-        "Bank failure",
-        "Reform"
-      ],
-      "answer": 3,
-      "source": "https://www.archives.gov/milestone-documents/social-security-act",
-      "where": "Use the source overview and locate the described policy, event, or condition.",
-      "explanation": "Reform means long-term changes intended to prevent another economic collapse.",
-      "hint": "Look for the term connected to this clue: New banking and securities rules seek to correct systemic weaknesses."
-    },
-    {
-      "id": "v13",
-      "cs": "CS 19",
-      "topic": "Social Security Act",
-      "prompt": "Which term matches this definition: Federal law establishing old-age pensions and other social insurance?",
-      "choices": [
-        "Social Security Act",
-        "Lend-Lease Act",
-        "Navajo Code Talkers",
-        "Stock Market Crash"
+        "Buying on margin",
+        "New Deal",
+        "Public works",
+        "War Production Board"
       ],
       "answer": 0,
-      "source": "https://www.archives.gov/milestone-documents/social-security-act",
-      "where": "Use the source overview and locate the described policy, event, or condition.",
-      "explanation": "Social Security Act means federal law establishing old-age pensions and other social insurance.",
-      "hint": "Look for the term connected to this clue: Workers and employers contribute to a national retirement-support system."
+      "explanation": "Buying on margin means purchasing stock with borrowed money while paying only part of its price.",
+      "hint": "Look for the term connected to this clue: A broker lends most of a stock's purchase price, magnifying gains and losses."
     },
     {
-      "id": "v14",
-      "cs": "CS 19",
-      "topic": "FDIC",
-      "prompt": "Which term matches this definition: Federal insurance protecting qualifying bank deposits?",
+      "id": "v26",
+      "cs": "CS 21",
+      "topic": "Japanese American internment",
+      "prompt": "Which term matches this definition: Forced wartime removal and confinement of Japanese Americans?",
       "choices": [
-        "Atlantic Charter",
-        "FDIC",
-        "Bracero Program",
-        "Great Depression"
+        "Wartime rationing",
+        "Japanese American internment",
+        "Selective Service",
+        "Wartime labor recruitment"
       ],
       "answer": 1,
-      "source": "https://www.archives.gov/milestone-documents/social-security-act",
-      "where": "Use the source overview and locate the described policy, event, or condition.",
-      "explanation": "FDIC means federal insurance protecting qualifying bank deposits.",
-      "hint": "Look for the term connected to this clue: A depositor is less likely to panic because the government backs the account."
+      "explanation": "Japanese American internment means forced wartime removal and confinement of Japanese Americans.",
+      "hint": "Look for the term connected to this clue: Families are relocated from the West Coast without individualized proof of disloyalty."
+    },
+    {
+      "id": "v03",
+      "cs": "CS 19",
+      "topic": "Overproduction",
+      "prompt": "Which term matches this definition: Producing more goods than consumers can afford or want to buy?",
+      "choices": [
+        "Overproduction",
+        "Relief",
+        "Rationing",
+        "Isolationism"
+      ],
+      "answer": 0,
+      "explanation": "Overproduction means producing more goods than consumers can afford or want to buy.",
+      "hint": "Look for the term connected to this clue: Factories and farms create surpluses while unsold inventories grow."
+    },
+    {
+      "id": "v16",
+      "cs": "CS 19",
+      "topic": "Public works",
+      "prompt": "Which term matches this definition: Government-funded construction that creates jobs and infrastructure?",
+      "choices": [
+        "War Production Board",
+        "Buying on margin",
+        "Public works",
+        "New Deal"
+      ],
+      "answer": 2,
+      "explanation": "Public works means government-funded construction that creates jobs and infrastructure.",
+      "hint": "Look for the term connected to this clue: Unemployed workers are hired to build roads, parks, and public buildings."
+    },
+    {
+      "id": "v01",
+      "cs": "CS 19",
+      "topic": "Stock speculation",
+      "prompt": "Which term matches this definition: Risky purchasing of shares in hopes of rapid profit, often using borrowed money?",
+      "choices": [
+        "Stock speculation",
+        "Pearl Harbor",
+        "SEC",
+        "Unemployment"
+      ],
+      "answer": 0,
+      "explanation": "Stock speculation means risky purchasing of shares in hopes of rapid profit, often using borrowed money.",
+      "hint": "Look for the term connected to this clue: An investor buys shares with little cash and assumes prices can only rise."
+    },
+    {
+      "id": "v28",
+      "cs": "CS 21",
+      "topic": "Bracero Program",
+      "prompt": "Which term matches this definition: Wartime program bringing Mexican laborers to work temporarily in the United States?",
+      "choices": [
+        "Bracero Program",
+        "Great Depression",
+        "FDIC",
+        "Atlantic Charter"
+      ],
+      "answer": 0,
+      "explanation": "Bracero Program means wartime program bringing Mexican laborers to work temporarily in the United States.",
+      "hint": "Look for the term connected to this clue: Agricultural employers fill labor shortages with contracted Mexican workers."
+    },
+    {
+      "id": "v18",
+      "cs": "CS 20",
+      "topic": "Neutrality Acts",
+      "prompt": "Which term matches this definition: 1930s laws restricting trade and loans with nations at war?",
+      "choices": [
+        "Recovery",
+        "Neutrality Acts",
+        "Unequal distribution of wealth",
+        "Double V Campaign"
+      ],
+      "answer": 1,
+      "explanation": "Neutrality Acts means 1930s laws restricting trade and loans with nations at war.",
+      "hint": "Look for the term connected to this clue: Federal law limits actions that might pull Americans into a foreign conflict."
+    },
+    {
+      "id": "v20",
+      "cs": "CS 20",
+      "topic": "Lend-Lease Act",
+      "prompt": "Which term matches this definition: Program permitting the United States to provide military supplies to nations vital to its defense?",
+      "choices": [
+        "Stock Market Crash",
+        "Navajo Code Talkers",
+        "Social Security Act",
+        "Lend-Lease Act"
+      ],
+      "answer": 3,
+      "explanation": "Lend-Lease Act means program permitting the United States to provide military supplies to nations vital to its defense.",
+      "hint": "Look for the term connected to this clue: Roosevelt sends weapons to Britain without requiring immediate payment."
+    },
+    {
+      "id": "v23",
+      "cs": "CS 21",
+      "topic": "War Production Board",
+      "prompt": "Which term matches this definition: Agency coordinating conversion of industry to military production?",
+      "choices": [
+        "Public works",
+        "New Deal",
+        "War Production Board",
+        "Buying on margin"
+      ],
+      "answer": 2,
+      "explanation": "War Production Board means agency coordinating conversion of industry to military production.",
+      "hint": "Look for the term connected to this clue: An automobile plant is directed to manufacture tanks and aircraft parts."
+    },
+    {
+      "id": "v25",
+      "cs": "CS 21",
+      "topic": "Double V Campaign",
+      "prompt": "Which term matches this definition: African American campaign for victory over fascism abroad and racism at home?",
+      "choices": [
+        "Recovery",
+        "Double V Campaign",
+        "Neutrality Acts",
+        "Unequal distribution of wealth"
+      ],
+      "answer": 1,
+      "explanation": "Double V Campaign means african American campaign for victory over fascism abroad and racism at home.",
+      "hint": "Look for the term connected to this clue: Black Americans support the war while demanding equal rights in the United States."
+    },
+    {
+      "id": "v19",
+      "cs": "CS 20",
+      "topic": "Cash-and-carry",
+      "prompt": "Which term matches this definition: Policy allowing belligerents to buy U.S. goods if they paid cash and transported them?",
+      "choices": [
+        "Bank failure",
+        "Cash-and-carry",
+        "Japanese American internment",
+        "Reform"
+      ],
+      "answer": 1,
+      "explanation": "Cash-and-carry means policy allowing belligerents to buy U.S. goods if they paid cash and transported them.",
+      "hint": "Look for the term connected to this clue: Britain purchases supplies but must use its own ships."
+    },
+    {
+      "id": "v27",
+      "cs": "CS 21",
+      "topic": "Navajo Code Talkers",
+      "prompt": "Which term matches this definition: American Indian Marines who used Navajo to transmit secure messages?",
+      "choices": [
+        "Navajo Code Talkers",
+        "Stock Market Crash",
+        "Lend-Lease Act",
+        "Social Security Act"
+      ],
+      "answer": 0,
+      "explanation": "Navajo Code Talkers means american Indian Marines who used Navajo to transmit secure messages.",
+      "hint": "Look for the term connected to this clue: A Native language becomes an effective military communications code."
+    },
+    {
+      "id": "v24",
+      "cs": "CS 21",
+      "topic": "Rationing",
+      "prompt": "Which term matches this definition: Government limits on consumer access to scarce wartime goods?",
+      "choices": [
+        "Overproduction",
+        "Relief",
+        "Rationing",
+        "Isolationism"
+      ],
+      "answer": 2,
+      "explanation": "Rationing means government limits on consumer access to scarce wartime goods.",
+      "hint": "Look for the term connected to this clue: Families use coupons to purchase gasoline, sugar, or meat."
+    },
+    {
+      "id": "v06",
+      "cs": "CS 19",
+      "topic": "Stock Market Crash",
+      "prompt": "Which term matches this definition: The severe 1929 collapse in share prices that deepened economic fear?",
+      "choices": [
+        "Lend-Lease Act",
+        "Stock Market Crash",
+        "Social Security Act",
+        "Navajo Code Talkers"
+      ],
+      "answer": 1,
+      "explanation": "Stock Market Crash means the severe 1929 collapse in share prices that deepened economic fear.",
+      "hint": "Look for the term connected to this clue: A rapid fall in Wall Street prices wipes out wealth and confidence."
+    },
+    {
+      "id": "v08",
+      "cs": "CS 19",
+      "topic": "Unemployment",
+      "prompt": "Which term matches this definition: The condition of willing workers being unable to find jobs?",
+      "choices": [
+        "Stock speculation",
+        "SEC",
+        "Unemployment",
+        "Pearl Harbor"
+      ],
+      "answer": 2,
+      "explanation": "Unemployment means the condition of willing workers being unable to find jobs.",
+      "hint": "Look for the term connected to this clue: A laid-off factory worker searches for work during a severe downturn."
     },
     {
       "id": "v15",
@@ -262,95 +304,8 @@
         "Unemployment"
       ],
       "answer": 2,
-      "source": "https://www.archives.gov/milestone-documents/social-security-act",
-      "where": "Use the source overview and locate the described policy, event, or condition.",
       "explanation": "SEC means federal agency regulating securities markets and requiring greater transparency.",
       "hint": "Look for the term connected to this clue: Wall Street firms face rules against fraud and misleading information."
-    },
-    {
-      "id": "v16",
-      "cs": "CS 19",
-      "topic": "Public works",
-      "prompt": "Which term matches this definition: Government-funded construction that creates jobs and infrastructure?",
-      "choices": [
-        "War Production Board",
-        "Buying on margin",
-        "New Deal",
-        "Public works"
-      ],
-      "answer": 3,
-      "source": "https://www.archives.gov/milestone-documents/social-security-act",
-      "where": "Use the source overview and locate the described policy, event, or condition.",
-      "explanation": "Public works means government-funded construction that creates jobs and infrastructure.",
-      "hint": "Look for the term connected to this clue: Unemployed workers are hired to build roads, parks, and public buildings."
-    },
-    {
-      "id": "v17",
-      "cs": "CS 20",
-      "topic": "Isolationism",
-      "prompt": "Which term matches this definition: Policy of avoiding political and military entanglement in overseas conflicts?",
-      "choices": [
-        "Isolationism",
-        "Rationing",
-        "Overproduction",
-        "Relief"
-      ],
-      "answer": 0,
-      "source": "https://history.state.gov/milestones/1937-1945/american-isolationism",
-      "where": "Use the source overview and locate the described policy, event, or condition.",
-      "explanation": "Isolationism means policy of avoiding political and military entanglement in overseas conflicts.",
-      "hint": "Look for the term connected to this clue: Congress tries to keep the nation outside wars spreading in Europe and Asia."
-    },
-    {
-      "id": "v18",
-      "cs": "CS 20",
-      "topic": "Neutrality Acts",
-      "prompt": "Which term matches this definition: 1930s laws restricting trade and loans with nations at war?",
-      "choices": [
-        "Double V Campaign",
-        "Neutrality Acts",
-        "Unequal distribution of wealth",
-        "Recovery"
-      ],
-      "answer": 1,
-      "source": "https://history.state.gov/milestones/1937-1945/american-isolationism",
-      "where": "Use the source overview and locate the described policy, event, or condition.",
-      "explanation": "Neutrality Acts means 1930s laws restricting trade and loans with nations at war.",
-      "hint": "Look for the term connected to this clue: Federal law limits actions that might pull Americans into a foreign conflict."
-    },
-    {
-      "id": "v19",
-      "cs": "CS 20",
-      "topic": "Cash-and-carry",
-      "prompt": "Which term matches this definition: Policy allowing belligerents to buy U.S. goods if they paid cash and transported them?",
-      "choices": [
-        "Japanese American internment",
-        "Bank failure",
-        "Cash-and-carry",
-        "Reform"
-      ],
-      "answer": 2,
-      "source": "https://history.state.gov/milestones/1937-1945/american-isolationism",
-      "where": "Use the source overview and locate the described policy, event, or condition.",
-      "explanation": "Cash-and-carry means policy allowing belligerents to buy U.S. goods if they paid cash and transported them.",
-      "hint": "Look for the term connected to this clue: Britain purchases supplies but must use its own ships."
-    },
-    {
-      "id": "v20",
-      "cs": "CS 20",
-      "topic": "Lend-Lease Act",
-      "prompt": "Which term matches this definition: Program permitting the United States to provide military supplies to nations vital to its defense?",
-      "choices": [
-        "Navajo Code Talkers",
-        "Stock Market Crash",
-        "Social Security Act",
-        "Lend-Lease Act"
-      ],
-      "answer": 3,
-      "source": "https://history.state.gov/milestones/1937-1945/american-isolationism",
-      "where": "Use the source overview and locate the described policy, event, or condition.",
-      "explanation": "Lend-Lease Act means program permitting the United States to provide military supplies to nations vital to its defense.",
-      "hint": "Look for the term connected to this clue: Roosevelt sends weapons to Britain without requiring immediate payment."
     },
     {
       "id": "v21",
@@ -358,16 +313,89 @@
       "topic": "Atlantic Charter",
       "prompt": "Which term matches this definition: Roosevelt-Churchill statement of shared war aims and postwar principles?",
       "choices": [
-        "Atlantic Charter",
+        "FDIC",
         "Bracero Program",
         "Great Depression",
-        "FDIC"
+        "Atlantic Charter"
       ],
-      "answer": 0,
-      "source": "https://history.state.gov/milestones/1937-1945/american-isolationism",
-      "where": "Use the source overview and locate the described policy, event, or condition.",
+      "answer": 3,
       "explanation": "Atlantic Charter means roosevelt-Churchill statement of shared war aims and postwar principles.",
       "hint": "Look for the term connected to this clue: U.S. and British leaders outline a vision before America formally enters the war."
+    },
+    {
+      "id": "v14",
+      "cs": "CS 19",
+      "topic": "FDIC",
+      "prompt": "Which term matches this definition: Federal insurance protecting qualifying bank deposits?",
+      "choices": [
+        "Great Depression",
+        "FDIC",
+        "Bracero Program",
+        "Atlantic Charter"
+      ],
+      "answer": 1,
+      "explanation": "FDIC means federal insurance protecting qualifying bank deposits.",
+      "hint": "Look for the term connected to this clue: A depositor is less likely to panic because the government backs the account."
+    },
+    {
+      "id": "v10",
+      "cs": "CS 19",
+      "topic": "Relief",
+      "prompt": "Which term matches this definition: Immediate assistance to people suffering during an economic emergency?",
+      "choices": [
+        "Isolationism",
+        "Relief",
+        "Overproduction",
+        "Rationing"
+      ],
+      "answer": 1,
+      "explanation": "Relief means immediate assistance to people suffering during an economic emergency.",
+      "hint": "Look for the term connected to this clue: A work program provides wages and food to families in crisis."
+    },
+    {
+      "id": "v04",
+      "cs": "CS 19",
+      "topic": "Unequal distribution of wealth",
+      "prompt": "Which term matches this definition: Concentration of income that limits purchasing power for much of the population?",
+      "choices": [
+        "Double V Campaign",
+        "Neutrality Acts",
+        "Unequal distribution of wealth",
+        "Recovery"
+      ],
+      "answer": 2,
+      "explanation": "Unequal distribution of wealth means concentration of income that limits purchasing power for much of the population.",
+      "hint": "Look for the term connected to this clue: Productivity rises but many families lack income to buy the goods produced."
+    },
+    {
+      "id": "v07",
+      "cs": "CS 19",
+      "topic": "Great Depression",
+      "prompt": "Which term matches this definition: The prolonged economic collapse marked by unemployment, poverty, and declining production?",
+      "choices": [
+        "FDIC",
+        "Atlantic Charter",
+        "Bracero Program",
+        "Great Depression"
+      ],
+      "answer": 3,
+      "explanation": "Great Depression means the prolonged economic collapse marked by unemployment, poverty, and declining production.",
+      "hint": "Look for the term connected to this clue: Factories close, banks fail, and millions cannot find work."
+    },
+    {
+      "id": "v12",
+      "cs": "CS 19",
+      "topic": "Reform",
+      "prompt": "Which term matches this definition: Long-term changes intended to prevent another economic collapse?",
+      "choices": [
+        "Bank failure",
+        "Cash-and-carry",
+        "Japanese American internment",
+        "Reform"
+      ],
+      "answer": 3,
+      "explanation": "Reform means long-term changes intended to prevent another economic collapse.",
+      "hint": "Look for the term connected to this clue: New banking and securities rules seek to correct systemic weaknesses."
     },
     {
       "id": "v22",
@@ -375,118 +403,29 @@
       "topic": "Pearl Harbor",
       "prompt": "Which term matches this definition: Japanese attack that ended the major U.S. policy of staying out of World War II?",
       "choices": [
+        "Unemployment",
         "Stock speculation",
         "Pearl Harbor",
-        "Unemployment",
         "SEC"
       ],
-      "answer": 1,
-      "source": "https://history.state.gov/milestones/1937-1945/american-isolationism",
-      "where": "Use the source overview and locate the described policy, event, or condition.",
+      "answer": 2,
       "explanation": "Pearl Harbor means japanese attack that ended the major U.S. policy of staying out of World War II.",
       "hint": "Look for the term connected to this clue: A surprise attack on Hawaii leads Congress to declare war."
     },
     {
-      "id": "v23",
-      "cs": "CS 21",
-      "topic": "War Production Board",
-      "prompt": "Which term matches this definition: Agency coordinating conversion of industry to military production?",
+      "id": "v05",
+      "cs": "CS 19",
+      "topic": "Bank failure",
+      "prompt": "Which term matches this definition: Collapse of a bank that can destroy uninsured deposits and reduce credit?",
       "choices": [
-        "Buying on margin",
-        "New Deal",
-        "War Production Board",
-        "Public works"
-      ],
-      "answer": 2,
-      "source": "https://www.archives.gov/research/african-americans/ww2-pictures",
-      "where": "Use the source overview and locate the described policy, event, or condition.",
-      "explanation": "War Production Board means agency coordinating conversion of industry to military production.",
-      "hint": "Look for the term connected to this clue: An automobile plant is directed to manufacture tanks and aircraft parts."
-    },
-    {
-      "id": "v24",
-      "cs": "CS 21",
-      "topic": "Rationing",
-      "prompt": "Which term matches this definition: Government limits on consumer access to scarce wartime goods?",
-      "choices": [
-        "Overproduction",
-        "Relief",
-        "Isolationism",
-        "Rationing"
-      ],
-      "answer": 3,
-      "source": "https://www.archives.gov/research/african-americans/ww2-pictures",
-      "where": "Use the source overview and locate the described policy, event, or condition.",
-      "explanation": "Rationing means government limits on consumer access to scarce wartime goods.",
-      "hint": "Look for the term connected to this clue: Families use coupons to purchase gasoline, sugar, or meat."
-    },
-    {
-      "id": "v25",
-      "cs": "CS 21",
-      "topic": "Double V Campaign",
-      "prompt": "Which term matches this definition: African American campaign for victory over fascism abroad and racism at home?",
-      "choices": [
-        "Double V Campaign",
-        "Unequal distribution of wealth",
-        "Recovery",
-        "Neutrality Acts"
-      ],
-      "answer": 0,
-      "source": "https://www.archives.gov/research/african-americans/ww2-pictures",
-      "where": "Use the source overview and locate the described policy, event, or condition.",
-      "explanation": "Double V Campaign means african American campaign for victory over fascism abroad and racism at home.",
-      "hint": "Look for the term connected to this clue: Black Americans support the war while demanding equal rights in the United States."
-    },
-    {
-      "id": "v26",
-      "cs": "CS 21",
-      "topic": "Japanese American internment",
-      "prompt": "Which term matches this definition: Forced wartime removal and confinement of Japanese Americans?",
-      "choices": [
-        "Bank failure",
-        "Japanese American internment",
         "Reform",
-        "Cash-and-carry"
-      ],
-      "answer": 1,
-      "source": "https://www.archives.gov/education/lessons/japanese-relocation",
-      "where": "Use the source overview and locate the described policy, event, or condition.",
-      "explanation": "Japanese American internment means forced wartime removal and confinement of Japanese Americans.",
-      "hint": "Look for the term connected to this clue: Families are relocated from the West Coast without individualized proof of disloyalty."
-    },
-    {
-      "id": "v27",
-      "cs": "CS 21",
-      "topic": "Navajo Code Talkers",
-      "prompt": "Which term matches this definition: American Indian Marines who used Navajo to transmit secure messages?",
-      "choices": [
-        "Stock Market Crash",
-        "Social Security Act",
-        "Navajo Code Talkers",
-        "Lend-Lease Act"
-      ],
-      "answer": 2,
-      "source": "https://www.archives.gov/research/native-americans/military/code-talkers.html",
-      "where": "Use the source overview and locate the described policy, event, or condition.",
-      "explanation": "Navajo Code Talkers means american Indian Marines who used Navajo to transmit secure messages.",
-      "hint": "Look for the term connected to this clue: A Native language becomes an effective military communications code."
-    },
-    {
-      "id": "v28",
-      "cs": "CS 21",
-      "topic": "Bracero Program",
-      "prompt": "Which term matches this definition: Wartime program bringing Mexican laborers to work temporarily in the United States?",
-      "choices": [
-        "Great Depression",
-        "FDIC",
-        "Atlantic Charter",
-        "Bracero Program"
+        "Cash-and-carry",
+        "Japanese American internment",
+        "Bank failure"
       ],
       "answer": 3,
-      "source": "https://www.archives.gov/research/african-americans/ww2-pictures",
-      "where": "Use the source overview and locate the described policy, event, or condition.",
-      "explanation": "Bracero Program means wartime program bringing Mexican laborers to work temporarily in the United States.",
-      "hint": "Look for the term connected to this clue: Agricultural employers fill labor shortages with contracted Mexican workers."
+      "explanation": "Bank failure means collapse of a bank that can destroy uninsured deposits and reduce credit.",
+      "hint": "Look for the term connected to this clue: Depositors rush to withdraw funds and the institution cannot meet demands."
     }
   ]
-}</script><script>const assignment=JSON.parse(document.getElementById("assignment-data").textContent);window.BLOCK_CONFIG=assignment.config;window.BLOCK_QUESTIONS=assignment.questions;</script><script src="app.js"></script></body></html>
+}</script><script>const assignment=JSON.parse(document.getElementById("assignment-data").textContent);window.BLOCK_CONFIG=assignment.config;window.BLOCK_QUESTIONS=assignment.questions;</script><script src="../../shared/core.js"></script><script src="../../shared/app.js"></script></body></html>

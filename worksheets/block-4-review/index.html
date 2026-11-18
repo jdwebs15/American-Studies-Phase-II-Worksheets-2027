@@ -1,6 +1,6 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>American Studies Phase II</title><link rel="stylesheet" href="../../shared/styles.css"></head><body><main><a href="../../index.html">← All assignments</a><header><p class="eyebrow">American Studies / Phase II</p><h1 id="title"></h1><p id="description"></p></header><form id="identity"><h2>Ready to begin?</h2><label>Student name<input id="studentName" autocomplete="name" required maxlength="100"></label><label>Class period<select id="period" required><option value="">Select a period</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option></select></label><label>School email<input id="email" type="email" autocomplete="email" required maxlength="254"></label><div class="actions"><button type="submit">Start / Continue</button><button type="button" id="loadCloud" class="secondary">Load Previous from server</button><label class="fileLabel">Load progress file<input type="file" id="loadFile" accept=".json,application/json"></label></div><p>Start / Continue restores saved work on this device. Use your school email consistently. Progress files let you move work between devices.</p></form><section id="workspace" hidden><p id="stats" aria-live="polite"></p><p id="runStatus" role="status"></p><article id="questionCard" class="card"></article><section id="ticket" aria-label="Assignment result" hidden></section><div class="actions"><button id="save">Save Progress</button><button id="download" class="secondary">Download progress</button><button id="restart" class="secondary">New reshuffled run</button></div></section><p id="saveStatus" role="status" aria-live="polite"></p></main><script id="assignment-data" type="application/json">{
   "config": {
-    "assignmentKey": "AS-P2-B4-CS16,17,18-REVIEW-2027-V2",
+    "assignmentKey": "AS-P2-B4-CS16,17,18-REVIEW-2027-V4",
     "title": "Block 4 Review — Migration, Culture, and the 1920s",
     "type": "review",
     "block": 4,
@@ -12,242 +12,24 @@
   },
   "questions": [
     {
-      "id": "r01",
-      "cs": "CS 16",
+      "id": "r23",
+      "cs": "CS 18",
       "standards": [
-        16
+        18
       ],
-      "prompt": "An employer recruits Black workers while landlords enforce segregation. What conclusion follows?",
+      "prompt": "What does repeal of Prohibition show about constitutional change?",
       "choices": [
-        "Migration immediately ended institutional discrimination",
-        "Labor recruitment caused equal political participation",
-        "Housing restrictions prevented all northern industrial employment",
-        "Migration offered opportunity alongside new barriers"
-      ],
-      "answer": 3,
-      "explanation": "Migration offered opportunity alongside new barriers.",
-      "provenance": "newly authored"
-    },
-    {
-      "id": "r02",
-      "cs": "CS 16",
-      "standards": [
-        16
-      ],
-      "prompt": "Why did the revived Klan target immigrants and religious minorities?",
-      "choices": [
-        "Nativist ideas defined national belonging narrowly",
-        "Immigration laws granted newcomers superior voting rights",
-        "Religious diversity ended competition for urban housing",
-        "Industrial unions required religious exclusion nationally"
-      ],
-      "answer": 0,
-      "explanation": "Nativist ideas defined national belonging narrowly.",
-      "provenance": "newly authored"
-    },
-    {
-      "id": "r03",
-      "cs": "CS 16",
-      "standards": [
-        16
-      ],
-      "prompt": "A strike is labeled a foreign revolutionary conspiracy without evidence. What dynamic appears?",
-      "choices": [
-        "Economic protest supplied sufficient proof of foreign revolutionary control",
-        "Fear of radicalism delegitimized labor protest",
-        "Radical rhetoric established that wage grievances lacked domestic causes",
-        "Political suspicion increased protection for union organizers"
+        "Presidential disagreement automatically removes constitutional amendments",
+        "Later amendments can reverse an earlier national policy",
+        "Judicial appointments are the sole method for repealing amendments",
+        "Local elections can invalidate amendments without national action"
       ],
       "answer": 1,
-      "explanation": "Fear of radicalism delegitimized labor protest.",
-      "provenance": "newly authored"
-    },
-    {
-      "id": "r04",
-      "cs": "CS 16",
-      "standards": [
-        16
-      ],
-      "prompt": "Compare southern Jim Crow with northern housing discrimination.",
-      "choices": [
-        "Northern employment opportunities made housing exclusion a minor legal issue",
-        "Southern segregation operated chiefly through private choices outside public law",
-        "Different institutions sustained racial inequality in both regions",
-        "Both systems disappeared when wartime factory hiring expanded"
-      ],
-      "answer": 2,
-      "explanation": "Different institutions sustained racial inequality in both regions.",
-      "provenance": "newly authored"
-    },
-    {
-      "id": "r05",
-      "cs": "CS 16",
-      "standards": [
-        16
-      ],
-      "prompt": "How did the Russian Revolution affect American domestic tensions?",
-      "choices": [
-        "Revolution abroad required American immigration quotas to end",
-        "Foreign revolution eliminated disputes over workers' wages",
-        "Foreign revolution established communist control of Congress",
-        "Revolution abroad intensified fears attached to domestic unrest"
-      ],
-      "answer": 3,
-      "explanation": "Revolution abroad intensified fears attached to domestic unrest.",
-      "provenance": "newly authored"
-    },
-    {
-      "id": "r06",
-      "cs": "CS 16",
-      "standards": [
-        16
-      ],
-      "prompt": "Why did race riots contradict claims of a uniformly prosperous decade?",
-      "choices": [
-        "Racial violence proved factories stopped producing consumer goods",
-        "Growth necessarily required universal social agreement",
-        "Growth coexisted with insecurity and racial exclusion",
-        "Racial violence affected only communities outside the United States"
-      ],
-      "answer": 2,
-      "explanation": "Growth coexisted with insecurity and racial exclusion.",
-      "provenance": "newly authored"
-    },
-    {
-      "id": "r07",
-      "cs": "CS 16",
-      "standards": [
-        16
-      ],
-      "prompt": "An immigration law favors northern Europe over southern Europe. What explains its social meaning?",
-      "choices": [
-        "It guaranteed equal entry for refugees of all origins",
-        "It removed nationality from immigration decisions",
-        "It made ethnic hierarchy part of federal policy",
-        "It gave foreign governments control of American citizenship"
-      ],
-      "answer": 2,
-      "explanation": "It made ethnic hierarchy part of federal policy.",
-      "provenance": "newly authored"
-    },
-    {
-      "id": "r08",
-      "cs": "CS 16",
-      "standards": [
-        16
-      ],
-      "prompt": "Why did deportations during the Red Scare raise civil-liberties concerns?",
-      "choices": [
-        "Association could substitute for proof of unlawful conduct",
-        "Deportation procedures supplied safeguards beyond ordinary criminal trials",
-        "Immigration status made claims about evidence separate from civil liberties",
-        "Political beliefs had no role in investigations of radicals"
-      ],
-      "answer": 0,
-      "explanation": "Association could substitute for proof of unlawful conduct.",
-      "provenance": "newly authored"
-    },
-    {
-      "id": "r09",
-      "cs": "CS 16",
-      "standards": [
-        16
-      ],
-      "prompt": "How did job and housing competition intensify racial tensions after war?",
-      "choices": [
-        "Scarcity interacted with discriminatory attitudes and institutions",
-        "Labor demand eliminated discriminatory reactions among established residents",
-        "Scarcity made violence inevitable regardless of public policy",
-        "New arrivals received exclusive ownership of northern housing"
-      ],
-      "answer": 0,
-      "explanation": "Scarcity interacted with discriminatory attitudes and institutions.",
-      "provenance": "newly authored"
-    },
-    {
-      "id": "r10",
-      "cs": "CS 16",
-      "standards": [
-        16
-      ],
-      "prompt": "What evidence best challenges equating immigration with revolutionary activity?",
-      "choices": [
-        "Public officials feared attacks connected to political violence",
-        "Some radicals were immigrants from European countries",
-        "The Russian Revolution influenced international political debates",
-        "Immigrant communities held diverse occupations and political views"
-      ],
-      "answer": 3,
-      "explanation": "Immigrant communities held diverse occupations and political views.",
-      "provenance": "newly authored"
-    },
-    {
-      "id": "r11",
-      "cs": "CS 17",
-      "standards": [
-        17
-      ],
-      "prompt": "Why did assembly-line production affect consumer access?",
-      "choices": [
-        "Higher productivity raised unit costs and restricted the consumer market",
-        "Lower unit costs could make goods affordable to more buyers",
-        "Factory specialization chiefly restored demand for expensive individual craftwork",
-        "Mass production prohibited advertising and installment purchases"
-      ],
-      "answer": 1,
-      "explanation": "Lower unit costs could make goods affordable to more buyers.",
-      "provenance": "newly authored"
-    },
-    {
-      "id": "r12",
-      "cs": "CS 17",
-      "standards": [
-        17
-      ],
-      "prompt": "A rural family hears the same program as urban listeners. What changed?",
-      "choices": [
-        "Communication linked audiences across geographic distance",
-        "Broadcasting removed the need for regional markets",
-        "Communication ended rural religious and cultural traditions",
-        "Broadcasting made every household equally wealthy"
-      ],
-      "answer": 0,
-      "explanation": "Communication linked audiences across geographic distance.",
-      "provenance": "newly authored"
-    },
-    {
-      "id": "r13",
-      "cs": "CS 17",
-      "standards": [
-        17
-      ],
-      "prompt": "Why could modernization increase cultural tension?",
-      "choices": [
-        "New behavior challenged established expectations about authority",
-        "Improved transport required agreement on religious teaching",
-        "Improved transport prevented younger people from traveling independently",
-        "New behavior eliminated every distinction between generations"
-      ],
-      "answer": 0,
-      "explanation": "New behavior challenged established expectations about authority.",
-      "provenance": "newly authored"
-    },
-    {
-      "id": "r14",
-      "cs": "CS 17",
-      "standards": [
-        17
-      ],
-      "prompt": "Compare automobile growth with radio growth.",
-      "choices": [
-        "Both ended dependence on advertising and mass production",
-        "Both reshaped daily routines and commercial markets",
-        "Cars eliminated suburbs while radio eliminated consumer spending",
-        "Cars reduced mobility while radio reduced shared experiences"
-      ],
-      "answer": 1,
-      "explanation": "Both reshaped daily routines and commercial markets.",
-      "provenance": "newly authored"
+      "explanation": "Later amendments can reverse an earlier national policy.",
+      "provenance": "newly authored",
+      "source": "../../sources/block-4.html#cs-18-evidence-1",
+      "where": "Read the highlighted passage beginning “The passage of the Jim Crow laws and.” Use the evidence here to evaluate the scenario.",
+      "hint": "Compare the choices with the historical evidence in the question."
     },
     {
       "id": "r15",
@@ -259,29 +41,335 @@
       "choices": [
         "Benefits of growth required every occupation to expand equally",
         "Benefits of growth varied across groups and regions",
-        "New technologies had no influence on household routines",
-        "New technologies prevented farmers from entering national markets"
+        "New technologies prevented farmers from entering national markets",
+        "New technologies had no influence on household routines"
       ],
       "answer": 1,
       "explanation": "Benefits of growth varied across groups and regions.",
-      "provenance": "newly authored"
+      "provenance": "newly authored",
+      "source": "../../sources/block-4.html#cs-17",
+      "where": "Under “Consumer production and cultural tensions,” read Historical explanation and Reasoning goal. Apply the historical relationship to this scenario.",
+      "hint": "Compare the choices with the historical evidence in the question."
     },
     {
-      "id": "r16",
+      "id": "r10",
+      "cs": "CS 16",
+      "standards": [
+        16
+      ],
+      "prompt": "What evidence best challenges equating immigration with revolutionary activity?",
+      "choices": [
+        "Contemporary articles repeating claims about immigrant radicals without further evidence",
+        "Arrest totals that do not distinguish accusations from proven involvement",
+        "Evidence that immigrants held varied jobs and political views",
+        "News coverage focusing on the birthplace of a few people linked to attacks"
+      ],
+      "answer": 2,
+      "explanation": "Immigrant communities held diverse occupations and political views.",
+      "provenance": "newly authored",
+      "source": "../../sources/block-4.html#cs-16-evidence-1",
+      "where": "Read the highlighted passage beginning “The Great Migration of African Americans to northern.” Use the evidence here to evaluate the scenario.",
+      "hint": "Compare the choices with the historical evidence in the question."
+    },
+    {
+      "id": "r11",
       "cs": "CS 17",
       "standards": [
         17
       ],
-      "prompt": "How did talking films contribute to cultural change?",
+      "prompt": "Why did assembly-line production affect consumer access?",
       "choices": [
-        "They prohibited regional audiences from viewing common stories",
-        "They returned entertainment mainly to household production",
-        "They made public debate over morality disappear",
-        "They expanded shared entertainment and public models of behavior"
+        "Factory specialization chiefly restored demand for expensive individual craftwork",
+        "Mass production prohibited advertising and installment purchases",
+        "Lower unit costs could make goods affordable to more buyers",
+        "Higher productivity raised unit costs and restricted the consumer market"
+      ],
+      "answer": 2,
+      "explanation": "Lower unit costs could make goods affordable to more buyers.",
+      "provenance": "newly authored",
+      "source": "../../sources/block-4.html#cs-17",
+      "where": "Under “Consumer production and cultural tensions,” read Historical explanation and Reasoning goal. Apply the historical relationship to this scenario.",
+      "hint": "Compare the choices with the historical evidence in the question."
+    },
+    {
+      "id": "r30",
+      "cs": "CS 18",
+      "standards": [
+        18
+      ],
+      "prompt": "A historian links Black urban newspapers, readers, and migration. What explanation follows?",
+      "choices": [
+        "Migration expanded civic and cultural networks",
+        "Migration made discriminatory employment practices disappear",
+        "Newspapers replaced the economic motives for leaving the South",
+        "Newspapers required all Black residents to settle in Harlem"
+      ],
+      "answer": 0,
+      "explanation": "Migration expanded networks for cultural and political expression.",
+      "provenance": "newly authored",
+      "source": "../../sources/block-4.html#cs-18-evidence-1",
+      "where": "Read the highlighted passage beginning “The passage of the Jim Crow laws and.” Use the evidence here to evaluate the scenario.",
+      "hint": "Compare the choices with the historical evidence in the question."
+    },
+    {
+      "id": "r05",
+      "cs": "CS 16",
+      "standards": [
+        16
+      ],
+      "prompt": "How did the Russian Revolution affect American domestic tensions?",
+      "choices": [
+        "Foreign revolution eliminated disputes over workers' wages",
+        "Revolution abroad required American immigration quotas to end",
+        "Foreign revolution established communist control of Congress",
+        "Foreign revolution heightened domestic fears"
       ],
       "answer": 3,
-      "explanation": "They expanded shared entertainment and public models of behavior.",
-      "provenance": "newly authored"
+      "explanation": "Revolution abroad intensified fears attached to domestic unrest.",
+      "provenance": "newly authored",
+      "source": "../../sources/block-4.html#cs-16-evidence-1",
+      "where": "Read the highlighted passage beginning “The Great Migration of African Americans to northern.” Use the evidence here to evaluate the scenario.",
+      "hint": "Compare the choices with the historical evidence in the question."
+    },
+    {
+      "id": "r14",
+      "cs": "CS 17",
+      "standards": [
+        17
+      ],
+      "prompt": "Compare automobile growth with radio growth.",
+      "choices": [
+        "Cars reduced mobility while radio reduced shared experiences",
+        "Cars eliminated suburbs while radio eliminated consumer spending",
+        "Both reshaped daily routines and commercial markets",
+        "Both ended dependence on advertising and mass production"
+      ],
+      "answer": 2,
+      "explanation": "Both reshaped daily routines and commercial markets.",
+      "provenance": "newly authored",
+      "source": "../../sources/block-4.html#cs-17-evidence-2",
+      "where": "Read the highlighted passage beginning “commercial radio broadcasts; and.” Use the evidence here to evaluate the scenario.",
+      "hint": "Compare the choices with the historical evidence in the question."
+    },
+    {
+      "id": "r06",
+      "cs": "CS 16",
+      "standards": [
+        16
+      ],
+      "prompt": "Why did race riots contradict claims of a uniformly prosperous decade?",
+      "choices": [
+        "Racial violence affected only communities outside the United States",
+        "Growth necessarily required universal social agreement",
+        "Racial violence proved factories stopped producing consumer goods",
+        "Growth coexisted with insecurity and racial exclusion"
+      ],
+      "answer": 3,
+      "explanation": "Growth coexisted with insecurity and racial exclusion.",
+      "provenance": "newly authored",
+      "source": "../../sources/block-4.html#cs-16-evidence-5",
+      "where": "Read the highlighted passage beginning “urban race riots. An increase in immigration to.” Use the evidence here to evaluate the scenario.",
+      "hint": "Compare the choices with the historical evidence in the question."
+    },
+    {
+      "id": "r28",
+      "cs": "CS 17",
+      "standards": [
+        17
+      ],
+      "prompt": "Why might expanded advertising increase installment buying?",
+      "choices": [
+        "Consumer aspirations automatically removed the cost of credit",
+        "Consumer aspirations could exceed immediately available household cash",
+        "Advertising usually reduced interest in purchases financed through credit",
+        "Installment purchases chiefly resulted from advertisers discouraging consumer aspirations"
+      ],
+      "answer": 1,
+      "explanation": "Consumer aspirations could exceed immediately available household cash.",
+      "provenance": "newly authored",
+      "source": "../../sources/block-4.html#cs-17",
+      "where": "Under “Consumer production and cultural tensions,” read Historical explanation and Reasoning goal. Apply the historical relationship to this scenario.",
+      "hint": "Compare the choices with the historical evidence in the question."
+    },
+    {
+      "id": "r21",
+      "cs": "CS 18",
+      "standards": [
+        18
+      ],
+      "prompt": "Why did Prohibition's enforcement costs affect public support?",
+      "choices": [
+        "Persistent illegal markets weakened confidence in the policy",
+        "Enforcement costs required constitutional prohibition to become permanent",
+        "Persistent illegal markets proved alcohol demand had vanished",
+        "Enforcement costs guaranteed universal obedience to federal law"
+      ],
+      "answer": 0,
+      "explanation": "Persistent illegal markets weakened confidence in the policy.",
+      "provenance": "newly authored",
+      "source": "../../sources/block-4.html#cs-18-evidence-1",
+      "where": "Read the highlighted passage beginning “The passage of the Jim Crow laws and.” Use the evidence here to evaluate the scenario.",
+      "hint": "Compare the choices with the historical evidence in the question."
+    },
+    {
+      "id": "r09",
+      "cs": "CS 16",
+      "standards": [
+        16
+      ],
+      "prompt": "How did job and housing competition intensify racial tensions after war?",
+      "choices": [
+        "Scarcity made violence inevitable regardless of public policy",
+        "Scarcity interacted with discriminatory attitudes and institutions",
+        "New arrivals received exclusive ownership of northern housing",
+        "Labor demand eliminated discriminatory reactions among established residents"
+      ],
+      "answer": 1,
+      "explanation": "Scarcity interacted with discriminatory attitudes and institutions.",
+      "provenance": "newly authored",
+      "source": "../../sources/block-4.html#cs-16-evidence-1",
+      "where": "Read the highlighted passage beginning “The Great Migration of African Americans to northern.” Use the evidence here to evaluate the scenario.",
+      "hint": "Compare the choices with the historical evidence in the question."
+    },
+    {
+      "id": "r01",
+      "cs": "CS 16",
+      "standards": [
+        16
+      ],
+      "prompt": "An employer recruits Black workers while landlords enforce segregation. What conclusion follows?",
+      "choices": [
+        "Housing restrictions prevented all northern industrial employment",
+        "Labor recruitment caused equal political participation",
+        "Migration immediately ended institutional discrimination",
+        "Migration offered opportunity alongside new barriers"
+      ],
+      "answer": 3,
+      "explanation": "Jobs could draw Black workers to northern cities while housing discrimination limited where families could live.",
+      "provenance": "newly authored",
+      "source": "../../sources/block-4.html#cs-16",
+      "where": "Look for the causes and effects of the Great Migration. Distinguish the opportunity attracting workers from barriers they encountered.",
+      "hint": "Compare the choices with the historical evidence in the question."
+    },
+    {
+      "id": "r07",
+      "cs": "CS 16",
+      "standards": [
+        16
+      ],
+      "prompt": "An immigration law favors northern Europe over southern Europe. What explains its social meaning?",
+      "choices": [
+        "It gave foreign governments control of American citizenship",
+        "It removed nationality from immigration decisions",
+        "It made ethnic hierarchy part of federal policy",
+        "It guaranteed equal entry for refugees of all origins"
+      ],
+      "answer": 2,
+      "explanation": "It made ethnic hierarchy part of federal policy.",
+      "provenance": "newly authored",
+      "source": "../../sources/block-4.html#cs-16-evidence-5",
+      "where": "Read the highlighted passage beginning “urban race riots. An increase in immigration to.” Use the evidence here to evaluate the scenario.",
+      "hint": "Compare the choices with the historical evidence in the question."
+    },
+    {
+      "id": "r19",
+      "cs": "CS 18",
+      "standards": [
+        18
+      ],
+      "prompt": "How did Great Migration and Harlem Renaissance developments connect?",
+      "choices": [
+        "Cultural innovation eliminated economic motives for migration",
+        "Cultural innovation caused the original creation of Jim Crow",
+        "Population movement prevented musicians from finding new audiences",
+        "Migration sustained urban cultural institutions"
+      ],
+      "answer": 3,
+      "explanation": "Population movement supported institutions sustaining cultural innovation.",
+      "provenance": "newly authored",
+      "source": "../../sources/block-4.html#cs-18-evidence-1",
+      "where": "Read the highlighted passage beginning “The passage of the Jim Crow laws and.” Use the evidence here to evaluate the scenario.",
+      "hint": "Compare the choices with the historical evidence in the question."
+    },
+    {
+      "id": "r29",
+      "cs": "CS 18",
+      "standards": [
+        18
+      ],
+      "prompt": "What evidence would best test Prohibition's effectiveness beyond its legal adoption?",
+      "choices": [
+        "Consumption trends, enforcement costs, and illegal-market activity",
+        "The date Congress proposed the Eighteenth Amendment",
+        "The number of speeches praising constitutional amendment procedures",
+        "The number of states represented in the national legislature"
+      ],
+      "answer": 0,
+      "explanation": "Consumption trends, enforcement costs, and illegal-market activity.",
+      "provenance": "newly authored",
+      "source": "../../sources/block-4.html#cs-18",
+      "where": "Under “Cultural movements, suffrage, and Prohibition,” read Historical explanation and Reasoning goal. Apply the historical relationship to this scenario.",
+      "hint": "Compare the choices with the historical evidence in the question."
+    },
+    {
+      "id": "r25",
+      "cs": "CS 18",
+      "standards": [
+        18
+      ],
+      "prompt": "How did women's greater political participation affect public life?",
+      "choices": [
+        "New voters could influence parties and reform agendas",
+        "Women's voting eliminated differences of class and race",
+        "Women's votes formed a single constituency with a uniform national program",
+        "Enfranchisement affected formal voting rules without changing party incentives"
+      ],
+      "answer": 0,
+      "explanation": "New voters could influence parties and reform agendas.",
+      "provenance": "newly authored",
+      "source": "../../sources/block-4.html#cs-18-evidence-1",
+      "where": "Read the highlighted passage beginning “The passage of the Jim Crow laws and.” Use the evidence here to evaluate the scenario.",
+      "hint": "Compare the choices with the historical evidence in the question."
+    },
+    {
+      "id": "r03",
+      "cs": "CS 16",
+      "standards": [
+        16
+      ],
+      "prompt": "A strike is labeled a foreign revolutionary conspiracy without evidence. What dynamic appears?",
+      "choices": [
+        "Fear of radicalism strengthened unions.",
+        "Immigration restrictions transferred oversight of labor disputes to international organizations.",
+        "Workers gained new legal protections because employers accepted the allegations as false.",
+        "Fear of radicalism was used to discredit labor organizing."
+      ],
+      "answer": 3,
+      "explanation": "Fear of radicalism delegitimized labor protest.",
+      "provenance": "newly authored",
+      "source": "../../sources/block-4.html#cs-16-evidence-5",
+      "where": "Read the highlighted passage beginning “urban race riots. An increase in immigration to.” Use the evidence here to evaluate the scenario.",
+      "hint": "Compare the choices with the historical evidence in the question."
+    },
+    {
+      "id": "r02",
+      "cs": "CS 16",
+      "standards": [
+        16
+      ],
+      "prompt": "Why did the revived Klan target immigrants and religious minorities?",
+      "choices": [
+        "Immigration laws granted newcomers superior voting rights",
+        "Religious diversity ended competition for urban housing",
+        "Nativist ideas defined national belonging narrowly",
+        "Industrial unions required religious exclusion nationally"
+      ],
+      "answer": 2,
+      "explanation": "Nativist ideas defined national belonging narrowly.",
+      "provenance": "newly authored",
+      "source": "../../sources/block-4.html#cs-16-evidence-5",
+      "where": "Read the highlighted passage beginning “urban race riots. An increase in immigration to.” Use the evidence here to evaluate the scenario.",
+      "hint": "Compare the choices with the historical evidence in the question."
     },
     {
       "id": "r17",
@@ -298,7 +386,10 @@
       ],
       "answer": 3,
       "explanation": "Private consumption stimulated changes in public infrastructure.",
-      "provenance": "newly authored"
+      "provenance": "newly authored",
+      "source": "../../sources/block-4.html#cs-17",
+      "where": "Under “Consumer production and cultural tensions,” read Historical explanation and Reasoning goal. Apply the historical relationship to this scenario.",
+      "hint": "Compare the choices with the historical evidence in the question."
     },
     {
       "id": "r18",
@@ -308,65 +399,37 @@
       ],
       "prompt": "Why did Harlem Renaissance writing have political significance?",
       "choices": [
-        "Artistic success eliminated racial exclusion across the nation",
-        "Artistic success required rejecting experiences of discrimination",
-        "Cultural expression challenged stereotypes and asserted Black identity",
-        "Cultural expression replaced every campaign for legal equality"
-      ],
-      "answer": 2,
-      "explanation": "Cultural expression challenged stereotypes and asserted Black identity.",
-      "provenance": "newly authored"
-    },
-    {
-      "id": "r19",
-      "cs": "CS 18",
-      "standards": [
-        18
-      ],
-      "prompt": "How did Great Migration and Harlem Renaissance developments connect?",
-      "choices": [
-        "Cultural innovation eliminated economic motives for migration",
-        "Cultural innovation caused the original creation of Jim Crow",
-        "Population movement supported institutions sustaining cultural innovation",
-        "Population movement prevented musicians from finding new audiences"
-      ],
-      "answer": 2,
-      "explanation": "Population movement supported institutions sustaining cultural innovation.",
-      "provenance": "newly authored"
-    },
-    {
-      "id": "r20",
-      "cs": "CS 18",
-      "standards": [
-        18
-      ],
-      "prompt": "A woman votes but faces occupational exclusion. What distinction matters?",
-      "choices": [
-        "Occupational exclusion ended the constitutional right to vote",
-        "Political enfranchisement did not ensure full social equality",
-        "Political enfranchisement applied only to unemployed women",
-        "Occupational exclusion meant the suffrage amendment was unratified"
+        "Literary work mainly provided a factual count of northern migration.",
+        "Literary work challenged racial stereotypes and asserted identity.",
+        "Cultural publications preserved established views of race in national politics.",
+        "The movement shifted attention from artists to debates about industrial tariffs."
       ],
       "answer": 1,
-      "explanation": "Political enfranchisement did not ensure full social equality.",
-      "provenance": "newly authored"
+      "explanation": "Cultural expression challenged stereotypes and asserted Black identity.",
+      "provenance": "newly authored",
+      "source": "../../sources/block-4.html#cs-18-evidence-1",
+      "where": "Read the highlighted passage beginning “The passage of the Jim Crow laws and.” Use the evidence here to evaluate the scenario.",
+      "hint": "Compare the choices with the historical evidence in the question."
     },
     {
-      "id": "r21",
-      "cs": "CS 18",
+      "id": "r08",
+      "cs": "CS 16",
       "standards": [
-        18
+        16
       ],
-      "prompt": "Why did Prohibition's enforcement costs affect public support?",
+      "prompt": "Why did deportations during the Red Scare raise civil-liberties concerns?",
       "choices": [
-        "Persistent illegal markets weakened confidence in the policy",
-        "Persistent illegal markets proved alcohol demand had vanished",
-        "Enforcement costs required constitutional prohibition to become permanent",
-        "Enforcement costs guaranteed universal obedience to federal law"
+        "Immigration status made claims about evidence separate from civil liberties",
+        "Association could substitute for proof of unlawful conduct",
+        "Deportation procedures supplied safeguards beyond ordinary criminal trials",
+        "Political beliefs had no role in investigations of radicals"
       ],
-      "answer": 0,
-      "explanation": "Persistent illegal markets weakened confidence in the policy.",
-      "provenance": "newly authored"
+      "answer": 1,
+      "explanation": "Association could substitute for proof of unlawful conduct.",
+      "provenance": "newly authored",
+      "source": "../../sources/block-4.html#cs-16-evidence-5",
+      "where": "Read the highlighted passage beginning “urban race riots. An increase in immigration to.” Use the evidence here to evaluate the scenario.",
+      "hint": "Compare the choices with the historical evidence in the question."
     },
     {
       "id": "r22",
@@ -376,31 +439,57 @@
       ],
       "prompt": "Compare suffrage reform with Prohibition as social change.",
       "choices": [
-        "Both used amendments, but pursued different changes in behavior and power",
-        "Both guaranteed equal economic outcomes across all communities",
-        "Both removed federal authority to regulate public affairs",
-        "Both immediately resolved disputes over cultural and political inclusion"
+        "Both expanded voting through amendments.",
+        "Both dealt with public health by giving federal authorities greater control over working conditions.",
+        "Both used amendments, one for voting and one for alcohol policy.",
+        "Both sought to regulate elections by restricting which state and local laws could govern voting."
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Both used amendments, but pursued different changes in behavior and power.",
-      "provenance": "newly authored"
+      "provenance": "newly authored",
+      "source": "../../sources/block-4.html#cs-18-evidence-1",
+      "where": "Read the highlighted passage beginning “The passage of the Jim Crow laws and.” Use the evidence here to evaluate the scenario.",
+      "hint": "Compare the choices with the historical evidence in the question."
     },
     {
-      "id": "r23",
+      "id": "r04",
+      "cs": "CS 16",
+      "standards": [
+        16
+      ],
+      "prompt": "A migrant leaves a Southern city with segregated public facilities. In a Northern city the migrant finds a factory job but is excluded from many neighborhoods. Which inference best fits both experiences?",
+      "choices": [
+        "Employment barriers replaced housing barriers in northern cities.",
+        "Racial exclusion persisted through different institutions.",
+        "Housing access improved wherever factory wages increased.",
+        "Northern restrictions mainly came from laws segregating public facilities."
+      ],
+      "answer": 1,
+      "explanation": "Jim Crow regulated public life in the South. Housing discrimination could persist in Northern communities despite new job opportunities.",
+      "provenance": "newly authored",
+      "source": "../../sources/block-4.html#cs-16",
+      "where": "Read the Great Migration discussion. Compare conditions migrants left with housing and employment conditions at their destinations.",
+      "hint": "Compare the choices with the historical evidence in the question."
+    },
+    {
+      "id": "r26",
       "cs": "CS 18",
       "standards": [
         18
       ],
-      "prompt": "What does repeal of Prohibition show about constitutional change?",
+      "prompt": "Which conclusion best connects the decade's major social movements?",
       "choices": [
-        "Judicial appointments are the sole method for repealing amendments",
-        "Later amendments can reverse an earlier national policy",
-        "Presidential disagreement automatically removes constitutional amendments",
-        "Local elections can invalidate amendments without national action"
+        "Expanded rights and new opportunities met resistance.",
+        "Cultural movements operated apart from political disputes.",
+        "Civic reform resulted in shared access to political power across groups.",
+        "Resistance declined as new opportunities ended disputes over participation."
       ],
-      "answer": 1,
-      "explanation": "Later amendments can reverse an earlier national policy.",
-      "provenance": "newly authored"
+      "answer": 0,
+      "explanation": "Expanded participation coexisted with resistance and unresolved inequality.",
+      "provenance": "newly authored",
+      "source": "../../sources/block-4.html#cs-18-evidence-1",
+      "where": "Read the highlighted passage beginning “The passage of the Jim Crow laws and.” Use the evidence here to evaluate the scenario.",
+      "hint": "Compare the choices with the historical evidence in the question."
     },
     {
       "id": "r24",
@@ -411,47 +500,36 @@
       "prompt": "Why did jazz's wider popularity matter beyond entertainment?",
       "choices": [
         "Popular music replaced formal campaigns for voting access",
+        "Popular music stopped migration from southern rural communities",
         "African American cultural innovation influenced national life",
-        "African American cultural innovation ended segregation in every venue",
-        "Popular music stopped migration from southern rural communities"
+        "African American cultural innovation ended segregation in every venue"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "African American cultural innovation influenced national life.",
-      "provenance": "newly authored"
+      "provenance": "newly authored",
+      "source": "../../sources/block-4.html#cs-18-evidence-1",
+      "where": "Read the highlighted passage beginning “The passage of the Jim Crow laws and.” Use the evidence here to evaluate the scenario.",
+      "hint": "Compare the choices with the historical evidence in the question."
     },
     {
-      "id": "r25",
-      "cs": "CS 18",
+      "id": "r12",
+      "cs": "CS 17",
       "standards": [
-        18
+        17
       ],
-      "prompt": "How did women's greater political participation affect public life?",
+      "prompt": "A rural family hears the same program as urban listeners. What changed?",
       "choices": [
-        "New voters could influence parties and reform agendas",
-        "Enfranchisement affected formal voting rules without changing party incentives",
-        "Women's votes formed a single constituency with a uniform national program",
-        "Women's voting eliminated differences of class and race"
-      ],
-      "answer": 0,
-      "explanation": "New voters could influence parties and reform agendas.",
-      "provenance": "newly authored"
-    },
-    {
-      "id": "r26",
-      "cs": "CS 18",
-      "standards": [
-        18
-      ],
-      "prompt": "Which conclusion best connects the decade's major social movements?",
-      "choices": [
-        "Cultural innovation produced uniform agreement about social values",
-        "Cultural innovation removed political conflict from urban communities",
-        "Expanded participation made federal reforms unnecessary thereafter",
-        "Expanded participation coexisted with resistance and unresolved inequality"
+        "Broadcasting removed the need for regional markets",
+        "Broadcasting made every household equally wealthy",
+        "Communication ended rural religious and cultural traditions",
+        "Communication linked audiences across geographic distance"
       ],
       "answer": 3,
-      "explanation": "Expanded participation coexisted with resistance and unresolved inequality.",
-      "provenance": "newly authored"
+      "explanation": "Communication linked audiences across geographic distance.",
+      "provenance": "newly authored",
+      "source": "../../sources/block-4.html#cs-17",
+      "where": "Under “Consumer production and cultural tensions,” read Historical explanation and Reasoning goal. Apply the historical relationship to this scenario.",
+      "hint": "Compare the choices with the historical evidence in the question."
     },
     {
       "id": "r27",
@@ -461,65 +539,77 @@
       ],
       "prompt": "A newspaper portrays all immigrants as disloyal during labor unrest. What effect could this framing have?",
       "choices": [
-        "The framing narrowed attention to independently documented individual misconduct",
-        "The framing reduced support for nationality-based admission restrictions",
         "It could encourage exclusion by generalizing political suspicion",
-        "It could eliminate the influence of nativist organizations"
+        "It could eliminate the influence of nativist organizations",
+        "The framing narrowed attention to independently documented individual misconduct",
+        "The framing reduced support for nationality-based admission restrictions"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "It could encourage exclusion by generalizing political suspicion.",
-      "provenance": "newly authored"
+      "provenance": "newly authored",
+      "source": "../../sources/block-4.html#cs-16-evidence-5",
+      "where": "Read the highlighted passage beginning “urban race riots. An increase in immigration to.” Use the evidence here to evaluate the scenario.",
+      "hint": "Compare the choices with the historical evidence in the question."
     },
     {
-      "id": "r28",
+      "id": "r20",
+      "cs": "CS 18",
+      "standards": [
+        18
+      ],
+      "prompt": "A woman votes but faces occupational exclusion. What distinction matters?",
+      "choices": [
+        "Occupational exclusion ended the constitutional right to vote",
+        "Occupational exclusion meant the suffrage amendment was unratified",
+        "Political enfranchisement did not ensure full social equality",
+        "Political enfranchisement applied only to unemployed women"
+      ],
+      "answer": 2,
+      "explanation": "Political enfranchisement did not ensure full social equality.",
+      "provenance": "newly authored",
+      "source": "../../sources/block-4.html#cs-18-evidence-1",
+      "where": "Read the highlighted passage beginning “The passage of the Jim Crow laws and.” Use the evidence here to evaluate the scenario.",
+      "hint": "Compare the choices with the historical evidence in the question."
+    },
+    {
+      "id": "r16",
       "cs": "CS 17",
       "standards": [
         17
       ],
-      "prompt": "Why might expanded advertising increase installment buying?",
+      "prompt": "How did talking films contribute to cultural change?",
       "choices": [
-        "Advertising usually reduced interest in purchases financed through credit",
-        "Installment purchases chiefly resulted from advertisers discouraging consumer aspirations",
-        "Consumer aspirations could exceed immediately available household cash",
-        "Consumer aspirations automatically removed the cost of credit"
+        "They spread entertainment and social models",
+        "They made public debate over morality disappear",
+        "They prohibited regional audiences from viewing common stories",
+        "They returned entertainment mainly to household production"
       ],
-      "answer": 2,
-      "explanation": "Consumer aspirations could exceed immediately available household cash.",
-      "provenance": "newly authored"
+      "answer": 0,
+      "explanation": "They expanded shared entertainment and public models of behavior.",
+      "provenance": "newly authored",
+      "source": "../../sources/block-4.html#cs-17-evidence-3",
+      "where": "Read the highlighted passage beginning “wider circulation of newspapers and magazines; These innovations.” Use the evidence here to evaluate the scenario.",
+      "hint": "Compare the choices with the historical evidence in the question."
     },
     {
-      "id": "r29",
-      "cs": "CS 18",
+      "id": "r13",
+      "cs": "CS 17",
       "standards": [
-        18
+        17
       ],
-      "prompt": "What evidence would best test Prohibition's effectiveness beyond its legal adoption?",
+      "prompt": "Why could modernization increase cultural tension?",
       "choices": [
-        "The date Congress proposed the Eighteenth Amendment",
-        "The number of states represented in the national legislature",
-        "The number of speeches praising constitutional amendment procedures",
-        "Consumption trends, enforcement costs, and illegal-market activity"
+        "New behavior challenged established expectations about authority",
+        "Improved transport prevented younger people from traveling independently",
+        "New behavior eliminated every distinction between generations",
+        "Improved transport required agreement on religious teaching"
       ],
-      "answer": 3,
-      "explanation": "Consumption trends, enforcement costs, and illegal-market activity.",
-      "provenance": "newly authored"
-    },
-    {
-      "id": "r30",
-      "cs": "CS 18",
-      "standards": [
-        18
-      ],
-      "prompt": "A historian links Black urban newspapers, readers, and migration. What explanation follows?",
-      "choices": [
-        "Newspapers required all Black residents to settle in Harlem",
-        "Migration expanded networks for cultural and political expression",
-        "Migration made discriminatory employment practices disappear",
-        "Newspapers replaced the economic motives for leaving the South"
-      ],
-      "answer": 1,
-      "explanation": "Migration expanded networks for cultural and political expression.",
-      "provenance": "newly authored"
+      "answer": 0,
+      "explanation": "New behavior challenged established expectations about authority.",
+      "provenance": "newly authored",
+      "source": "../../sources/block-4.html#cs-17-evidence-3",
+      "where": "Read the highlighted passage beginning “wider circulation of newspapers and magazines; These innovations.” Use the evidence here to evaluate the scenario.",
+      "hint": "Compare the choices with the historical evidence in the question."
     }
   ]
 }</script><script>const assignment=JSON.parse(document.getElementById("assignment-data").textContent);window.BLOCK_CONFIG=assignment.config;window.BLOCK_QUESTIONS=assignment.questions;</script><script src="../../shared/core.js"></script><script src="../../shared/app.js"></script></body></html>

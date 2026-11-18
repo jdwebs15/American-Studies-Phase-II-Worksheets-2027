@@ -1,83 +1,85 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>American Studies Phase II</title><link rel="stylesheet" href="styles.css"></head><body><main>
-<header><p class="eyebrow">AMERICAN STUDIES • PHASE II</p><h1 id="pageTitle">Assignment</h1><p id="pageDescription"></p><div class="rule"><strong>How this assignment is scored:</strong> <span id="scoringText"></span></div></header>
-<section class="panel" id="studentPanel"><h2>Student information</h2><div class="form"><label>Full name<input id="studentName" autocomplete="name"></label><label>Class period<select id="period"><option value="">Choose</option><option>Period 1</option><option>Period 2</option><option>Period 3</option><option>Period 4</option><option>Period 5</option><option>Period 6</option><option>Period 7</option><option>Period 8</option></select></label><label>School email<input id="email" type="email" autocomplete="email"></label></div><div class="actions"><button id="startBtn">Start / Continue</button><button id="loadBtn" class="secondary">Load previous work</button><button id="saveBtn" class="secondary">Save progress</button><button id="resetBtn" class="danger">Reset assignment</button></div><p id="saveStatus" class="status"></p></section>
-<section class="panel practice"><strong>Practice focus:</strong> <span id="practiceText"></span></section>
-<section id="workspace" class="hidden"><div class="stats"><div><span>Mastered</span><strong id="progressStat">0 / 0</strong></div><div><span id="scoreLabel">Accuracy</span><strong id="scoreStat">100%</strong></div><div><span>Active time</span><strong id="runtimeStat">0:00</strong></div></div><article id="questionCard" class="question"></article></section>
-<section id="completion" class="panel completion hidden"><p class="eyebrow">MASTERY TICKET</p><h2>Assignment mastered</h2><p id="completionSummary"></p><button id="submitBtn">Submit mastery ticket</button><p id="submitStatus" class="status"></p></section>
-</main><script id="assignment-data" type="application/json">{
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>American Studies Phase II</title><link rel="stylesheet" href="../../shared/styles.css"></head><body><main><a href="../../index.html">← All assignments</a><header><p class="eyebrow">American Studies / Phase II</p><h1 id="title"></h1><p id="description"></p></header><form id="identity"><h2>Ready to begin?</h2><label>Student name<input id="studentName" autocomplete="name" required maxlength="100"></label><label>Class period<select id="period" required><option value="">Select a period</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option></select></label><label>School email<input id="email" type="email" autocomplete="email" required maxlength="254"></label><div class="actions"><button type="submit">Start / Continue</button><button type="button" id="loadCloud" class="secondary">Load Previous from server</button><label class="fileLabel">Load progress file<input type="file" id="loadFile" accept=".json,application/json"></label></div><p>Start / Continue restores saved work on this device. Use your school email consistently. Progress files let you move work between devices.</p></form><section id="workspace" hidden><p id="stats" aria-live="polite"></p><p id="runStatus" role="status"></p><article id="questionCard" class="card"></article><section id="ticket" aria-label="Assignment result" hidden></section><div class="actions"><button id="save">Save Progress</button><button id="download" class="secondary">Download progress</button><button id="restart" class="secondary">New reshuffled run</button></div></section><p id="saveStatus" role="status" aria-live="polite"></p></main><script id="assignment-data" type="application/json">{
   "config": {
-    "assignmentKey": "AS-P2-B4-CS16–18-VOCAB-2027",
+    "assignmentKey": "AS-P2-B4-CS16–18-VOCAB-2027-V4",
     "title": "Block 4 Vocabulary — Migration, Culture, and the 1920s",
     "description": "CS 16–18 • Phase II correctable vocabulary mastery • 28 questions.",
-    "practice": "Use feedback and hints to master the essential vocabulary for CS 16–18."
+    "practice": "Use feedback and hints to master the essential vocabulary for CS 16–18.",
+    "type": "vocabulary"
   },
   "questions": [
     {
-      "id": "v01",
-      "cs": "CS 16",
-      "topic": "CS 16 Vocabulary",
-      "prompt": "Which term matches this definition? Mass movement of African Americans from the rural South to northern cities",
+      "id": "v10",
+      "cs": "CS 17",
+      "topic": "CS 17 Vocabulary",
+      "prompt": "Which term matches this definition? Large-scale manufacture of standardized goods",
       "choices": [
-        "Great Migration",
-        "Communism",
-        "Standard of Living",
-        "Jazz"
-      ],
-      "answer": 0,
-      "source": "https://www.archives.gov/research/african-americans/migrations/great-migration",
-      "where": "Read the definition and destinations.",
-      "explanation": "It reshaped northern cities economically and culturally.",
-      "hint": "Identify the exact historical term described by the definition, then eliminate terms from other events or concepts."
-    },
-    {
-      "id": "v02",
-      "cs": "CS 16",
-      "topic": "CS 16 Vocabulary",
-      "prompt": "Which term matches this definition? A system of laws and customs enforcing racial segregation",
-      "choices": [
-        "Deportation",
-        "Jim Crow",
-        "Mass Media",
-        "Cultural Diffusion"
+        "19th Amendment",
+        "Mass Production",
+        "Talking Picture",
+        "Unintended Consequence"
       ],
       "answer": 1,
-      "source": "https://www.loc.gov/classroom-materials/united-states-history-primary-source-timeline/progressive-era-to-new-era-1900-1929/",
-      "where": "Find the system migrants sought to escape.",
-      "explanation": "Jim Crow maintained white supremacy through law and practice.",
+      "explanation": "Standardization and machinery make large quantities efficiently.",
       "hint": "Identify the exact historical term described by the definition, then eliminate terms from other events or concepts."
     },
     {
-      "id": "v03",
-      "cs": "CS 16",
-      "topic": "CS 16 Vocabulary",
-      "prompt": "Which term matches this definition? Hostility toward immigrants combined with preference for native-born people",
-      "choices": [
-        "Lynching",
-        "Commercial Radio",
-        "Nativism",
-        "Suffrage"
-      ],
-      "answer": 2,
-      "source": "https://www.loc.gov/classroom-materials/united-states-history-primary-source-timeline/progressive-era-to-new-era-1900-1929/",
-      "where": "Read about anti-immigrant attitudes.",
-      "explanation": "Nativists portray newcomers as threats.",
-      "hint": "Identify the exact historical term described by the definition, then eliminate terms from other events or concepts."
-    },
-    {
-      "id": "v04",
-      "cs": "CS 16",
-      "topic": "CS 16 Vocabulary",
-      "prompt": "Which term matches this definition? A numerical limit on entrants from particular nations or regions",
+      "id": "v20",
+      "cs": "CS 18",
+      "topic": "CS 18 Vocabulary",
+      "prompt": "Which term matches this definition? The right to vote",
       "choices": [
         "Assembly Line",
-        "Talking Picture",
-        "19th Amendment",
-        "Immigration Quota"
+        "Nativism",
+        "Bootlegging",
+        "Suffrage"
       ],
       "answer": 3,
-      "source": "https://www.loc.gov/classroom-materials/united-states-history-primary-source-timeline/progressive-era-to-new-era-1900-1929/",
-      "where": "Find restriction policies of the 1920s.",
-      "explanation": "Quotas restricted immigration using nationality-based limits.",
+      "explanation": "Suffrage means voting rights.",
+      "hint": "Identify the exact historical term described by the definition, then eliminate terms from other events or concepts."
+    },
+    {
+      "id": "v19",
+      "cs": "CS 18",
+      "topic": "CS 18 Vocabulary",
+      "prompt": "Which term matches this definition? Spread of cultural traits from one group or place to others",
+      "choices": [
+        "Assimilation",
+        "Cultural diffusion",
+        "Cultural preservation",
+        "Residential segregation"
+      ],
+      "answer": 1,
+      "explanation": "Media and migration spread Black cultural contributions.",
+      "hint": "Identify the exact historical term described by the definition, then eliminate terms from other events or concepts."
+    },
+    {
+      "id": "v12",
+      "cs": "CS 17",
+      "topic": "CS 17 Vocabulary",
+      "prompt": "Which term matches this definition? The level of material comfort and access to goods and services",
+      "choices": [
+        "Great Migration",
+        "Standard of Living",
+        "Harlem Renaissance",
+        "18th Amendment"
+      ],
+      "answer": 1,
+      "explanation": "It measures material conditions, not just income.",
+      "hint": "Identify the exact historical term described by the definition, then eliminate terms from other events or concepts."
+    },
+    {
+      "id": "v24",
+      "cs": "CS 18",
+      "topic": "CS 18 Vocabulary",
+      "prompt": "Which term matches this definition? A hidden illegal drinking establishment",
+      "choices": [
+        "Mass Media",
+        "Great Migration",
+        "Speakeasy",
+        "Deportation"
+      ],
+      "answer": 2,
+      "explanation": "Speakeasies sold alcohol despite Prohibition.",
       "hint": "Identify the exact historical term described by the definition, then eliminate terms from other events or concepts."
     },
     {
@@ -86,66 +88,43 @@
       "topic": "CS 16 Vocabulary",
       "prompt": "Which term matches this definition? A period of intense fear of communism and radical revolution",
       "choices": [
-        "Red Scare",
-        "Mass Production",
         "Social Norm",
-        "Prohibition"
+        "Prohibition",
+        "Red Scare",
+        "Mass Production"
       ],
-      "answer": 0,
-      "source": "https://www.loc.gov/classroom-materials/immigration/polish-russian/political-and-social-issues/red-scare/",
-      "where": "Read the description of postwar radical fears.",
+      "answer": 2,
       "explanation": "Fear of subversion drove raids, arrests, and deportations.",
       "hint": "Identify the exact historical term described by the definition, then eliminate terms from other events or concepts."
     },
     {
-      "id": "v06",
-      "cs": "CS 16",
-      "topic": "CS 16 Vocabulary",
-      "prompt": "Which term matches this definition? An ideology associated with collective ownership and revolutionary change",
+      "id": "v17",
+      "cs": "CS 18",
+      "topic": "CS 18 Vocabulary",
+      "prompt": "Which term matches this definition? A Black cultural flowering in art, literature, and music",
       "choices": [
-        "Consumer Culture",
         "Communism",
-        "Harlem Renaissance",
-        "18th Amendment"
-      ],
-      "answer": 1,
-      "source": "https://www.loc.gov/classroom-materials/immigration/polish-russian/political-and-social-issues/red-scare/",
-      "where": "Read why the Russian Revolution alarmed Americans.",
-      "explanation": "Communism became the ideological focus of postwar fears.",
-      "hint": "Identify the exact historical term described by the definition, then eliminate terms from other events or concepts."
-    },
-    {
-      "id": "v07",
-      "cs": "CS 16",
-      "topic": "CS 16 Vocabulary",
-      "prompt": "Which term matches this definition? Government removal of a noncitizen from the country",
-      "choices": [
-        "Standard of Living",
-        "Jazz",
-        "Deportation",
-        "Speakeasy"
-      ],
-      "answer": 2,
-      "source": "https://www.loc.gov/classroom-materials/immigration/polish-russian/political-and-social-issues/red-scare/",
-      "where": "Find what happened to some suspected radicals.",
-      "explanation": "Deportation expels a noncitizen from national territory.",
-      "hint": "Identify the exact historical term described by the definition, then eliminate terms from other events or concepts."
-    },
-    {
-      "id": "v08",
-      "cs": "CS 16",
-      "topic": "CS 16 Vocabulary",
-      "prompt": "Which term matches this definition? Mob killing carried out without lawful trial",
-      "choices": [
-        "Mass Media",
-        "Cultural Diffusion",
-        "Bootlegging",
-        "Lynching"
+        "Prohibition",
+        "Modernism",
+        "Harlem Renaissance"
       ],
       "answer": 3,
-      "source": "https://www.loc.gov/classroom-materials/united-states-history-primary-source-timeline/progressive-era-to-new-era-1900-1929/",
-      "where": "Read evidence of racial violence.",
-      "explanation": "Lynching was racial terror outside due process.",
+      "explanation": "It celebrated Black identity and confronted injustice.",
+      "hint": "Identify the exact historical term described by the definition, then eliminate terms from other events or concepts."
+    },
+    {
+      "id": "v16",
+      "cs": "CS 17",
+      "topic": "CS 17 Vocabulary",
+      "prompt": "Which term matches this definition? A shared expectation about acceptable behavior",
+      "choices": [
+        "Social Norm",
+        "Unintended Consequence",
+        "19th Amendment",
+        "Red Scare"
+      ],
+      "answer": 0,
+      "explanation": "Rapid cultural change can conflict with established expectations.",
       "hint": "Identify the exact historical term described by the definition, then eliminate terms from other events or concepts."
     },
     {
@@ -160,26 +139,127 @@
         "Organized Crime"
       ],
       "answer": 0,
-      "source": "https://www.loc.gov/classroom-materials/united-states-history-primary-source-timeline/progressive-era-to-new-era-1900-1929/",
-      "where": "Find the manufacturing innovation.",
       "explanation": "Assembly lines support fast mass production.",
       "hint": "Identify the exact historical term described by the definition, then eliminate terms from other events or concepts."
     },
     {
-      "id": "v10",
-      "cs": "CS 17",
-      "topic": "CS 17 Vocabulary",
-      "prompt": "Which term matches this definition? Large-scale manufacture of standardized goods",
+      "id": "v26",
+      "cs": "CS 18",
+      "topic": "CS 18 Vocabulary",
+      "prompt": "Which term matches this definition? Coordinated criminal enterprise operating for profit",
       "choices": [
-        "Talking Picture",
-        "Mass Production",
-        "19th Amendment",
-        "Unintended Consequence"
+        "Nativism",
+        "Assembly Line",
+        "Organized Crime",
+        "Talking Picture"
+      ],
+      "answer": 2,
+      "explanation": "Illegal alcohol created lucrative markets for criminal organizations.",
+      "hint": "Identify the exact historical term described by the definition, then eliminate terms from other events or concepts."
+    },
+    {
+      "id": "v23",
+      "cs": "CS 18",
+      "topic": "CS 18 Vocabulary",
+      "prompt": "Which term matches this definition? National Prohibition",
+      "choices": [
+        "Standard of Living",
+        "18th Amendment",
+        "Communism",
+        "Modernism"
       ],
       "answer": 1,
-      "source": "https://www.loc.gov/classroom-materials/united-states-history-primary-source-timeline/progressive-era-to-new-era-1900-1929/",
-      "where": "Connect assembly lines with output.",
-      "explanation": "Standardization and machinery make large quantities efficiently.",
+      "explanation": "The 18th Amendment created the national alcohol ban.",
+      "hint": "Identify the exact historical term described by the definition, then eliminate terms from other events or concepts."
+    },
+    {
+      "id": "v02",
+      "cs": "CS 16",
+      "topic": "CS 16 Vocabulary",
+      "prompt": "Which term matches this definition? A system of laws and customs enforcing racial segregation",
+      "choices": [
+        "Jim Crow",
+        "Mass Media",
+        "Cultural Diffusion",
+        "Deportation"
+      ],
+      "answer": 0,
+      "explanation": "Jim Crow maintained white supremacy through law and practice.",
+      "hint": "Identify the exact historical term described by the definition, then eliminate terms from other events or concepts."
+    },
+    {
+      "id": "v15",
+      "cs": "CS 17",
+      "topic": "CS 17 Vocabulary",
+      "prompt": "Which term matches this definition? A motion picture synchronized with recorded sound",
+      "choices": [
+        "Talking Picture",
+        "Suffrage",
+        "Organized Crime",
+        "Immigration Quota"
+      ],
+      "answer": 0,
+      "explanation": "Sound transformed movies and mass entertainment.",
+      "hint": "Identify the exact historical term described by the definition, then eliminate terms from other events or concepts."
+    },
+    {
+      "id": "v03",
+      "cs": "CS 16",
+      "topic": "CS 16 Vocabulary",
+      "prompt": "Which term matches this definition? Hostility toward immigrants combined with preference for native-born people",
+      "choices": [
+        "Suffrage",
+        "Nativism",
+        "Commercial Radio",
+        "Lynching"
+      ],
+      "answer": 1,
+      "explanation": "Nativists portray newcomers as threats.",
+      "hint": "Identify the exact historical term described by the definition, then eliminate terms from other events or concepts."
+    },
+    {
+      "id": "v21",
+      "cs": "CS 18",
+      "topic": "CS 18 Vocabulary",
+      "prompt": "Which term matches this definition? Denial of voting rights on account of sex",
+      "choices": [
+        "Mass Production",
+        "Organized Crime",
+        "Immigration Quota",
+        "19th Amendment"
+      ],
+      "answer": 3,
+      "explanation": "It constitutionally protected women's suffrage.",
+      "hint": "Identify the exact historical term described by the definition, then eliminate terms from other events or concepts."
+    },
+    {
+      "id": "v04",
+      "cs": "CS 16",
+      "topic": "CS 16 Vocabulary",
+      "prompt": "Which term matches this definition? A numerical limit on entrants from particular nations or regions",
+      "choices": [
+        "Assembly Line",
+        "Talking Picture",
+        "19th Amendment",
+        "Immigration Quota"
+      ],
+      "answer": 3,
+      "explanation": "Quotas restricted immigration using nationality-based limits.",
+      "hint": "Identify the exact historical term described by the definition, then eliminate terms from other events or concepts."
+    },
+    {
+      "id": "v27",
+      "cs": "CS 18",
+      "topic": "CS 18 Vocabulary",
+      "prompt": "Which term matches this definition? An unplanned result of a policy or action",
+      "choices": [
+        "Mass Production",
+        "Unintended Consequence",
+        "Social Norm",
+        "Immigration Quota"
+      ],
+      "answer": 1,
+      "explanation": "Policies can create effects their supporters did not intend.",
       "hint": "Identify the exact historical term described by the definition, then eliminate terms from other events or concepts."
     },
     {
@@ -188,32 +268,73 @@
       "topic": "CS 17 Vocabulary",
       "prompt": "Which term matches this definition? A society emphasizing purchasing and using widely marketed goods",
       "choices": [
-        "Social Norm",
-        "Prohibition",
         "Consumer Culture",
-        "Modernism"
+        "Social Norm",
+        "Modernism",
+        "Prohibition"
       ],
-      "answer": 2,
-      "source": "https://www.loc.gov/classroom-materials/united-states-history-primary-source-timeline/progressive-era-to-new-era-1900-1929/",
-      "where": "Read about goods, media, and advertising.",
+      "answer": 0,
       "explanation": "Mass production and advertising encouraged buying as part of modern life.",
       "hint": "Identify the exact historical term described by the definition, then eliminate terms from other events or concepts."
     },
     {
-      "id": "v12",
+      "id": "v22",
+      "cs": "CS 18",
+      "topic": "CS 18 Vocabulary",
+      "prompt": "Which term matches this definition? National legal restriction on producing, selling, and transporting alcohol",
+      "choices": [
+        "Consumer Culture",
+        "Prohibition",
+        "Unintended Consequence",
+        "Red Scare"
+      ],
+      "answer": 1,
+      "explanation": "The 18th Amendment and enforcement laws created national Prohibition.",
+      "hint": "Identify the exact historical term described by the definition, then eliminate terms from other events or concepts."
+    },
+    {
+      "id": "v14",
       "cs": "CS 17",
       "topic": "CS 17 Vocabulary",
-      "prompt": "Which term matches this definition? The level of material comfort and access to goods and services",
+      "prompt": "Which term matches this definition? Stations broadcast programming and advertising to mass audiences",
       "choices": [
-        "Harlem Renaissance",
-        "18th Amendment",
-        "Great Migration",
-        "Standard of Living"
+        "Cultural Diffusion",
+        "Bootlegging",
+        "Nativism",
+        "Commercial Radio"
       ],
       "answer": 3,
-      "source": "https://www.loc.gov/classroom-materials/united-states-history-primary-source-timeline/progressive-era-to-new-era-1900-1929/",
-      "where": "Connect prosperity with household life.",
-      "explanation": "It measures material conditions, not just income.",
+      "explanation": "Commercial radio linked entertainment with advertising-supported networks.",
+      "hint": "Identify the exact historical term described by the definition, then eliminate terms from other events or concepts."
+    },
+    {
+      "id": "v25",
+      "cs": "CS 18",
+      "topic": "CS 18 Vocabulary",
+      "prompt": "Which term matches this definition? Illegal production or distribution of alcohol",
+      "choices": [
+        "Jim Crow",
+        "Lynching",
+        "Commercial Radio",
+        "Bootlegging"
+      ],
+      "answer": 3,
+      "explanation": "Bootlegging supplied the black market.",
+      "hint": "Identify the exact historical term described by the definition, then eliminate terms from other events or concepts."
+    },
+    {
+      "id": "v06",
+      "cs": "CS 16",
+      "topic": "CS 16 Vocabulary",
+      "prompt": "Which term matches this definition? An ideology associated with collective ownership and revolutionary change",
+      "choices": [
+        "Consumer Culture",
+        "18th Amendment",
+        "Communism",
+        "Harlem Renaissance"
+      ],
+      "answer": 2,
+      "explanation": "Communism became the ideological focus of postwar fears.",
       "hint": "Identify the exact historical term described by the definition, then eliminate terms from other events or concepts."
     },
     {
@@ -224,81 +345,41 @@
       "choices": [
         "Mass Media",
         "Jazz",
-        "Speakeasy",
-        "Jim Crow"
+        "Jim Crow",
+        "Speakeasy"
       ],
       "answer": 0,
-      "source": "https://www.loc.gov/classroom-materials/united-states-history-primary-source-timeline/progressive-era-to-new-era-1900-1929/",
-      "where": "Find radio, film, newspapers, and magazines.",
       "explanation": "Mass media distributes information and culture broadly.",
       "hint": "Identify the exact historical term described by the definition, then eliminate terms from other events or concepts."
     },
     {
-      "id": "v14",
-      "cs": "CS 17",
-      "topic": "CS 17 Vocabulary",
-      "prompt": "Which term matches this definition? Stations broadcast programming and advertising to mass audiences",
+      "id": "v08",
+      "cs": "CS 16",
+      "topic": "CS 16 Vocabulary",
+      "prompt": "Which term matches this definition? Mob killing carried out without lawful trial",
       "choices": [
         "Cultural Diffusion",
-        "Commercial Radio",
         "Bootlegging",
-        "Nativism"
-      ],
-      "answer": 1,
-      "source": "https://www.loc.gov/classroom-materials/united-states-history-primary-source-timeline/progressive-era-to-new-era-1900-1929/",
-      "where": "Read about radio broadcasting.",
-      "explanation": "Commercial radio linked entertainment with advertising-supported networks.",
-      "hint": "Identify the exact historical term described by the definition, then eliminate terms from other events or concepts."
-    },
-    {
-      "id": "v15",
-      "cs": "CS 17",
-      "topic": "CS 17 Vocabulary",
-      "prompt": "Which term matches this definition? A motion picture synchronized with recorded sound",
-      "choices": [
-        "Suffrage",
-        "Organized Crime",
-        "Talking Picture",
-        "Immigration Quota"
-      ],
-      "answer": 2,
-      "source": "https://www.loc.gov/classroom-materials/united-states-history-primary-source-timeline/progressive-era-to-new-era-1900-1929/",
-      "where": "Find film innovation.",
-      "explanation": "Sound transformed movies and mass entertainment.",
-      "hint": "Identify the exact historical term described by the definition, then eliminate terms from other events or concepts."
-    },
-    {
-      "id": "v16",
-      "cs": "CS 17",
-      "topic": "CS 17 Vocabulary",
-      "prompt": "Which term matches this definition? A shared expectation about acceptable behavior",
-      "choices": [
-        "19th Amendment",
-        "Unintended Consequence",
-        "Red Scare",
-        "Social Norm"
+        "Mass Media",
+        "Lynching"
       ],
       "answer": 3,
-      "source": "https://www.loc.gov/classroom-materials/united-states-history-primary-source-timeline/progressive-era-to-new-era-1900-1929/",
-      "where": "Read about modern changes challenging traditions.",
-      "explanation": "Rapid cultural change can conflict with established expectations.",
+      "explanation": "Lynching was racial terror outside due process.",
       "hint": "Identify the exact historical term described by the definition, then eliminate terms from other events or concepts."
     },
     {
-      "id": "v17",
-      "cs": "CS 18",
-      "topic": "CS 18 Vocabulary",
-      "prompt": "Which term matches this definition? A Black cultural flowering in art, literature, and music",
+      "id": "v01",
+      "cs": "CS 16",
+      "topic": "CS 16 Vocabulary",
+      "prompt": "Which term matches this definition? Mass movement of African Americans from the rural South to northern cities",
       "choices": [
-        "Harlem Renaissance",
-        "Prohibition",
-        "Modernism",
-        "Communism"
+        "Communism",
+        "Jazz",
+        "Great Migration",
+        "Standard of Living"
       ],
-      "answer": 0,
-      "source": "https://www.loc.gov/exhibits/naacp/the-new-negro-movement.html",
-      "where": "Read the New Negro movement overview.",
-      "explanation": "It celebrated Black identity and confronted injustice.",
+      "answer": 2,
+      "explanation": "It reshaped northern cities economically and culturally.",
       "hint": "Identify the exact historical term described by the definition, then eliminate terms from other events or concepts."
     },
     {
@@ -308,167 +389,27 @@
       "prompt": "Which term matches this definition? An African American musical form emphasizing rhythm and improvisation",
       "choices": [
         "18th Amendment",
+        "Deportation",
         "Jazz",
-        "Great Migration",
-        "Deportation"
+        "Great Migration"
       ],
-      "answer": 1,
-      "source": "https://www.loc.gov/exhibits/naacp/the-new-negro-movement.html",
-      "where": "Find music associated with the movement.",
+      "answer": 2,
       "explanation": "Jazz became a defining American art form.",
       "hint": "Identify the exact historical term described by the definition, then eliminate terms from other events or concepts."
     },
     {
-      "id": "v19",
-      "cs": "CS 18",
-      "topic": "CS 18 Vocabulary",
-      "prompt": "Which term matches this definition? Spread of cultural traits from one group or place to others",
+      "id": "v07",
+      "cs": "CS 16",
+      "topic": "CS 16 Vocabulary",
+      "prompt": "Which term matches this definition? Government removal of a noncitizen from the country",
       "choices": [
+        "Deportation",
         "Speakeasy",
-        "Jim Crow",
-        "Cultural Diffusion",
-        "Lynching"
-      ],
-      "answer": 2,
-      "source": "https://www.loc.gov/exhibits/naacp/the-new-negro-movement.html",
-      "where": "Consider how jazz and literature reached national audiences.",
-      "explanation": "Media and migration spread Black cultural contributions.",
-      "hint": "Identify the exact historical term described by the definition, then eliminate terms from other events or concepts."
-    },
-    {
-      "id": "v20",
-      "cs": "CS 18",
-      "topic": "CS 18 Vocabulary",
-      "prompt": "Which term matches this definition? The right to vote",
-      "choices": [
-        "Bootlegging",
-        "Nativism",
-        "Assembly Line",
-        "Suffrage"
-      ],
-      "answer": 3,
-      "source": "https://www.archives.gov/milestone-documents/19th-amendment",
-      "where": "Read what the 19th Amendment protects.",
-      "explanation": "Suffrage means voting rights.",
-      "hint": "Identify the exact historical term described by the definition, then eliminate terms from other events or concepts."
-    },
-    {
-      "id": "v21",
-      "cs": "CS 18",
-      "topic": "CS 18 Vocabulary",
-      "prompt": "Which term matches this definition? Denial of voting rights on account of sex",
-      "choices": [
-        "19th Amendment",
-        "Organized Crime",
-        "Immigration Quota",
-        "Mass Production"
-      ],
-      "answer": 0,
-      "source": "https://www.archives.gov/milestone-documents/19th-amendment",
-      "where": "Read the amendment text.",
-      "explanation": "It constitutionally protected women's suffrage.",
-      "hint": "Identify the exact historical term described by the definition, then eliminate terms from other events or concepts."
-    },
-    {
-      "id": "v22",
-      "cs": "CS 18",
-      "topic": "CS 18 Vocabulary",
-      "prompt": "Which term matches this definition? National legal restriction on producing, selling, and transporting alcohol",
-      "choices": [
-        "Unintended Consequence",
-        "Prohibition",
-        "Red Scare",
-        "Consumer Culture"
-      ],
-      "answer": 1,
-      "source": "https://www.archives.gov/research/investigations/prohibition",
-      "where": "Read the era's basic policy.",
-      "explanation": "The 18th Amendment and enforcement laws created national Prohibition.",
-      "hint": "Identify the exact historical term described by the definition, then eliminate terms from other events or concepts."
-    },
-    {
-      "id": "v23",
-      "cs": "CS 18",
-      "topic": "CS 18 Vocabulary",
-      "prompt": "Which term matches this definition? National Prohibition",
-      "choices": [
-        "Modernism",
-        "Communism",
-        "18th Amendment",
+        "Jazz",
         "Standard of Living"
       ],
-      "answer": 2,
-      "source": "https://www.archives.gov/research/investigations/prohibition",
-      "where": "Find the constitutional basis of Prohibition.",
-      "explanation": "The 18th Amendment created the national alcohol ban.",
-      "hint": "Identify the exact historical term described by the definition, then eliminate terms from other events or concepts."
-    },
-    {
-      "id": "v24",
-      "cs": "CS 18",
-      "topic": "CS 18 Vocabulary",
-      "prompt": "Which term matches this definition? A hidden illegal drinking establishment",
-      "choices": [
-        "Great Migration",
-        "Deportation",
-        "Mass Media",
-        "Speakeasy"
-      ],
-      "answer": 3,
-      "source": "https://www.archives.gov/research/investigations/prohibition",
-      "where": "Read about evasion of the alcohol ban.",
-      "explanation": "Speakeasies sold alcohol despite Prohibition.",
-      "hint": "Identify the exact historical term described by the definition, then eliminate terms from other events or concepts."
-    },
-    {
-      "id": "v25",
-      "cs": "CS 18",
-      "topic": "CS 18 Vocabulary",
-      "prompt": "Which term matches this definition? Illegal production or distribution of alcohol",
-      "choices": [
-        "Bootlegging",
-        "Jim Crow",
-        "Lynching",
-        "Commercial Radio"
-      ],
       "answer": 0,
-      "source": "https://www.archives.gov/research/investigations/prohibition",
-      "where": "Find illegal alcohol activity.",
-      "explanation": "Bootlegging supplied the black market.",
-      "hint": "Identify the exact historical term described by the definition, then eliminate terms from other events or concepts."
-    },
-    {
-      "id": "v26",
-      "cs": "CS 18",
-      "topic": "CS 18 Vocabulary",
-      "prompt": "Which term matches this definition? Coordinated criminal enterprise operating for profit",
-      "choices": [
-        "Nativism",
-        "Organized Crime",
-        "Assembly Line",
-        "Talking Picture"
-      ],
-      "answer": 1,
-      "source": "https://www.archives.gov/research/investigations/prohibition",
-      "where": "Read about criminal networks during Prohibition.",
-      "explanation": "Illegal alcohol created lucrative markets for criminal organizations.",
-      "hint": "Identify the exact historical term described by the definition, then eliminate terms from other events or concepts."
-    },
-    {
-      "id": "v27",
-      "cs": "CS 18",
-      "topic": "CS 18 Vocabulary",
-      "prompt": "Which term matches this definition? An unplanned result of a policy or action",
-      "choices": [
-        "Immigration Quota",
-        "Mass Production",
-        "Unintended Consequence",
-        "Social Norm"
-      ],
-      "answer": 2,
-      "source": "https://www.archives.gov/research/investigations/prohibition",
-      "where": "Compare Prohibition's goal with crime and evasion.",
-      "explanation": "Policies can create effects their supporters did not intend.",
+      "explanation": "Deportation expels a noncitizen from national territory.",
       "hint": "Identify the exact historical term described by the definition, then eliminate terms from other events or concepts."
     },
     {
@@ -477,16 +418,14 @@
       "topic": "CS 16–18 Vocabulary",
       "prompt": "Which term matches this definition? New ideas and lifestyles challenging older traditions",
       "choices": [
-        "Red Scare",
         "Consumer Culture",
-        "Harlem Renaissance",
-        "Modernism"
+        "Red Scare",
+        "Modernism",
+        "Harlem Renaissance"
       ],
-      "answer": 3,
-      "source": "https://www.loc.gov/classroom-materials/united-states-history-primary-source-timeline/progressive-era-to-new-era-1900-1929/",
-      "where": "Read about tensions produced by rapid cultural change.",
+      "answer": 2,
       "explanation": "Modernism captured experimentation and changing social norms.",
       "hint": "Identify the exact historical term described by the definition, then eliminate terms from other events or concepts."
     }
   ]
-}</script><script>const assignment=JSON.parse(document.getElementById("assignment-data").textContent);window.BLOCK_CONFIG=assignment.config;window.BLOCK_QUESTIONS=assignment.questions;</script><script src="app.js"></script></body></html>
+}</script><script>const assignment=JSON.parse(document.getElementById("assignment-data").textContent);window.BLOCK_CONFIG=assignment.config;window.BLOCK_QUESTIONS=assignment.questions;</script><script src="../../shared/core.js"></script><script src="../../shared/app.js"></script></body></html>

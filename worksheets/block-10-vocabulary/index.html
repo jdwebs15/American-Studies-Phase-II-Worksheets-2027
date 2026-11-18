@@ -1,100 +1,25 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>American Studies Phase II</title><link rel="stylesheet" href="styles.css"></head><body><main>
-<header><p class="eyebrow">AMERICAN STUDIES • PHASE II</p><h1 id="pageTitle">Assignment</h1><p id="pageDescription"></p><div class="rule"><strong>How this assignment is scored:</strong> <span id="scoringText"></span></div></header>
-<section class="panel" id="studentPanel"><h2>Student information</h2><div class="form"><label>Full name<input id="studentName" autocomplete="name"></label><label>Class period<select id="period"><option value="">Choose</option><option>Period 1</option><option>Period 2</option><option>Period 3</option><option>Period 4</option><option>Period 5</option><option>Period 6</option><option>Period 7</option><option>Period 8</option></select></label><label>School email<input id="email" type="email" autocomplete="email"></label></div><div class="actions"><button id="startBtn">Start / Continue</button><button id="loadBtn" class="secondary">Load previous work</button><button id="saveBtn" class="secondary">Save progress</button><button id="resetBtn" class="danger">Reset assignment</button></div><p id="saveStatus" class="status"></p></section>
-<section class="panel practice"><strong>Practice focus:</strong> <span id="practiceText"></span></section>
-<section id="workspace" class="hidden"><div class="stats"><div><span>Mastered</span><strong id="progressStat">0 / 0</strong></div><div><span id="scoreLabel">Accuracy</span><strong id="scoreStat">100%</strong></div><div><span>Active time</span><strong id="runtimeStat">0:00</strong></div></div><article id="questionCard" class="question"></article></section>
-<section id="completion" class="panel completion hidden"><p class="eyebrow">MASTERY TICKET</p><h2>Assignment mastered</h2><p id="completionSummary"></p><button id="submitBtn">Submit mastery ticket</button><p id="submitStatus" class="status"></p></section>
-</main><script id="assignment-data" type="application/json">{
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>American Studies Phase II</title><link rel="stylesheet" href="../../shared/styles.css"></head><body><main><a href="../../index.html">← All assignments</a><header><p class="eyebrow">American Studies / Phase II</p><h1 id="title"></h1><p id="description"></p></header><form id="identity"><h2>Ready to begin?</h2><label>Student name<input id="studentName" autocomplete="name" required maxlength="100"></label><label>Class period<select id="period" required><option value="">Select a period</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option></select></label><label>School email<input id="email" type="email" autocomplete="email" required maxlength="254"></label><div class="actions"><button type="submit">Start / Continue</button><button type="button" id="loadCloud" class="secondary">Load Previous from server</button><label class="fileLabel">Load progress file<input type="file" id="loadFile" accept=".json,application/json"></label></div><p>Start / Continue restores saved work on this device. Use your school email consistently. Progress files let you move work between devices.</p></form><section id="workspace" hidden><p id="stats" aria-live="polite"></p><p id="runStatus" role="status"></p><article id="questionCard" class="card"></article><section id="ticket" aria-label="Assignment result" hidden></section><div class="actions"><button id="save">Save Progress</button><button id="download" class="secondary">Download progress</button><button id="restart" class="secondary">New reshuffled run</button></div></section><p id="saveStatus" role="status" aria-live="polite"></p></main><script id="assignment-data" type="application/json">{
   "config": {
-    "assignmentKey": "AS-P2-B10-CS31–33-VOCAB-2027",
+    "assignmentKey": "AS-P2-B10-CS31–33-VOCAB-2027-V4",
     "title": "Block 10 Vocabulary — Globalized and Post–Cold War America",
     "description": "CS 31–33 • Phase II correctable vocabulary mastery • 28 questions.",
-    "practice": "Use feedback and hints to master the essential vocabulary for CS 31–33."
+    "practice": "Use feedback and hints to master the essential vocabulary for CS 31–33.",
+    "type": "vocabulary"
   },
   "questions": [
     {
-      "id": "v01",
-      "cs": "CS 31",
-      "topic": "Personal computer",
-      "prompt": "Which term matches this definition: small computer that transformed work, communication, and access to information?",
+      "id": "v26",
+      "cs": "CS 33",
+      "topic": "Pandemic",
+      "prompt": "Which term matches this definition: infectious-disease outbreak spreading across countries or continents?",
       "choices": [
-        "Personal computer",
-        "Internet",
-        "Trade deficit",
-        "TSA"
-      ],
-      "answer": 0,
-      "source": "https://www.wto.org/english/thewto_e/whatis_e/what_we_do_e.htm",
-      "where": "Use the source to connect the description with the period’s people, policy, event, or idea.",
-      "explanation": "This is Personal computer: small computer that transformed work, communication, and access to information.",
-      "hint": "Focus on the defining clue and its historical role."
-    },
-    {
-      "id": "v02",
-      "cs": "CS 31",
-      "topic": "Internet",
-      "prompt": "Which term matches this definition: global network linking computers and users?",
-      "choices": [
-        "Social media",
-        "Internet",
-        "Manufacturing decline",
-        "Islamophobia"
-      ],
-      "answer": 1,
-      "source": "https://www.wto.org/english/thewto_e/whatis_e/what_we_do_e.htm",
-      "where": "Use the source to connect the description with the period’s people, policy, event, or idea.",
-      "explanation": "This is Internet: global network linking computers and users.",
-      "hint": "Focus on the defining clue and its historical role."
-    },
-    {
-      "id": "v03",
-      "cs": "CS 31",
-      "topic": "Social media",
-      "prompt": "Which term matches this definition: online platforms where users create and share content?",
-      "choices": [
-        "Mobile communication",
-        "Service economy",
-        "Social media",
-        "Domestic terrorism"
-      ],
-      "answer": 2,
-      "source": "https://www.wto.org/english/thewto_e/whatis_e/what_we_do_e.htm",
-      "where": "Use the source to connect the description with the period’s people, policy, event, or idea.",
-      "explanation": "This is Social media: online platforms where users create and share content.",
-      "hint": "Focus on the defining clue and its historical role."
-    },
-    {
-      "id": "v04",
-      "cs": "CS 31",
-      "topic": "Mobile communication",
-      "prompt": "Which term matches this definition: portable digital connection through phones and wireless devices?",
-      "choices": [
-        "Globalization",
+        "Pandemic",
         "Information technology jobs",
-        "Security-civil liberties tension",
-        "Mobile communication"
-      ],
-      "answer": 3,
-      "source": "https://www.wto.org/english/thewto_e/whatis_e/what_we_do_e.htm",
-      "where": "Use the source to connect the description with the period’s people, policy, event, or idea.",
-      "explanation": "This is Mobile communication: portable digital connection through phones and wireless devices.",
-      "hint": "Focus on the defining clue and its historical role."
-    },
-    {
-      "id": "v05",
-      "cs": "CS 31",
-      "topic": "Globalization",
-      "prompt": "Which term matches this definition: increasing worldwide integration of economies, communication, and culture?",
-      "choices": [
-        "Globalization",
-        "Transnational corporation",
-        "Wage pressure",
-        "Federalism debate"
+        "Refugee crisis",
+        "Globalization"
       ],
       "answer": 0,
-      "source": "https://www.wto.org/english/thewto_e/whatis_e/what_we_do_e.htm",
-      "where": "Use the source to connect the description with the period’s people, policy, event, or idea.",
-      "explanation": "This is Globalization: increasing worldwide integration of economies, communication, and culture.",
+      "explanation": "This is Pandemic: infectious-disease outbreak spreading across countries or continents.",
       "hint": "Focus on the defining clue and its historical role."
     },
     {
@@ -103,49 +28,13 @@
       "topic": "Transnational corporation",
       "prompt": "Which term matches this definition: company operating and organizing production in multiple nations?",
       "choices": [
-        "Outsourcing",
-        "Transnational corporation",
         "PATRIOT Act",
-        "Mortgage crisis"
-      ],
-      "answer": 1,
-      "source": "https://www.wto.org/english/thewto_e/whatis_e/what_we_do_e.htm",
-      "where": "Use the source to connect the description with the period’s people, policy, event, or idea.",
-      "explanation": "This is Transnational corporation: company operating and organizing production in multiple nations.",
-      "hint": "Focus on the defining clue and its historical role."
-    },
-    {
-      "id": "v07",
-      "cs": "CS 31",
-      "topic": "Outsourcing",
-      "prompt": "Which term matches this definition: contracting work or production to an outside supplier, often abroad?",
-      "choices": [
-        "Trade deficit",
-        "TSA",
         "Outsourcing",
-        "Government bailout"
-      ],
-      "answer": 2,
-      "source": "https://www.wto.org/english/thewto_e/whatis_e/what_we_do_e.htm",
-      "where": "Use the source to connect the description with the period’s people, policy, event, or idea.",
-      "explanation": "This is Outsourcing: contracting work or production to an outside supplier, often abroad.",
-      "hint": "Focus on the defining clue and its historical role."
-    },
-    {
-      "id": "v08",
-      "cs": "CS 31",
-      "topic": "Trade deficit",
-      "prompt": "Which term matches this definition: condition in which imports exceed exports?",
-      "choices": [
-        "Manufacturing decline",
-        "Islamophobia",
-        "Defense-spending shift",
-        "Trade deficit"
+        "Mortgage crisis",
+        "Transnational corporation"
       ],
       "answer": 3,
-      "source": "https://www.wto.org/english/thewto_e/whatis_e/what_we_do_e.htm",
-      "where": "Use the source to connect the description with the period’s people, policy, event, or idea.",
-      "explanation": "This is Trade deficit: condition in which imports exceed exports.",
+      "explanation": "This is Transnational corporation: company operating and organizing production in multiple nations.",
       "hint": "Focus on the defining clue and its historical role."
     },
     {
@@ -154,83 +43,73 @@
       "topic": "Manufacturing decline",
       "prompt": "Which term matches this definition: loss of factory employment and plant closures?",
       "choices": [
-        "Manufacturing decline",
         "Service economy",
+        "World Trade Organization",
         "Domestic terrorism",
-        "World Trade Organization"
+        "Manufacturing decline"
       ],
-      "answer": 0,
-      "source": "https://www.wto.org/english/thewto_e/whatis_e/what_we_do_e.htm",
-      "where": "Use the source to connect the description with the period’s people, policy, event, or idea.",
+      "answer": 3,
       "explanation": "This is Manufacturing decline: loss of factory employment and plant closures.",
       "hint": "Focus on the defining clue and its historical role."
     },
     {
-      "id": "v10",
-      "cs": "CS 31",
-      "topic": "Service economy",
-      "prompt": "Which term matches this definition: economy increasingly centered on providing services rather than making goods?",
+      "id": "v25",
+      "cs": "CS 33",
+      "topic": "Weapons of mass destruction",
+      "prompt": "Which term matches this definition: nuclear, chemical, or biological weapons capable of enormous harm?",
       "choices": [
-        "Information technology jobs",
+        "Pandemic",
         "Service economy",
-        "Security-civil liberties tension",
-        "War on Terror"
-      ],
-      "answer": 1,
-      "source": "https://www.wto.org/english/thewto_e/whatis_e/what_we_do_e.htm",
-      "where": "Use the source to connect the description with the period’s people, policy, event, or idea.",
-      "explanation": "This is Service economy: economy increasingly centered on providing services rather than making goods.",
-      "hint": "Focus on the defining clue and its historical role."
-    },
-    {
-      "id": "v11",
-      "cs": "CS 31",
-      "topic": "Information technology jobs",
-      "prompt": "Which term matches this definition: occupations creating and supporting digital systems?",
-      "choices": [
-        "Wage pressure",
-        "Federalism debate",
-        "Information technology jobs",
-        "Enemy combatant"
+        "Weapons of mass destruction",
+        "Mobile communication"
       ],
       "answer": 2,
-      "source": "https://www.wto.org/english/thewto_e/whatis_e/what_we_do_e.htm",
-      "where": "Use the source to connect the description with the period’s people, policy, event, or idea.",
-      "explanation": "This is Information technology jobs: occupations creating and supporting digital systems.",
+      "explanation": "This is Weapons of mass destruction: nuclear, chemical, or biological weapons capable of enormous harm.",
       "hint": "Focus on the defining clue and its historical role."
     },
     {
-      "id": "v12",
+      "id": "v01",
       "cs": "CS 31",
-      "topic": "Wage pressure",
-      "prompt": "Which term matches this definition: downward pressure on some earnings caused by competition and job restructuring?",
+      "topic": "Personal computer",
+      "prompt": "Which term matches this definition: small computer that transformed work, communication, and access to information?",
       "choices": [
-        "PATRIOT Act",
-        "Mortgage crisis",
-        "Weapons of mass destruction",
-        "Wage pressure"
+        "TSA",
+        "Trade deficit",
+        "Internet",
+        "Personal computer"
       ],
       "answer": 3,
-      "source": "https://www.wto.org/english/thewto_e/whatis_e/what_we_do_e.htm",
-      "where": "Use the source to connect the description with the period’s people, policy, event, or idea.",
-      "explanation": "This is Wage pressure: downward pressure on some earnings caused by competition and job restructuring.",
+      "explanation": "This is Personal computer: small computer that transformed work, communication, and access to information.",
       "hint": "Focus on the defining clue and its historical role."
     },
     {
-      "id": "v13",
-      "cs": "CS 32",
-      "topic": "PATRIOT Act",
-      "prompt": "Which term matches this definition: post-9/11 law expanding federal investigative and surveillance authority?",
+      "id": "v04",
+      "cs": "CS 31",
+      "topic": "Mobile communication",
+      "prompt": "Which term matches this definition: portable digital connection through phones and wireless devices?",
       "choices": [
-        "PATRIOT Act",
-        "TSA",
-        "Government bailout",
-        "Pandemic"
+        "Security-civil liberties tension",
+        "Globalization",
+        "Information technology jobs",
+        "Mobile communication"
+      ],
+      "answer": 3,
+      "explanation": "This is Mobile communication: portable digital connection through phones and wireless devices.",
+      "hint": "Focus on the defining clue and its historical role."
+    },
+    {
+      "id": "v17",
+      "cs": "CS 32",
+      "topic": "Security-civil liberties tension",
+      "prompt": "Which term matches this definition: conflict between protective powers and individual rights?",
+      "choices": [
+        "Security-civil liberties tension",
+        "Executive-legislative conflict",
+        "Federal-state division of power",
+        "Equal-protection dispute"
       ],
       "answer": 0,
-      "source": "https://www.wto.org/english/thewto_e/whatis_e/what_we_do_e.htm",
-      "where": "Use the source to connect the description with the period’s people, policy, event, or idea.",
-      "explanation": "This is PATRIOT Act: post-9/11 law expanding federal investigative and surveillance authority.",
+      "explanation": "This is Security-civil liberties tension: conflict between protective powers and individual rights.",
       "hint": "Focus on the defining clue and its historical role."
     },
     {
@@ -239,15 +118,88 @@
       "topic": "TSA",
       "prompt": "Which term matches this definition: federal agency created to strengthen transportation security after September 11?",
       "choices": [
+        "Refugee crisis",
         "Islamophobia",
         "TSA",
-        "Defense-spending shift",
-        "Refugee crisis"
+        "Defense-spending shift"
+      ],
+      "answer": 2,
+      "explanation": "This is TSA: federal agency created to strengthen transportation security after September 11.",
+      "hint": "Focus on the defining clue and its historical role."
+    },
+    {
+      "id": "v02",
+      "cs": "CS 31",
+      "topic": "Internet",
+      "prompt": "Which term matches this definition: global network linking computers and users?",
+      "choices": [
+        "Manufacturing decline",
+        "Social media",
+        "Internet",
+        "Islamophobia"
+      ],
+      "answer": 2,
+      "explanation": "This is Internet: global network linking computers and users.",
+      "hint": "Focus on the defining clue and its historical role."
+    },
+    {
+      "id": "v24",
+      "cs": "CS 33",
+      "topic": "Enemy combatant",
+      "prompt": "Which term matches this definition: person classified as fighting for an opposing force outside ordinary criminal process?",
+      "choices": [
+        "Enemy combatant",
+        "Social media",
+        "Weapons of mass destruction",
+        "Manufacturing decline"
+      ],
+      "answer": 0,
+      "explanation": "This is Enemy combatant: person classified as fighting for an opposing force outside ordinary criminal process.",
+      "hint": "Focus on the defining clue and its historical role."
+    },
+    {
+      "id": "v13",
+      "cs": "CS 32",
+      "topic": "PATRIOT Act",
+      "prompt": "Which term matches this definition: post-9/11 law expanding federal investigative and surveillance authority?",
+      "choices": [
+        "Government bailout",
+        "PATRIOT Act",
+        "TSA",
+        "Pandemic"
       ],
       "answer": 1,
-      "source": "https://www.wto.org/english/thewto_e/whatis_e/what_we_do_e.htm",
-      "where": "Use the source to connect the description with the period’s people, policy, event, or idea.",
-      "explanation": "This is TSA: federal agency created to strengthen transportation security after September 11.",
+      "explanation": "This is PATRIOT Act: post-9/11 law expanding federal investigative and surveillance authority.",
+      "hint": "Focus on the defining clue and its historical role."
+    },
+    {
+      "id": "v21",
+      "cs": "CS 32",
+      "topic": "Defense-spending shift",
+      "prompt": "Which term matches this definition: change in military budgets after the Cold War and after 9/11?",
+      "choices": [
+        "Defense-spending shift",
+        "Humanitarian aid",
+        "Transnational corporation",
+        "World Trade Organization"
+      ],
+      "answer": 0,
+      "explanation": "This is Defense-spending shift: change in military budgets after the Cold War and after 9/11.",
+      "hint": "Focus on the defining clue and its historical role."
+    },
+    {
+      "id": "v08",
+      "cs": "CS 31",
+      "topic": "Trade deficit",
+      "prompt": "Which term matches this definition: condition in which imports exceed exports?",
+      "choices": [
+        "Defense-spending shift",
+        "Islamophobia",
+        "Trade deficit",
+        "Manufacturing decline"
+      ],
+      "answer": 2,
+      "explanation": "This is Trade deficit: condition in which imports exceed exports.",
       "hint": "Focus on the defining clue and its historical role."
     },
     {
@@ -258,81 +210,41 @@
       "choices": [
         "Domestic terrorism",
         "World Trade Organization",
-        "Islamophobia",
-        "Humanitarian aid"
+        "Humanitarian aid",
+        "Islamophobia"
       ],
-      "answer": 2,
-      "source": "https://www.wto.org/english/thewto_e/whatis_e/what_we_do_e.htm",
-      "where": "Use the source to connect the description with the period’s people, policy, event, or idea.",
+      "answer": 3,
       "explanation": "This is Islamophobia: fear or prejudice directed toward Islam or Muslims.",
       "hint": "Focus on the defining clue and its historical role."
     },
     {
-      "id": "v16",
-      "cs": "CS 32",
-      "topic": "Domestic terrorism",
-      "prompt": "Which term matches this definition: ideologically motivated violence committed within the United States?",
+      "id": "v22",
+      "cs": "CS 33",
+      "topic": "World Trade Organization",
+      "prompt": "Which term matches this definition: international institution overseeing rules for global trade?",
       "choices": [
-        "Security-civil liberties tension",
+        "Outsourcing",
         "War on Terror",
-        "Personal computer",
-        "Domestic terrorism"
-      ],
-      "answer": 3,
-      "source": "https://www.wto.org/english/thewto_e/whatis_e/what_we_do_e.htm",
-      "where": "Use the source to connect the description with the period’s people, policy, event, or idea.",
-      "explanation": "This is Domestic terrorism: ideologically motivated violence committed within the United States.",
-      "hint": "Focus on the defining clue and its historical role."
-    },
-    {
-      "id": "v17",
-      "cs": "CS 32",
-      "topic": "Security-civil liberties tension",
-      "prompt": "Which term matches this definition: conflict between protective powers and individual rights?",
-      "choices": [
-        "Security-civil liberties tension",
-        "Federalism debate",
-        "Enemy combatant",
-        "Internet"
-      ],
-      "answer": 0,
-      "source": "https://www.wto.org/english/thewto_e/whatis_e/what_we_do_e.htm",
-      "where": "Use the source to connect the description with the period’s people, policy, event, or idea.",
-      "explanation": "This is Security-civil liberties tension: conflict between protective powers and individual rights.",
-      "hint": "Focus on the defining clue and its historical role."
-    },
-    {
-      "id": "v18",
-      "cs": "CS 32",
-      "topic": "Federalism debate",
-      "prompt": "Which term matches this definition: disagreement over whether federal or state governments should decide an issue?",
-      "choices": [
-        "Mortgage crisis",
-        "Federalism debate",
-        "Weapons of mass destruction",
-        "Social media"
-      ],
-      "answer": 1,
-      "source": "https://www.wto.org/english/thewto_e/whatis_e/what_we_do_e.htm",
-      "where": "Use the source to connect the description with the period’s people, policy, event, or idea.",
-      "explanation": "This is Federalism debate: disagreement over whether federal or state governments should decide an issue.",
-      "hint": "Focus on the defining clue and its historical role."
-    },
-    {
-      "id": "v19",
-      "cs": "CS 32",
-      "topic": "Mortgage crisis",
-      "prompt": "Which term matches this definition: collapse tied to risky housing loans and financial practices?",
-      "choices": [
-        "Government bailout",
-        "Pandemic",
-        "Mortgage crisis",
-        "Mobile communication"
+        "World Trade Organization",
+        "Personal computer"
       ],
       "answer": 2,
-      "source": "https://www.wto.org/english/thewto_e/whatis_e/what_we_do_e.htm",
-      "where": "Use the source to connect the description with the period’s people, policy, event, or idea.",
-      "explanation": "This is Mortgage crisis: collapse tied to risky housing loans and financial practices.",
+      "explanation": "This is World Trade Organization: international institution overseeing rules for global trade.",
+      "hint": "Focus on the defining clue and its historical role."
+    },
+    {
+      "id": "v07",
+      "cs": "CS 31",
+      "topic": "Outsourcing",
+      "prompt": "Which term matches this definition: contracting work or production to an outside supplier, often abroad?",
+      "choices": [
+        "TSA",
+        "Outsourcing",
+        "Trade deficit",
+        "Government bailout"
+      ],
+      "answer": 1,
+      "explanation": "This is Outsourcing: contracting work or production to an outside supplier, often abroad.",
       "hint": "Focus on the defining clue and its historical role."
     },
     {
@@ -347,43 +259,127 @@
         "Government bailout"
       ],
       "answer": 3,
-      "source": "https://www.wto.org/english/thewto_e/whatis_e/what_we_do_e.htm",
-      "where": "Use the source to connect the description with the period’s people, policy, event, or idea.",
       "explanation": "This is Government bailout: public financial support used to prevent major institutional collapse.",
       "hint": "Focus on the defining clue and its historical role."
     },
     {
-      "id": "v21",
-      "cs": "CS 32",
-      "topic": "Defense-spending shift",
-      "prompt": "Which term matches this definition: change in military budgets after the Cold War and after 9/11?",
+      "id": "v28",
+      "cs": "CS 33",
+      "topic": "Humanitarian aid",
+      "prompt": "Which term matches this definition: assistance intended to relieve suffering during conflict or disaster?",
       "choices": [
-        "Defense-spending shift",
-        "World Trade Organization",
+        "Outsourcing",
+        "PATRIOT Act",
         "Humanitarian aid",
-        "Transnational corporation"
+        "Personal computer"
       ],
-      "answer": 0,
-      "source": "https://www.wto.org/english/thewto_e/whatis_e/what_we_do_e.htm",
-      "where": "Use the source to connect the description with the period’s people, policy, event, or idea.",
-      "explanation": "This is Defense-spending shift: change in military budgets after the Cold War and after 9/11.",
+      "answer": 2,
+      "explanation": "This is Humanitarian aid: assistance intended to relieve suffering during conflict or disaster.",
       "hint": "Focus on the defining clue and its historical role."
     },
     {
-      "id": "v22",
-      "cs": "CS 33",
-      "topic": "World Trade Organization",
-      "prompt": "Which term matches this definition: international institution overseeing rules for global trade?",
+      "id": "v05",
+      "cs": "CS 31",
+      "topic": "Globalization",
+      "prompt": "Which term matches this definition: increasing worldwide integration of economies, communication, and culture?",
       "choices": [
+        "Globalization",
+        "Wage pressure",
+        "Transnational corporation",
+        "Federalism debate"
+      ],
+      "answer": 0,
+      "explanation": "This is Globalization: increasing worldwide integration of economies, communication, and culture.",
+      "hint": "Focus on the defining clue and its historical role."
+    },
+    {
+      "id": "v10",
+      "cs": "CS 31",
+      "topic": "Service economy",
+      "prompt": "Which term matches this definition: economy increasingly centered on providing services rather than making goods?",
+      "choices": [
+        "Service economy",
+        "Information technology jobs",
         "War on Terror",
-        "World Trade Organization",
-        "Personal computer",
-        "Outsourcing"
+        "Security-civil liberties tension"
+      ],
+      "answer": 0,
+      "explanation": "This is Service economy: economy increasingly centered on providing services rather than making goods.",
+      "hint": "Focus on the defining clue and its historical role."
+    },
+    {
+      "id": "v18",
+      "cs": "CS 32",
+      "topic": "Federalism debate",
+      "prompt": "Which term matches this definition: disagreement over whether federal or state governments should decide an issue?",
+      "choices": [
+        "Mortgage crisis",
+        "Federalism debate",
+        "Social media",
+        "Weapons of mass destruction"
       ],
       "answer": 1,
-      "source": "https://www.wto.org/english/thewto_e/whatis_e/what_we_do_e.htm",
-      "where": "Use the source to connect the description with the period’s people, policy, event, or idea.",
-      "explanation": "This is World Trade Organization: international institution overseeing rules for global trade.",
+      "explanation": "This is Federalism debate: disagreement over whether federal or state governments should decide an issue.",
+      "hint": "Focus on the defining clue and its historical role."
+    },
+    {
+      "id": "v27",
+      "cs": "CS 33",
+      "topic": "Refugee crisis",
+      "prompt": "Which term matches this definition: large displacement of people fleeing war or persecution?",
+      "choices": [
+        "Wage pressure",
+        "Refugee crisis",
+        "Transnational corporation",
+        "Humanitarian aid"
+      ],
+      "answer": 1,
+      "explanation": "This is Refugee crisis: large displacement of people fleeing war or persecution.",
+      "hint": "Focus on the defining clue and its historical role."
+    },
+    {
+      "id": "v16",
+      "cs": "CS 32",
+      "topic": "Domestic terrorism",
+      "prompt": "Which term matches this definition: ideologically motivated violence committed within the United States?",
+      "choices": [
+        "Personal computer",
+        "Security-civil liberties tension",
+        "Domestic terrorism",
+        "War on Terror"
+      ],
+      "answer": 2,
+      "explanation": "This is Domestic terrorism: ideologically motivated violence committed within the United States.",
+      "hint": "Focus on the defining clue and its historical role."
+    },
+    {
+      "id": "v11",
+      "cs": "CS 31",
+      "topic": "Information technology jobs",
+      "prompt": "Which term matches this definition: occupations creating and supporting digital systems?",
+      "choices": [
+        "Information technology jobs",
+        "Wage pressure",
+        "Federalism debate",
+        "Enemy combatant"
+      ],
+      "answer": 0,
+      "explanation": "This is Information technology jobs: occupations creating and supporting digital systems.",
+      "hint": "Focus on the defining clue and its historical role."
+    },
+    {
+      "id": "v03",
+      "cs": "CS 31",
+      "topic": "Social media",
+      "prompt": "Which term matches this definition: online platforms where users create and share content?",
+      "choices": [
+        "Domestic terrorism",
+        "Social media",
+        "Mobile communication",
+        "Service economy"
+      ],
+      "answer": 1,
+      "explanation": "This is Social media: online platforms where users create and share content.",
       "hint": "Focus on the defining clue and its historical role."
     },
     {
@@ -393,100 +389,43 @@
       "prompt": "Which term matches this definition: global U.S.-led campaign against terrorist organizations after 9/11?",
       "choices": [
         "Enemy combatant",
-        "Internet",
         "War on Terror",
-        "Trade deficit"
+        "Trade deficit",
+        "Internet"
       ],
-      "answer": 2,
-      "source": "https://www.wto.org/english/thewto_e/whatis_e/what_we_do_e.htm",
-      "where": "Use the source to connect the description with the period’s people, policy, event, or idea.",
+      "answer": 1,
       "explanation": "This is War on Terror: global U.S.-led campaign against terrorist organizations after 9/11.",
       "hint": "Focus on the defining clue and its historical role."
     },
     {
-      "id": "v24",
-      "cs": "CS 33",
-      "topic": "Enemy combatant",
-      "prompt": "Which term matches this definition: person classified as fighting for an opposing force outside ordinary criminal process?",
+      "id": "v12",
+      "cs": "CS 31",
+      "topic": "Wage pressure",
+      "prompt": "Which term matches this definition: downward pressure on some earnings caused by competition and job restructuring?",
       "choices": [
+        "Mortgage crisis",
         "Weapons of mass destruction",
-        "Social media",
-        "Manufacturing decline",
-        "Enemy combatant"
-      ],
-      "answer": 3,
-      "source": "https://www.wto.org/english/thewto_e/whatis_e/what_we_do_e.htm",
-      "where": "Use the source to connect the description with the period’s people, policy, event, or idea.",
-      "explanation": "This is Enemy combatant: person classified as fighting for an opposing force outside ordinary criminal process.",
-      "hint": "Focus on the defining clue and its historical role."
-    },
-    {
-      "id": "v25",
-      "cs": "CS 33",
-      "topic": "Weapons of mass destruction",
-      "prompt": "Which term matches this definition: nuclear, chemical, or biological weapons capable of enormous harm?",
-      "choices": [
-        "Weapons of mass destruction",
-        "Pandemic",
-        "Mobile communication",
-        "Service economy"
-      ],
-      "answer": 0,
-      "source": "https://www.wto.org/english/thewto_e/whatis_e/what_we_do_e.htm",
-      "where": "Use the source to connect the description with the period’s people, policy, event, or idea.",
-      "explanation": "This is Weapons of mass destruction: nuclear, chemical, or biological weapons capable of enormous harm.",
-      "hint": "Focus on the defining clue and its historical role."
-    },
-    {
-      "id": "v26",
-      "cs": "CS 33",
-      "topic": "Pandemic",
-      "prompt": "Which term matches this definition: infectious-disease outbreak spreading across countries or continents?",
-      "choices": [
-        "Refugee crisis",
-        "Pandemic",
-        "Globalization",
-        "Information technology jobs"
-      ],
-      "answer": 1,
-      "source": "https://www.wto.org/english/thewto_e/whatis_e/what_we_do_e.htm",
-      "where": "Use the source to connect the description with the period’s people, policy, event, or idea.",
-      "explanation": "This is Pandemic: infectious-disease outbreak spreading across countries or continents.",
-      "hint": "Focus on the defining clue and its historical role."
-    },
-    {
-      "id": "v27",
-      "cs": "CS 33",
-      "topic": "Refugee crisis",
-      "prompt": "Which term matches this definition: large displacement of people fleeing war or persecution?",
-      "choices": [
-        "Humanitarian aid",
-        "Transnational corporation",
-        "Refugee crisis",
+        "PATRIOT Act",
         "Wage pressure"
       ],
-      "answer": 2,
-      "source": "https://www.wto.org/english/thewto_e/whatis_e/what_we_do_e.htm",
-      "where": "Use the source to connect the description with the period’s people, policy, event, or idea.",
-      "explanation": "This is Refugee crisis: large displacement of people fleeing war or persecution.",
+      "answer": 3,
+      "explanation": "This is Wage pressure: downward pressure on some earnings caused by competition and job restructuring.",
       "hint": "Focus on the defining clue and its historical role."
     },
     {
-      "id": "v28",
-      "cs": "CS 33",
-      "topic": "Humanitarian aid",
-      "prompt": "Which term matches this definition: assistance intended to relieve suffering during conflict or disaster?",
+      "id": "v19",
+      "cs": "CS 32",
+      "topic": "Mortgage crisis",
+      "prompt": "Which term matches this definition: collapse tied to risky housing loans and financial practices?",
       "choices": [
-        "Personal computer",
-        "Outsourcing",
-        "PATRIOT Act",
-        "Humanitarian aid"
+        "Government bailout",
+        "Mortgage crisis",
+        "Mobile communication",
+        "Pandemic"
       ],
-      "answer": 3,
-      "source": "https://www.wto.org/english/thewto_e/whatis_e/what_we_do_e.htm",
-      "where": "Use the source to connect the description with the period’s people, policy, event, or idea.",
-      "explanation": "This is Humanitarian aid: assistance intended to relieve suffering during conflict or disaster.",
+      "answer": 1,
+      "explanation": "This is Mortgage crisis: collapse tied to risky housing loans and financial practices.",
       "hint": "Focus on the defining clue and its historical role."
     }
   ]
-}</script><script>const assignment=JSON.parse(document.getElementById("assignment-data").textContent);window.BLOCK_CONFIG=assignment.config;window.BLOCK_QUESTIONS=assignment.questions;</script><script src="app.js"></script></body></html>
+}</script><script>const assignment=JSON.parse(document.getElementById("assignment-data").textContent);window.BLOCK_CONFIG=assignment.config;window.BLOCK_QUESTIONS=assignment.questions;</script><script src="../../shared/core.js"></script><script src="../../shared/app.js"></script></body></html>
