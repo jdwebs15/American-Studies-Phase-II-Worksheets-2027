@@ -1,0 +1,1 @@
+13-block lecture order. Blocks 1 and 2 use existing combined-bank questions, legacy questions and supplemental vocabulary; some introduction and review prompts overlap. Blocks 3–10 unchanged. Blocks 11–13 renumbered. Existing audit reports and hash baselines predate this revision. Live reporting and browser testing not performed. Old combined URLs retired; use hub links.

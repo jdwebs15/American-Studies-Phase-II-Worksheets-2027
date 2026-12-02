@@ -1,19 +1,21 @@
 [
   {
     "number": 1,
-    "title": "Declaration and Northwest Ordinance",
+    "title": "Industrialization, Labor and Urbanization",
     "standards": [
-      4,
-      5
+      8,
+      9,
+      10
     ],
     "slug": "block-1"
   },
   {
     "number": 2,
-    "title": "Constitution and Ratification",
+    "title": "Westward Expansion, Institutional Racism and Progressivism",
     "standards": [
-      6,
-      7
+      11,
+      12,
+      13
     ],
     "slug": "block-2"
   },
@@ -95,25 +97,30 @@
   },
   {
     "number": 11,
+    "title": "Declaration and Northwest Ordinance",
+    "standards": [
+      4,
+      5
+    ],
+    "slug": "block-11"
+  },
+  {
+    "number": 12,
+    "title": "Constitution and Ratification",
+    "standards": [
+      6,
+      7
+    ],
+    "slug": "block-12"
+  },
+  {
+    "number": 13,
     "title": "Historical Thinking and Skills",
     "standards": [
       1,
       2,
       3
     ],
-    "slug": "block-11"
-  },
-  {
-    "number": 12,
-    "title": "Industrialization and Progressivism",
-    "standards": [
-      8,
-      9,
-      10,
-      11,
-      12,
-      13
-    ],
-    "slug": "industrialization-progressivism"
+    "slug": "block-13"
   }
 ]
