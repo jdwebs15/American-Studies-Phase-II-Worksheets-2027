@@ -1,431 +1,586 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>American Studies Phase II</title><link rel="stylesheet" href="../../shared/styles.css"></head><body><main><a href="../../index.html">← All assignments</a><header><p class="eyebrow">American Studies / Phase II</p><h1 id="title"></h1><p id="description"></p></header><form id="identity"><h2>Ready to begin?</h2><label>Student name<input id="studentName" autocomplete="name" required maxlength="100"></label><label>Class period<select id="period" required><option value="">Select a period</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option></select></label><label>School email<input id="email" type="email" autocomplete="email" required maxlength="254"></label><div class="actions"><button type="submit">Start / Continue</button><button type="button" id="loadCloud" class="secondary">Load Previous from server</button><label class="fileLabel">Load progress file<input type="file" id="loadFile" accept=".json,application/json"></label></div><p>Start / Continue restores saved work on this device. Use your school email consistently. Progress files let you move work between devices.</p></form><section id="workspace" hidden><p id="stats" aria-live="polite"></p><p id="runStatus" role="status"></p><article id="questionCard" class="card"></article><section id="ticket" aria-label="Assignment result" hidden></section><div class="actions"><button id="save">Save Progress</button><button id="download" class="secondary">Download progress</button><button id="restart" class="secondary">New reshuffled run</button></div></section><p id="saveStatus" role="status" aria-live="polite"></p></main><script id="assignment-data" type="application/json">{
   "config": {
-    "assignmentKey": "AS-P2-B1-CS4–5-VOCAB-2027-V4",
-    "title": "Block 1 Vocabulary — Declaration and Northwest Ordinance",
-    "description": "CS 4–5 • Phase II correctable vocabulary mastery • 28 questions.",
-    "practice": "Use feedback and hints to master the essential vocabulary for CS 4–5.",
-    "type": "vocabulary"
+    "assignmentKey": "AS-P2-B1-CS8,9,10-VOCABULARY-2027-V5",
+    "title": "Block 1 Vocabulary — Industrialization, Labor and Urbanization",
+    "type": "vocabulary",
+    "block": 1,
+    "standards": [
+      8,
+      9,
+      10
+    ]
   },
   "questions": [
     {
-      "id": "v03",
-      "cs": "CS 4",
-      "topic": "CS 4 Vocabulary",
-      "prompt": "Which term matches this definition? Principle that legitimate government receives its authority from the people.",
+      "cs": "CS 10",
+      "prompt": "Which term matches this description: Rail vehicle used for urban passenger transportation?",
       "choices": [
-        "Protection of natural rights",
-        "Rule of law",
-        "Consent of the governed",
-        "Representative government"
+        "Great Migration",
+        "streetcar",
+        "working conditions",
+        "rural-to-urban migration"
       ],
-      "answer": 2,
-      "explanation": "Consent of the governed is principle that legitimate government receives its authority from the people. Citizens authorize government and may change one that violates their rights.",
-      "hint": "Focus on the phrase that distinguishes this term from the other founding-document concepts."
+      "answer": 1,
+      "explanation": "streetcar: Rail vehicle used for urban passenger transportation.",
+      "hint": "Identify the term that best matches the definition.",
+      "id": "v01",
+      "standards": [
+        10
+      ]
     },
     {
-      "id": "v17",
-      "cs": "CS 5",
-      "topic": "CS 5 Vocabulary",
-      "prompt": "Which term matches this definition? Region north of the Ohio River, east of the Mississippi River, and south of the Great Lakes.",
+      "cs": "CS 9",
+      "prompt": "Which term matches this description: Court order restricting a labor action?",
       "choices": [
-        "Social contract",
-        "Prohibition of slavery",
-        "Northwest Territory",
-        "Freedom of religion"
+        "boycott",
+        "labor injunction",
+        "corporation",
+        "heavy industry"
       ],
-      "answer": 2,
-      "explanation": "Northwest Territory is region north of the Ohio River, east of the Mississippi River, and south of the Great Lakes. The Ordinance organized this western land for settlement and eventual states.",
-      "hint": "Focus on the phrase that distinguishes this term from the other founding-document concepts."
+      "answer": 1,
+      "explanation": "labor injunction: Court order restricting a labor action.",
+      "hint": "Identify the term that best matches the definition.",
+      "id": "v02",
+      "standards": [
+        9
+      ]
     },
     {
-      "id": "v26",
-      "cs": "CS 5",
-      "topic": "CS 5 Vocabulary",
-      "prompt": "Which term matches this definition? Legal protections for owning and using possessions and land.",
+      "cs": "CS 10",
+      "prompt": "Which term matches this description: Movement of African Americans from the South to other regions?",
       "choices": [
-        "Declaration of Independence",
-        "Consent of the governed",
-        "Grievance",
-        "Property rights"
+        "productivity",
+        "streetcar",
+        "child labor",
+        "Great Migration"
       ],
       "answer": 3,
-      "explanation": "Property rights is legal protections for owning and using possessions and land. The Ordinance protected contracts and prohibited taking property without lawful authority.",
-      "hint": "Focus on the phrase that distinguishes this term from the other founding-document concepts."
+      "explanation": "Great Migration: Movement of African Americans from the South to other regions.",
+      "hint": "Identify the term that best matches the definition.",
+      "id": "v03",
+      "standards": [
+        10
+      ]
     },
     {
       "id": "v04",
-      "cs": "CS 4",
-      "topic": "CS 4 Vocabulary",
-      "prompt": "Which term matches this definition? Principle that ultimate political authority rests with the people.",
+      "cs": "CS 10",
+      "topic": "CS 10 Vocabulary",
+      "prompt": "Which term means moving into a country to live there?",
       "choices": [
-        "Civil liberties",
-        "Declaration of Independence",
-        "Grievance",
-        "Popular sovereignty"
+        "Urbanization",
+        "Migration",
+        "Conservation",
+        "Immigration"
       ],
       "answer": 3,
-      "explanation": "Popular sovereignty is principle that ultimate political authority rests with the people. The people are the original source of governmental power.",
-      "hint": "Focus on the phrase that distinguishes this term from the other founding-document concepts."
+      "explanation": "Immigration specifically involves entering another country.",
+      "hint": "It crosses a national border.",
+      "standards": [
+        10
+      ]
     },
     {
-      "id": "v23",
-      "cs": "CS 5",
-      "topic": "CS 5 Vocabulary",
-      "prompt": "Which term matches this definition? Protection requiring government to justify a person’s detention before a court.",
+      "cs": "CS 8",
+      "prompt": "Which term matches this description: Large-scale production of materials such as steel?",
       "choices": [
-        "Civic responsibility",
-        "Habeas corpus",
-        "Prohibition of slavery",
-        "Social contract"
-      ],
-      "answer": 1,
-      "explanation": "Habeas corpus is protection requiring government to justify a person’s detention before a court. A prisoner may challenge whether confinement is lawful.",
-      "hint": "Focus on the phrase that distinguishes this term from the other founding-document concepts."
-    },
-    {
-      "id": "v02",
-      "cs": "CS 4",
-      "topic": "CS 4 Vocabulary",
-      "prompt": "Which term matches this definition? Rights people possess by nature rather than receiving from government.",
-      "choices": [
-        "Natural rights",
-        "Limited government",
-        "Marginalized groups",
-        "Statehood"
-      ],
-      "answer": 0,
-      "explanation": "Natural rights is rights people possess by nature rather than receiving from government. John Locke argued that people are born with fundamental rights.",
-      "hint": "Focus on the phrase that distinguishes this term from the other founding-document concepts."
-    },
-    {
-      "id": "v20",
-      "cs": "CS 5",
-      "topic": "CS 5 Vocabulary",
-      "prompt": "Which term matches this definition? Principle that new states enter the Union with the same legal status as existing states.",
-      "choices": [
-        "Due process",
-        "Consent of the governed",
-        "Grievance",
-        "Equal footing"
-      ],
-      "answer": 3,
-      "explanation": "Equal footing is principle that new states enter the Union with the same legal status as existing states. Western states would not remain permanently subordinate to the original states.",
-      "hint": "Focus on the phrase that distinguishes this term from the other founding-document concepts."
-    },
-    {
-      "id": "v25",
-      "cs": "CS 5",
-      "topic": "CS 5 Vocabulary",
-      "prompt": "Which term matches this definition? Requirement that government follow fair legal procedures before depriving a person of life, liberty, or property.",
-      "choices": [
-        "Civil liberty",
-        "Due process",
-        "Natural rights",
-        "Rule of law"
-      ],
-      "answer": 1,
-      "explanation": "Due process is requirement that government follow fair legal procedures before depriving a person of life, liberty, or property. Officials must use established law rather than arbitrary punishment.",
-      "hint": "Focus on the phrase that distinguishes this term from the other founding-document concepts."
-    },
-    {
-      "id": "v14",
-      "cs": "CS 4",
-      "topic": "CS 4 Vocabulary",
-      "prompt": "Which term matches this definition? Freedom protected from improper governmental interference.",
-      "choices": [
-        "Consent of the governed",
-        "Statehood",
-        "Civil liberty",
-        "Due process"
+        "labor injunction",
+        "child labor",
+        "heavy industry",
+        "ethnic enclave"
       ],
       "answer": 2,
-      "explanation": "Civil liberty is freedom protected from improper governmental interference. Religious expression and personal freedom are protected against government abuse.",
-      "hint": "Focus on the phrase that distinguishes this term from the other founding-document concepts."
-    },
-    {
-      "id": "v15",
-      "cs": "CS 4",
-      "topic": "CS 4 Vocabulary",
-      "prompt": "Which term matches this definition? 1776 document announcing separation from Britain and explaining the principles and grievances supporting that decision.",
-      "choices": [
-        "Declaration of Independence",
-        "Equal footing",
-        "Property rights",
-        "Popular sovereignty"
-      ],
-      "answer": 0,
-      "explanation": "Declaration of Independence is 1776 document announcing separation from Britain and explaining the principles and grievances supporting that decision. It connects natural rights, consent, equality, and the responsibility of government.",
-      "hint": "Focus on the phrase that distinguishes this term from the other founding-document concepts."
-    },
-    {
-      "id": "v21",
-      "cs": "CS 5",
-      "topic": "CS 5 Vocabulary",
-      "prompt": "Which term matches this definition? Fundamental freedoms and legal protections held by individuals.",
-      "choices": [
-        "Tyranny",
-        "Popular sovereignty",
-        "Property rights",
-        "Civil liberties"
-      ],
-      "answer": 3,
-      "explanation": "Civil liberties is fundamental freedoms and legal protections held by individuals. The Ordinance protected religion, jury trial, due process, and property.",
-      "hint": "Focus on the phrase that distinguishes this term from the other founding-document concepts."
+      "explanation": "heavy industry: Large-scale production of materials such as steel.",
+      "hint": "Identify the term that best matches the definition.",
+      "id": "v05",
+      "standards": [
+        8
+      ]
     },
     {
       "id": "v06",
-      "cs": "CS 4",
-      "topic": "CS 4 Vocabulary",
-      "prompt": "Which term matches this definition? Understanding that people establish government to protect rights and agree to follow legitimate laws.",
+      "cs": "CS 10",
+      "topic": "CS 10 Vocabulary",
+      "prompt": "Which term describes a crowded, low-cost urban apartment building?",
       "choices": [
-        "Social contract",
-        "Right of revolution",
-        "Northwest Territory",
-        "Habeas corpus"
+        "Allotment",
+        "Settlement house",
+        "Tenement",
+        "Corporation"
+      ],
+      "answer": 2,
+      "explanation": "Tenements housed many working-class and immigrant families.",
+      "hint": "Think crowded city housing.",
+      "standards": [
+        10
+      ]
+    },
+    {
+      "cs": "CS 9",
+      "prompt": "Which term matches this description: Refusal to buy goods as a form of protest?",
+      "choices": [
+        "boycott",
+        "labor injunction",
+        "nativism",
+        "child labor"
       ],
       "answer": 0,
-      "explanation": "Social contract is understanding that people establish government to protect rights and agree to follow legitimate laws. Government owes protection while citizens grant it authority.",
-      "hint": "Focus on the phrase that distinguishes this term from the other founding-document concepts."
-    },
-    {
-      "id": "v12",
-      "cs": "CS 4",
-      "topic": "CS 4 Vocabulary",
-      "prompt": "Which term matches this definition? Obligation of citizens to participate in and protect their political community.",
-      "choices": [
-        "Unalienable rights",
-        "Habeas corpus",
-        "Civic responsibility",
-        "Northwest Territory"
-      ],
-      "answer": 2,
-      "explanation": "Civic responsibility is obligation of citizens to participate in and protect their political community. The Declaration says people must act when government repeatedly violates rights.",
-      "hint": "Focus on the phrase that distinguishes this term from the other founding-document concepts."
-    },
-    {
-      "id": "v13",
-      "cs": "CS 4",
-      "topic": "CS 4 Vocabulary",
-      "prompt": "Which term matches this definition? People excluded from equal power, opportunity, or protection.",
-      "choices": [
-        "Natural rights",
-        "Marginalized groups",
-        "Territorial government",
-        "Trial by jury"
-      ],
-      "answer": 1,
-      "explanation": "Marginalized groups is people excluded from equal power, opportunity, or protection. Women, enslaved people, and Indigenous peoples did not initially receive the Declaration’s ideals equally.",
-      "hint": "Focus on the phrase that distinguishes this term from the other founding-document concepts."
-    },
-    {
-      "id": "v10",
-      "cs": "CS 4",
-      "topic": "CS 4 Vocabulary",
-      "prompt": "Which term matches this definition? Cruel or oppressive exercise of governmental power.",
-      "choices": [
-        "Declaration of Independence",
-        "Public education",
-        "Civil liberties",
-        "Tyranny"
-      ],
-      "answer": 3,
-      "explanation": "Tyranny is cruel or oppressive exercise of governmental power. Repeated abuses intended to establish absolute control demonstrate this condition.",
-      "hint": "Focus on the phrase that distinguishes this term from the other founding-document concepts."
-    },
-    {
-      "id": "v01",
-      "cs": "CS 4",
-      "topic": "CS 4 Vocabulary",
-      "prompt": "Which term matches this definition? Rights every person possesses that cannot legitimately be taken away.",
-      "choices": [
-        "Territorial government",
-        "Social contract",
-        "Unalienable rights",
-        "Civic responsibility"
-      ],
-      "answer": 2,
-      "explanation": "Unalienable rights is rights every person possesses that cannot legitimately be taken away. The Declaration identifies life, liberty, and the pursuit of happiness as examples.",
-      "hint": "Focus on the phrase that distinguishes this term from the other founding-document concepts."
-    },
-    {
-      "id": "v11",
-      "cs": "CS 4",
-      "topic": "CS 4 Vocabulary",
-      "prompt": "Which term matches this definition? People’s authority to alter or abolish a government that persistently destroys their rights.",
-      "choices": [
-        "Prohibition of slavery",
-        "Right of revolution",
-        "Northwest Ordinance",
-        "Freedom of religion"
-      ],
-      "answer": 1,
-      "explanation": "Right of revolution is people’s authority to alter or abolish a government that persistently destroys their rights. The Declaration justifies replacing an abusive political system.",
-      "hint": "Focus on the phrase that distinguishes this term from the other founding-document concepts."
-    },
-    {
-      "id": "v24",
-      "cs": "CS 5",
-      "topic": "CS 5 Vocabulary",
-      "prompt": "Which term matches this definition? Right to have evidence decided by an impartial group of citizens.",
-      "choices": [
-        "Unalienable rights",
-        "Limited government",
-        "Trial by jury",
-        "Marginalized groups"
-      ],
-      "answer": 2,
-      "explanation": "Trial by jury is right to have evidence decided by an impartial group of citizens. The Ordinance guaranteed this protection in criminal proceedings.",
-      "hint": "Focus on the phrase that distinguishes this term from the other founding-document concepts."
-    },
-    {
-      "id": "v18",
-      "cs": "CS 5",
-      "topic": "CS 5 Vocabulary",
-      "prompt": "Which term matches this definition? Temporary government used before a territory qualifies for statehood.",
-      "choices": [
-        "Habeas corpus",
-        "Unalienable rights",
-        "Limited government",
-        "Territorial government"
-      ],
-      "answer": 3,
-      "explanation": "Territorial government is temporary government used before a territory qualifies for statehood. An appointed governor precedes increasing representative government.",
-      "hint": "Focus on the phrase that distinguishes this term from the other founding-document concepts."
-    },
-    {
-      "id": "v27",
-      "cs": "CS 5",
-      "topic": "CS 5 Vocabulary",
-      "prompt": "Which term matches this definition? Community-supported schooling intended to spread knowledge and responsible citizenship.",
-      "choices": [
-        "Tyranny",
-        "Public education",
-        "Northwest Ordinance",
-        "Popular sovereignty"
-      ],
-      "answer": 1,
-      "explanation": "Public education is community-supported schooling intended to spread knowledge and responsible citizenship. The Ordinance encouraged schools because knowledge was considered necessary to good government.",
-      "hint": "Focus on the phrase that distinguishes this term from the other founding-document concepts."
-    },
-    {
-      "id": "v09",
-      "cs": "CS 4",
-      "topic": "CS 4 Vocabulary",
-      "prompt": "Which term matches this definition? Formal complaint identifying an abuse or injustice.",
-      "choices": [
-        "Property rights",
-        "Equal footing",
-        "Grievance",
-        "Civil liberty"
-      ],
-      "answer": 2,
-      "explanation": "Grievance is formal complaint identifying an abuse or injustice. The Declaration lists actions committed by the British king against the colonies.",
-      "hint": "Focus on the phrase that distinguishes this term from the other founding-document concepts."
-    },
-    {
+      "explanation": "boycott: Refusal to buy goods as a form of protest.",
+      "hint": "Identify the term that best matches the definition.",
       "id": "v07",
-      "cs": "CS 4",
-      "topic": "CS 4 Vocabulary",
-      "prompt": "Which term matches this definition? Principle that governmental power is restricted by law and by the rights of the people.",
-      "choices": [
-        "Trial by jury",
-        "Limited government",
-        "Territorial government",
-        "Civic responsibility"
-      ],
-      "answer": 1,
-      "explanation": "Limited government is principle that governmental power is restricted by law and by the rights of the people. Officials cannot legitimately exercise unlimited authority.",
-      "hint": "Focus on the phrase that distinguishes this term from the other founding-document concepts."
+      "standards": [
+        9
+      ]
     },
     {
       "id": "v08",
-      "cs": "CS 4",
-      "topic": "CS 4 Vocabulary",
-      "prompt": "Which term matches this definition? Principle that laws govern citizens and public officials alike.",
+      "cs": "CS 9",
+      "topic": "CS 9 Vocabulary",
+      "prompt": "Which economic philosophy favors minimal government interference in business?",
       "choices": [
-        "Rule of law",
-        "Statehood",
-        "Marginalized groups",
-        "Due process"
+        "Collective bargaining",
+        "Conservation",
+        "Laissez-faire",
+        "Progressivism"
       ],
-      "answer": 0,
-      "explanation": "Rule of law is principle that laws govern citizens and public officials alike. A leader remains subject to established legal limits.",
-      "hint": "Focus on the phrase that distinguishes this term from the other founding-document concepts."
+      "answer": 2,
+      "explanation": "Laissez-faire calls for limited economic regulation.",
+      "hint": "The phrase means leave it alone.",
+      "standards": [
+        9
+      ]
     },
     {
-      "id": "v28",
-      "cs": "CS 5",
-      "topic": "CS 5 Vocabulary",
-      "prompt": "Which term matches this definition? Rule declaring slavery and involuntary servitude illegal in the Northwest Territory, except as punishment for crime.",
+      "id": "v09",
+      "cs": "CS 9",
+      "topic": "CS 9 Vocabulary",
+      "prompt": "Which term means an organized refusal to work?",
       "choices": [
-        "Prohibition of slavery",
-        "Equality",
-        "Northwest Territory",
-        "Right of revolution"
+        "Boycott",
+        "Strike",
+        "Referendum",
+        "Initiative"
+      ],
+      "answer": 1,
+      "explanation": "Workers strike by stopping labor to pressure an employer.",
+      "hint": "This action halts production.",
+      "standards": [
+        9
+      ]
+    },
+    {
+      "id": "v10",
+      "cs": "CS 9",
+      "topic": "CS 9 Vocabulary",
+      "prompt": "Which term means negotiation between an employer and workers acting as a group?",
+      "choices": [
+        "Assimilation",
+        "Collective bargaining",
+        "Urbanization",
+        "Disenfranchisement"
+      ],
+      "answer": 1,
+      "explanation": "Collective bargaining lets union members negotiate together.",
+      "hint": "Collective means as a group.",
+      "standards": [
+        9
+      ]
+    },
+    {
+      "cs": "CS 9",
+      "prompt": "Which term matches this description: Employment of children in work?",
+      "choices": [
+        "corporation",
+        "working conditions",
+        "child labor",
+        "boycott"
+      ],
+      "answer": 2,
+      "explanation": "child labor: Employment of children in work.",
+      "hint": "Identify the term that best matches the definition.",
+      "id": "v11",
+      "standards": [
+        9
+      ]
+    },
+    {
+      "id": "v12",
+      "cs": "CS 10",
+      "topic": "CS 10 Vocabulary",
+      "prompt": "Which institution provided education, childcare, and services in poor immigrant neighborhoods?",
+      "choices": [
+        "Trust",
+        "Factory system",
+        "Settlement house",
+        "Reservation"
+      ],
+      "answer": 2,
+      "explanation": "Settlement houses assisted urban communities.",
+      "hint": "Jane Addams is associated with this institution.",
+      "standards": [
+        10
+      ]
+    },
+    {
+      "cs": "CS 8",
+      "prompt": "Which term matches this description: Output produced per unit of input?",
+      "choices": [
+        "productivity",
+        "labor injunction",
+        "ethnic enclave",
+        "nativism"
       ],
       "answer": 0,
-      "explanation": "Prohibition of slavery is rule declaring slavery and involuntary servitude illegal in the Northwest Territory, except as punishment for crime. The restriction shaped the development of future states north of the Ohio River.",
-      "hint": "Focus on the phrase that distinguishes this term from the other founding-document concepts."
+      "explanation": "productivity: Output produced per unit of input.",
+      "hint": "Identify the term that best matches the definition.",
+      "id": "v13",
+      "standards": [
+        8
+      ]
+    },
+    {
+      "cs": "CS 8",
+      "prompt": "Which term matches this description: Splitting production into specialized tasks?",
+      "choices": [
+        "division of labor",
+        "Great Migration",
+        "nativism",
+        "rural-to-urban migration"
+      ],
+      "answer": 0,
+      "explanation": "division of labor: Splitting production into specialized tasks.",
+      "hint": "Identify the term that best matches the definition.",
+      "id": "v14",
+      "standards": [
+        8
+      ]
+    },
+    {
+      "id": "v15",
+      "cs": "CS 8",
+      "topic": "CS 8 Vocabulary",
+      "prompt": "Which production method moves a product through a series of specialized work stations?",
+      "choices": [
+        "Assembly line",
+        "Tenement",
+        "Reservation",
+        "Settlement house"
+      ],
+      "answer": 0,
+      "explanation": "An assembly line divides production into repeated tasks.",
+      "hint": "Picture a product moving station to station.",
+      "standards": [
+        8
+      ]
     },
     {
       "id": "v16",
-      "cs": "CS 5",
-      "topic": "CS 5 Vocabulary",
-      "prompt": "Which term matches this definition? 1787 law establishing government and a statehood process for the Northwest Territory.",
+      "cs": "CS 8",
+      "topic": "CS 8 Vocabulary",
+      "prompt": "Which term describes a market controlled by one company with little or no competition?",
       "choices": [
-        "Equality",
-        "Northwest Ordinance",
-        "Civil liberties",
-        "Public education"
+        "Labor union",
+        "Municipality",
+        "Referendum",
+        "Monopoly"
+      ],
+      "answer": 3,
+      "source": "",
+      "where": "",
+      "explanation": "A monopoly gives one company dominant control over a market.",
+      "hint": "Think one seller dominating a market.",
+      "standards": [
+        8
+      ]
+    },
+    {
+      "id": "v17",
+      "cs": "CS 10",
+      "topic": "CS 10 Vocabulary",
+      "prompt": "Which organization traded jobs or services for votes and political support?",
+      "choices": [
+        "Settlement house",
+        "Political machine",
+        "Labor union",
+        "Corporation"
       ],
       "answer": 1,
-      "explanation": "Northwest Ordinance is 1787 law establishing government and a statehood process for the Northwest Territory. It provided civil liberties, encouraged education, restricted slavery, and promised equal statehood.",
-      "hint": "Focus on the phrase that distinguishes this term from the other founding-document concepts."
+      "explanation": "A political machine used favors and services to build voting power.",
+      "hint": "Think politics organized around favors and votes.",
+      "standards": [
+        10
+      ]
+    },
+    {
+      "id": "v18",
+      "cs": "CS 8",
+      "topic": "CS 8 Vocabulary",
+      "prompt": "Which term means replacing human or animal labor with machines?",
+      "choices": [
+        "Mechanization",
+        "Collective bargaining",
+        "Immigration",
+        "Conservation"
+      ],
+      "answer": 0,
+      "explanation": "Mechanization increases machine use in production or farming.",
+      "hint": "The root word is machine.",
+      "standards": [
+        8
+      ]
+    },
+    {
+      "cs": "CS 9",
+      "prompt": "Which term matches this description: Physical and organizational circumstances of employment?",
+      "choices": [
+        "working conditions",
+        "child labor",
+        "streetcar",
+        "rural-to-urban migration"
+      ],
+      "answer": 0,
+      "explanation": "working conditions: Physical and organizational circumstances of employment.",
+      "hint": "Identify the term that best matches the definition.",
+      "id": "v19",
+      "standards": [
+        9
+      ]
+    },
+    {
+      "id": "v20",
+      "cs": "CS 9",
+      "topic": "CS 9 Vocabulary",
+      "prompt": "Which neutral process uses a third party to settle a labor dispute?",
+      "choices": [
+        "Mechanization",
+        "Segregation",
+        "Immigration",
+        "Arbitration"
+      ],
+      "answer": 3,
+      "explanation": "An arbitrator hears both sides and decides or guides a settlement.",
+      "hint": "Think third-party dispute resolution.",
+      "standards": [
+        9
+      ]
+    },
+    {
+      "id": "v21",
+      "cs": "CS 8",
+      "topic": "CS 8 Vocabulary",
+      "prompt": "Which term identifies a business organization owned by shareholders?",
+      "choices": [
+        "Labor union",
+        "Reservation",
+        "Political machine",
+        "Corporation"
+      ],
+      "answer": 3,
+      "source": "",
+      "where": "",
+      "explanation": "A corporation can raise large amounts of capital through ownership shares.",
+      "hint": "Think shareholders and investment.",
+      "standards": [
+        8
+      ]
     },
     {
       "id": "v22",
-      "cs": "CS 5",
-      "topic": "CS 5 Vocabulary",
-      "prompt": "Which term matches this definition? Right to practice religious beliefs without improper government interference.",
+      "cs": "CS 9",
+      "topic": "CS 9 Vocabulary",
+      "prompt": "Which court order can require workers to stop a strike or other labor action?",
       "choices": [
-        "Freedom of religion",
-        "Equality",
-        "Right of revolution",
-        "Public education"
-      ],
-      "answer": 0,
-      "explanation": "Freedom of religion is right to practice religious beliefs without improper government interference. The Ordinance stated that religion should not be used to deny civil rights.",
-      "hint": "Focus on the phrase that distinguishes this term from the other founding-document concepts."
-    },
-    {
-      "id": "v19",
-      "cs": "CS 5",
-      "topic": "CS 5 Vocabulary",
-      "prompt": "Which term matches this definition? Legal admission of a territory as a state in the Union.",
-      "choices": [
-        "Trial by jury",
-        "Rule of law",
-        "Natural rights",
-        "Statehood"
+        "Arbitration",
+        "Initiative",
+        "Allotment",
+        "Injunction"
       ],
       "answer": 3,
-      "explanation": "Statehood is legal admission of a territory as a state in the Union. Population growth and an approved constitution move a territory toward admission.",
-      "hint": "Focus on the phrase that distinguishes this term from the other founding-document concepts."
+      "source": "",
+      "where": "",
+      "explanation": "Courts used injunctions to restrict some strikes and union activity.",
+      "hint": "This is an order issued by a court.",
+      "standards": [
+        9
+      ]
     },
     {
-      "id": "v05",
-      "cs": "CS 4",
-      "topic": "CS 4 Vocabulary",
-      "prompt": "Which term matches this definition? Principle that people possess equal rights and should receive equal treatment under law.",
+      "cs": "CS 10",
+      "prompt": "Which term matches this description: Preference for native-born residents over immigrants?",
       "choices": [
-        "Equality",
-        "Freedom of religion",
-        "Tyranny",
-        "Northwest Ordinance"
+        "boycott",
+        "working conditions",
+        "nativism",
+        "labor injunction"
+      ],
+      "answer": 2,
+      "explanation": "nativism: Preference for native-born residents over immigrants.",
+      "hint": "Identify the term that best matches the definition.",
+      "id": "v23",
+      "standards": [
+        10
+      ]
+    },
+    {
+      "id": "v24",
+      "cs": "CS 10",
+      "topic": "CS 10 Vocabulary",
+      "prompt": "Which term means hostility toward immigrants or a preference for native-born Americans?",
+      "choices": [
+        "Arbitration",
+        "Urbanization",
+        "Nativism",
+        "Conservation"
+      ],
+      "answer": 2,
+      "source": "",
+      "where": "",
+      "explanation": "Nativism favored native-born Americans and often produced anti-immigrant policies.",
+      "hint": "Think opposition to newcomers.",
+      "standards": [
+        10
+      ]
+    },
+    {
+      "id": "v25",
+      "cs": "CS 10",
+      "topic": "CS 10 Vocabulary",
+      "prompt": "Which term means movement of people from one place to another, within or across countries?",
+      "choices": [
+        "Assimilation",
+        "Migration",
+        "Industrialization",
+        "Regulation"
+      ],
+      "answer": 1,
+      "explanation": "Migration is the broad term for population movement.",
+      "hint": "This can happen within one country.",
+      "standards": [
+        10
+      ]
+    },
+    {
+      "id": "v26",
+      "cs": "CS 9",
+      "topic": "CS 9 Vocabulary",
+      "prompt": "Which organization represents workers seeking common workplace goals?",
+      "choices": [
+        "Corporation",
+        "Political machine",
+        "Trust",
+        "Labor union"
+      ],
+      "answer": 3,
+      "explanation": "A labor union organizes employees for collective action.",
+      "hint": "Workers join this group.",
+      "standards": [
+        9
+      ]
+    },
+    {
+      "id": "v27",
+      "cs": "CS 8",
+      "topic": "CS 8 Vocabulary",
+      "prompt": "Which term means the growth of cities and the increasing share of people living in them?",
+      "choices": [
+        "Arbitration",
+        "Segregation",
+        "Mechanization",
+        "Urbanization"
+      ],
+      "answer": 3,
+      "explanation": "Urbanization is population growth in urban areas.",
+      "hint": "Think urban equals city.",
+      "standards": [
+        8
+      ]
+    },
+    {
+      "cs": "CS 10",
+      "prompt": "Which term matches this description: Neighborhood with a concentration of a shared cultural group?",
+      "choices": [
+        "ethnic enclave",
+        "Great Migration",
+        "labor dispute",
+        "working conditions"
       ],
       "answer": 0,
-      "explanation": "Equality is principle that people possess equal rights and should receive equal treatment under law. The Declaration states that all men are created equal, even though the ideal was not fully applied in 1776.",
-      "hint": "Focus on the phrase that distinguishes this term from the other founding-document concepts."
+      "explanation": "ethnic enclave: Neighborhood with a concentration of a shared cultural group.",
+      "hint": "Identify the term that best matches the definition.",
+      "id": "v28",
+      "standards": [
+        10
+      ]
+    },
+    {
+      "id": "v29",
+      "cs": "CS 8",
+      "topic": "CS 8 Vocabulary",
+      "prompt": "Which term means the large-scale development of machine-powered manufacturing?",
+      "choices": [
+        "Urbanization",
+        "Industrialization",
+        "Disenfranchisement",
+        "Assimilation"
+      ],
+      "answer": 1,
+      "explanation": "Industrialization shifts production toward factories and machinery.",
+      "hint": "Think industry and factories.",
+      "standards": [
+        8
+      ]
+    },
+    {
+      "id": "v30",
+      "cs": "CS 8",
+      "topic": "CS 8 Vocabulary",
+      "prompt": "Which term describes manufacturing large quantities of standardized goods?",
+      "choices": [
+        "Mass production",
+        "Laissez-faire",
+        "Social Gospel",
+        "Direct primary"
+      ],
+      "answer": 0,
+      "explanation": "Mass production creates many similar products efficiently.",
+      "hint": "Mass means large quantity.",
+      "standards": [
+        8
+      ]
+    },
+    {
+      "cs": "CS 9",
+      "prompt": "Which term matches this description: Conflict between workers and employers?",
+      "choices": [
+        "labor injunction",
+        "nativism",
+        "labor dispute",
+        "division of labor"
+      ],
+      "answer": 2,
+      "explanation": "labor dispute: Conflict between workers and employers.",
+      "hint": "Identify the term that best matches the definition.",
+      "id": "v31",
+      "standards": [
+        9
+      ]
+    },
+    {
+      "cs": "CS 8",
+      "prompt": "Which term matches this description: Business legally organized as a separate entity?",
+      "choices": [
+        "child labor",
+        "corporation",
+        "boycott",
+        "productivity"
+      ],
+      "answer": 1,
+      "explanation": "corporation: Business legally organized as a separate entity.",
+      "hint": "Identify the term that best matches the definition.",
+      "id": "v32",
+      "standards": [
+        8
+      ]
     }
   ]
 }</script><script>const assignment=JSON.parse(document.getElementById("assignment-data").textContent);window.BLOCK_CONFIG=assignment.config;window.BLOCK_QUESTIONS=assignment.questions;</script><script src="../../shared/core.js"></script><script src="../../shared/app.js"></script></body></html>

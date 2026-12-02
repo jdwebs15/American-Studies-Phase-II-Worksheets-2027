@@ -1,854 +1,837 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>American Studies Phase II</title><link rel="stylesheet" href="../../shared/styles.css"></head><body><main><a href="../../index.html">← All assignments</a><header><p class="eyebrow">American Studies / Phase II</p><h1 id="title"></h1><p id="description"></p></header><form id="identity"><h2>Ready to begin?</h2><label>Student name<input id="studentName" autocomplete="name" required maxlength="100"></label><label>Class period<select id="period" required><option value="">Select a period</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option></select></label><label>School email<input id="email" type="email" autocomplete="email" required maxlength="254"></label><div class="actions"><button type="submit">Start / Continue</button><button type="button" id="loadCloud" class="secondary">Load Previous from server</button><label class="fileLabel">Load progress file<input type="file" id="loadFile" accept=".json,application/json"></label></div><p>Start / Continue restores saved work on this device. Use your school email consistently. Progress files let you move work between devices.</p></form><section id="workspace" hidden><p id="stats" aria-live="polite"></p><p id="runStatus" role="status"></p><article id="questionCard" class="card"></article><section id="ticket" aria-label="Assignment result" hidden></section><div class="actions"><button id="save">Save Progress</button><button id="download" class="secondary">Download progress</button><button id="restart" class="secondary">New reshuffled run</button></div></section><p id="saveStatus" role="status" aria-live="polite"></p></main><script id="assignment-data" type="application/json">{
   "config": {
-    "assignmentKey": "AS-P2-B2-CS6,7-INTRODUCTION-2027-V4",
-    "title": "Block 2 Introduction — Constitution and Ratification",
+    "assignmentKey": "AS-P2-B2-CS11,12,13-INTRODUCTION-2027-V5",
+    "title": "Block 2 Introduction — Westward Expansion, Institutional Racism and Progressivism",
     "type": "introduction",
     "block": 2,
     "standards": [
-      6,
-      7
+      11,
+      12,
+      13
     ]
   },
   "questions": [
     {
-      "id": "i40",
-      "cs": "CS 7",
+      "id": "i01",
+      "cs": "CS 12",
       "standards": [
-        7
+        12
       ],
-      "prompt": "A warrantless search is defended as efficient. Which ratification concern applies?",
+      "prompt": "Why did Plessy strengthen Jim Crow institutions?",
       "choices": [
-        "Public power could override individual legal protections",
-        "Direct elections could reduce the Senate's stability",
-        "Federal revenue could decline without protective tariffs",
-        "State militias could replace the national legislature"
+        "Constitutional approval gave segregation legal support",
+        "The decision restored federal Reconstruction governments",
+        "Constitutional approval prohibited racial separation",
+        "The decision guaranteed immediate equal funding everywhere"
       ],
       "answer": 0,
-      "explanation": "Public power could override individual legal protections.",
+      "explanation": "Constitutional approval gave segregation legal support.",
       "provenance": "newly authored",
-      "source": "../../sources/block-2.html#cs-7-evidence-7",
-      "where": "Read the highlighted passage beginning “establishing a balance of power between national and.” Consider whether efficiency alone authorizes a search.",
-      "hint": "Consider whether efficiency alone authorizes a search.",
-      "externalSource": "https://openstax.org/books/us-history/pages/7-4-the-constitutional-convention-and-federal-constitution"
-    },
-    {
-      "id": "i16",
-      "cs": "CS 6",
-      "prompt": "A national law conflicts with a state rule. What must be established before invoking federal supremacy?",
-      "choices": [
-        "The national law benefits the larger population economically",
-        "State officials receive federal permission to hold elections",
-        "State officials agree with the national policy objectives",
-        "The national law rests on constitutional authority"
-      ],
-      "answer": 3,
-      "explanation": "The national law rests on constitutional authority.",
-      "standards": [
-        6
-      ],
-      "provenance": "newly authored",
-      "source": "../../sources/block-2.html#cs-6",
-      "where": "Under “Capacity, representation, and constitutional limits,” use the historical explanation. Check authority before applying the hierarchy of laws.",
-      "hint": "Check authority before applying the hierarchy of laws.",
-      "externalSource": "https://www.archives.gov/founding-docs/constitution-transcript"
-    },
-    {
-      "id": "i23",
-      "cs": "CS 7",
-      "prompt": "A state convention seeks assurances about amendments before ratifying. What causal relationship should be explained?",
-      "choices": [
-        "Promised protections helped reduce constitutional opposition",
-        "The state convention transferred amendment authority to federal judges",
-        "Ratification itself converted campaign assurances into adopted amendments",
-        "Promised protections transferred ratification authority to the president"
-      ],
-      "answer": 0,
-      "explanation": "Promised protections helped reduce constitutional opposition.",
-      "standards": [
-        7
-      ],
-      "provenance": "newly authored",
-      "source": "../../sources/block-2.html#cs-7-evidence-7",
-      "where": "Read the highlighted passage beginning “establishing a balance of power between national and.” Trace how an assurance could change willingness to ratify.",
-      "hint": "Trace how an assurance could change willingness to ratify.",
-      "externalSource": "https://openstax.org/books/us-history/pages/7-4-the-constitutional-convention-and-federal-constitution"
-    },
-    {
-      "id": "i08",
-      "cs": "CS 6",
-      "prompt": "A critic says federalism and separation of powers are synonymous. Which comparison corrects this?",
-      "choices": [
-        "Levels divide authority differently from branches",
-        "States exercise only legislative constitutional powers",
-        "Executives exercise only powers delegated by courts",
-        "Courts divide territory differently from legislatures"
-      ],
-      "answer": 0,
-      "explanation": "Levels divide authority differently from branches.",
-      "standards": [
-        6
-      ],
-      "provenance": "newly authored",
-      "source": "../../sources/block-2.html#cs-6-evidence-3",
-      "where": "Read the highlighted passage beginning “including the principle of federalism that delineated the.” Draw two diagrams: levels and branches.",
-      "hint": "Draw two diagrams: levels and branches.",
-      "externalSource": "https://www.archives.gov/founding-docs/constitution-transcript"
-    },
-    {
-      "id": "i31",
-      "cs": "CS 7",
-      "prompt": "A supporter says elections alone prevent oppression. Which Anti-Federalist concern challenges that inference?",
-      "choices": [
-        "Elections guarantee every minority permanent control of Congress",
-        "Elected institutions can still violate unenumerated liberties",
-        "Elections eliminate disputes between national and state governments",
-        "Elected institutions cannot exercise military or fiscal powers"
-      ],
-      "answer": 1,
-      "explanation": "Elected institutions can still violate unenumerated liberties.",
-      "standards": [
-        7
-      ],
-      "provenance": "newly authored",
-      "source": "../../sources/block-2.html#cs-7-evidence-7",
-      "where": "Read the highlighted passage beginning “establishing a balance of power between national and.” Ask whether elected bodies can still threaten minorities.",
-      "hint": "Ask whether elected bodies can still threaten minorities.",
-      "externalSource": "https://openstax.org/books/us-history/pages/7-4-the-constitutional-convention-and-federal-constitution"
-    },
-    {
-      "id": "i17",
-      "cs": "CS 7",
-      "prompt": "A Federalist defends national taxes as necessary; a critic fears coercive collection. What common problem frames their disagreement?",
-      "choices": [
-        "Dividing all national revenue equally among individual households",
-        "Dividing military command among private commercial corporations",
-        "Balancing effective power with protection against abuse",
-        "Balancing inherited offices with popular royal loyalty"
-      ],
-      "answer": 2,
-      "explanation": "Balancing effective power with protection against abuse.",
-      "standards": [
-        7
-      ],
-      "provenance": "newly authored",
-      "source": "../../sources/block-2.html#cs-7-evidence-7",
-      "where": "Read the highlighted passage beginning “establishing a balance of power between national and.” Identify what both sides wanted public institutions to accomplish.",
-      "hint": "Identify what both sides wanted public institutions to accomplish.",
-      "externalSource": "https://openstax.org/books/us-history/pages/7-4-the-constitutional-convention-and-federal-constitution"
-    },
-    {
-      "id": "i28",
-      "cs": "CS 7",
-      "prompt": "Why could a stronger central government and protected liberties be defended together?",
-      "choices": [
-        "Rights protections worked chiefly by weakening electoral participation",
-        "Legal restraints prohibit any use of national taxation",
-        "Public capacity and legal restraints serve different needs",
-        "Central power could remain effective only without enumerated liberties"
-      ],
-      "answer": 2,
-      "explanation": "Public capacity and legal restraints serve different needs.",
-      "standards": [
-        7
-      ],
-      "provenance": "newly authored",
-      "source": "../../sources/block-2.html#cs-7",
-      "where": "Under “Ratification arguments and individual guarantees,” use the historical explanation. Distinguish a government's capacity from limits on using it.",
-      "hint": "Distinguish a government's capacity from limits on using it.",
-      "externalSource": "https://openstax.org/books/us-history/pages/7-4-the-constitutional-convention-and-federal-constitution"
-    },
-    {
-      "id": "i35",
-      "cs": "CS 6",
-      "standards": [
-        6
-      ],
-      "prompt": "How does Article V combine stability with responsiveness?",
-      "choices": [
-        "Change requires broad agreement through defined procedures",
-        "Ordinary congressional majorities could revise the governing framework",
-        "Presidential approval could substitute for state participation in change",
-        "Change requires only the president's policy preference"
-      ],
-      "answer": 0,
-      "explanation": "Change requires broad agreement through defined procedures.",
-      "provenance": "newly authored",
-      "source": "../../sources/block-2.html#cs-6",
-      "where": "Under “Capacity, representation, and constitutional limits,” use the historical explanation. Trace what must happen before foundational rules change.",
-      "hint": "Trace what must happen before foundational rules change.",
-      "externalSource": "https://www.archives.gov/founding-docs/constitution-transcript"
+      "source": "../../sources/block-2.html#cs-12",
+      "where": "Read the highlighted passage beginning “limited protection of civil rights for African Americans.” Use the evidence here to evaluate the scenario.",
+      "hint": "Compare the choices with the historical evidence in the question."
     },
     {
       "id": "i02",
-      "cs": "CS 6",
-      "prompt": "A constitutional system gives separate institutions lawmaking and enforcement. What danger does this arrangement address?",
-      "choices": [
-        "State governments exercising any independent legal authority",
-        "Concentrated power serving unchecked official interests",
-        "Voters choosing representatives from competing political parties",
-        "Regional markets developing different consumer preferences"
-      ],
-      "answer": 1,
-      "explanation": "Concentrated power serving unchecked official interests.",
+      "cs": "CS 12",
       "standards": [
-        6
+        12
       ],
-      "provenance": "newly authored",
-      "source": "../../sources/block-2.html#cs-6-evidence-5",
-      "where": "Read the highlighted passage beginning “giving the ability to address the issues facing.” Identify the risk created when one institution controls everything.",
-      "hint": "Identify the risk created when one institution controls everything.",
-      "externalSource": "https://www.archives.gov/founding-docs/constitution-transcript"
-    },
-    {
-      "id": "i38",
-      "cs": "CS 7",
-      "standards": [
-        7
-      ],
-      "prompt": "Compare Federalist and Anti-Federalist views of a standing army.",
+      "prompt": "Why is institutionalized racism more than individual prejudice?",
       "choices": [
-        "They agreed that an army would eliminate political conflict",
-        "They agreed that states should surrender all military authority",
-        "They differed over whether government required any revenue",
-        "They differed over defense needs and risks of domestic coercion"
+        "Institutional rules influenced attitudes without changing opportunities or enforceable rights",
+        "Institutions acted without affecting daily experiences",
+        "Discrimination mainly reflected private beliefs without durable organizational mechanisms",
+        "Laws and organizations reproduced unequal rights and opportunities"
       ],
       "answer": 3,
-      "explanation": "They differed over defense needs and risks of domestic coercion.",
+      "explanation": "Laws and organizations reproduced unequal rights and opportunities.",
       "provenance": "newly authored",
-      "source": "../../sources/block-2.html#cs-7-evidence-3",
-      "where": "Read the highlighted passage beginning “a standing army for a strong national defense.” Compare defense needs with fear of coercion.",
-      "hint": "Compare defense needs with fear of coercion.",
-      "externalSource": "https://openstax.org/books/us-history/pages/7-4-the-constitutional-convention-and-federal-constitution"
-    },
-    {
-      "id": "i09",
-      "cs": "CS 6",
-      "prompt": "Why does congressional commerce authority address a problem larger than one state's jurisdiction?",
-      "choices": [
-        "Interstate barriers can affect the national market",
-        "Local businesses possess exclusive authority over import duties",
-        "Interstate barriers require one national retail price",
-        "Local businesses eliminate disputes concerning state commercial laws"
-      ],
-      "answer": 0,
-      "explanation": "Interstate barriers can affect the national market.",
-      "standards": [
-        6
-      ],
-      "provenance": "newly authored",
-      "source": "../../sources/block-2.html#cs-6-evidence-5",
-      "where": "Read the highlighted passage beginning “giving the ability to address the issues facing.” Trace effects extending beyond one state's boundary.",
-      "hint": "Trace effects extending beyond one state's boundary.",
-      "externalSource": "https://www.archives.gov/founding-docs/constitution-transcript"
-    },
-    {
-      "id": "i27",
-      "cs": "CS 7",
-      "prompt": "Compare due process with confidence that officials are benevolent. What principle favors due process?",
-      "choices": [
-        "Fair procedures should not depend on personal goodwill",
-        "Benevolent officials eliminate the possibility of contested evidence",
-        "Fair procedures require agreement with the accused's beliefs",
-        "Benevolent officials receive authority to suspend every trial"
-      ],
-      "answer": 0,
-      "explanation": "Fair procedures should not depend on personal goodwill.",
-      "standards": [
-        7
-      ],
-      "provenance": "newly authored",
-      "source": "../../sources/block-2.html#cs-7",
-      "where": "Under “Ratification arguments and individual guarantees,” use the historical explanation. Compare a dependable rule with a person's intentions.",
-      "hint": "Compare a dependable rule with a person's intentions.",
-      "externalSource": "https://openstax.org/books/us-history/pages/7-4-the-constitutional-convention-and-federal-constitution"
-    },
-    {
-      "id": "i04",
-      "cs": "CS 6",
-      "prompt": "A president rejects a bill Congress passed. Why is the disagreement constitutionally significant?",
-      "choices": [
-        "Federal supremacy places the executive above congressional lawmaking",
-        "Congressional disagreement makes further lawmaking constitutionally impossible",
-        "Independent institutions can restrain each other's actions",
-        "The veto delegates Congress's constitutional powers to the president"
-      ],
-      "answer": 2,
-      "explanation": "Independent institutions can restrain each other's actions.",
-      "standards": [
-        6
-      ],
-      "provenance": "newly authored",
-      "source": "../../sources/block-2.html#cs-6",
-      "where": "Under “Capacity, representation, and constitutional limits,” use the historical explanation. Ask how one elected institution restrains another.",
-      "hint": "Ask how one elected institution restrains another.",
-      "externalSource": "https://www.archives.gov/founding-docs/constitution-transcript"
+      "source": "../../sources/block-2.html#cs-12",
+      "where": "Read the highlighted passage beginning “The removal of federal troops from the South.” Use the evidence here to evaluate the scenario.",
+      "hint": "Compare the choices with the historical evidence in the question."
     },
     {
       "id": "i03",
-      "cs": "CS 6",
-      "prompt": "Congress regulates trade crossing state boundaries while states manage local schools. What does the comparison reveal?",
+      "cs": "CS 12",
+      "prompt": "Compare racial intimidation with restrictive voting rules.",
       "choices": [
-        "Authority is distributed exclusively among national branches",
-        "Authority is distributed across levels of government",
-        "Local responsibilities exclude all constitutional legal limits",
-        "National responsibilities derive from state permission alone"
+        "Informal coercion operated without influencing political participation",
+        "Informal coercion and formal institutions reinforced exclusion",
+        "Private violence chiefly influenced personal attitudes rather than participation or power",
+        "Official election procedures protected voters from the political effects of intimidation"
       ],
       "answer": 1,
-      "explanation": "Authority is distributed across levels of government.",
+      "explanation": "Informal coercion and formal institutions reinforced exclusion.",
       "standards": [
-        6
+        12
       ],
       "provenance": "newly authored",
-      "source": "../../sources/block-2.html#cs-6-evidence-5",
-      "where": "Read the highlighted passage beginning “giving the ability to address the issues facing.” Distinguish government levels from separate national branches.",
-      "hint": "Distinguish government levels from separate national branches.",
-      "externalSource": "https://www.archives.gov/founding-docs/constitution-transcript"
+      "source": "../../sources/block-2.html#cs-12",
+      "where": "Under “Post-Reconstruction power and institutional racism,” use the historical explanation. Compare different mechanisms reinforcing the same exclusion.",
+      "hint": "Compare different mechanisms reinforcing the same exclusion.",
+      "externalSource": "https://openstax.org/books/us-history/pages/16-4-the-collapse-of-reconstruction"
     },
     {
-      "id": "i24",
-      "cs": "CS 7",
-      "prompt": "Why is describing Anti-Federalist criticism as hostility to liberty misleading?",
+      "id": "i04",
+      "cs": "CS 11",
+      "prompt": "A family is displaced to a reservation while its children face compulsory attendance at a distant residential school. What shared feature connects these different policies?",
       "choices": [
-        "Critics argued central power threatened individual protections",
-        "Critics argued hereditary government protected equal political participation",
-        "Critics favored immediate expansion of national taxation powers",
-        "Critics believed national power needed fewer explicit legal limits"
-      ],
-      "answer": 0,
-      "explanation": "Critics argued central power threatened individual protections.",
-      "standards": [
-        7
-      ],
-      "provenance": "newly authored",
-      "source": "../../sources/block-2.html#cs-7-evidence-7",
-      "where": "Read the highlighted passage beginning “establishing a balance of power between national and.” Read the criticism as a demand for safeguards.",
-      "hint": "Read the criticism as a demand for safeguards.",
-      "externalSource": "https://openstax.org/books/us-history/pages/7-4-the-constitutional-convention-and-federal-constitution"
-    },
-    {
-      "id": "i19",
-      "cs": "CS 7",
-      "prompt": "Federalists favored a stronger union; Anti-Federalists feared central domination. What proposed solution helped bridge the dispute?",
-      "choices": [
-        "Abolish national taxation while retaining every federal responsibility",
-        "Retain the framework while adding rights protections",
-        "Restore monarchy while preserving state election procedures",
-        "Replace Congress with a single appointed military executive"
+        "Both measures changed federal administration without affecting Native control over land or education.",
+        "Reservations constrained land use; the schools targeted language and culture.",
+        "Land policy mainly protected communal ownership while schools broadened tribal authority.",
+        "Both measures transferred power to tribes."
       ],
       "answer": 1,
-      "explanation": "Retain the framework while adding rights protections.",
+      "explanation": "Land controls and cultural assimilation constrained different aspects of autonomy.",
       "standards": [
-        7
+        11
       ],
       "provenance": "newly authored",
-      "source": "../../sources/block-2.html#cs-7-evidence-7",
-      "where": "Read the highlighted passage beginning “establishing a balance of power between national and.” Separate retaining institutions from adding safeguards.",
-      "hint": "Separate retaining institutions from adding safeguards.",
-      "externalSource": "https://openstax.org/books/us-history/pages/7-4-the-constitutional-convention-and-federal-constitution"
-    },
-    {
-      "id": "i25",
-      "cs": "CS 7",
-      "prompt": "How did the Bill of Rights alter the ratification settlement?",
-      "choices": [
-        "It restored state control over every national legislative decision",
-        "It removed elections from the constitutional political structure",
-        "It transferred congressional authority to independent private associations",
-        "It added guarantees without discarding national institutions"
-      ],
-      "answer": 3,
-      "explanation": "It added guarantees without discarding national institutions.",
-      "standards": [
-        7
-      ],
-      "provenance": "newly authored",
-      "source": "../../sources/block-2.html#cs-7-evidence-7",
-      "where": "Read the highlighted passage beginning “establishing a balance of power between national and.” Identify what remained and what was added.",
-      "hint": "Identify what remained and what was added.",
-      "externalSource": "https://openstax.org/books/us-history/pages/7-4-the-constitutional-convention-and-federal-constitution"
-    },
-    {
-      "id": "i10",
-      "cs": "CS 6",
-      "prompt": "Voters replace a representative accused of abusing office. Which protection complements this electoral remedy?",
-      "choices": [
-        "Electoral remedies replace all constitutional restrictions on office",
-        "Legal limits allow voters to decide individual verdicts",
-        "Electoral remedies make judicial independence legally unnecessary",
-        "Legal limits constrain officials between elections"
-      ],
-      "answer": 3,
-      "explanation": "Legal limits constrain officials between elections.",
-      "standards": [
-        6
-      ],
-      "provenance": "newly authored",
-      "source": "../../sources/block-2.html#cs-6",
-      "where": "Under “Capacity, representation, and constitutional limits,” use the historical explanation. Consider protections operating between election dates.",
-      "hint": "Consider protections operating between election dates.",
-      "externalSource": "https://www.archives.gov/founding-docs/constitution-transcript"
-    },
-    {
-      "id": "i01",
-      "cs": "CS 6",
-      "prompt": "Under the Articles, states delay requested contributions. Why would direct federal taxation address this weakness?",
-      "choices": [
-        "Revenue becomes less dependent on state compliance",
-        "Federal taxation replaces every reserved state power",
-        "Federal taxation eliminates competing priorities for spending",
-        "Revenue becomes exempt from representative legislative approval"
-      ],
-      "answer": 0,
-      "explanation": "Revenue becomes less dependent on state compliance.",
-      "standards": [
-        6
-      ],
-      "provenance": "newly authored",
-      "source": "../../sources/block-2.html#cs-6",
-      "where": "Under “Capacity, representation, and constitutional limits,” use the historical explanation. Compare requested contributions with an enforceable revenue power.",
-      "hint": "Compare requested contributions with an enforceable revenue power.",
-      "externalSource": "https://www.archives.gov/founding-docs/constitution-transcript"
-    },
-    {
-      "id": "i36",
-      "cs": "CS 6",
-      "standards": [
-        6
-      ],
-      "prompt": "Why is interstate commerce authority significant for federalism?",
-      "choices": [
-        "State rules determine which treaties are enforceable",
-        "National regulation made commerce inside states a federal responsibility",
-        "State commercial barriers could override constitutionally authorized national rules",
-        "National rules can address problems crossing state borders"
-      ],
-      "answer": 3,
-      "explanation": "National rules can address problems crossing state borders.",
-      "provenance": "newly authored",
-      "source": "../../sources/block-2.html#cs-6-evidence-3",
-      "where": "Read the highlighted passage beginning “including the principle of federalism that delineated the.” Consider a problem crossing state jurisdictions.",
-      "hint": "Consider a problem crossing state jurisdictions.",
-      "externalSource": "https://www.archives.gov/founding-docs/constitution-transcript"
-    },
-    {
-      "id": "i29",
-      "cs": "CS 7",
-      "prompt": "A critic questions how states retain authority under the new Constitution. Which broader fear does this reflect?",
-      "choices": [
-        "Abolition of interstate trade through greater national coordination",
-        "Transfer of every state election to international institutions",
-        "Dependence of federal courts on foreign legislative approval",
-        "Concentration of power distant from local communities"
-      ],
-      "answer": 3,
-      "explanation": "Concentration of power distant from local communities.",
-      "standards": [
-        7
-      ],
-      "provenance": "newly authored",
-      "source": "../../sources/block-2.html#cs-7-evidence-7",
-      "where": "Read the highlighted passage beginning “establishing a balance of power between national and.” Trace concerns about distance and concentrated authority.",
-      "hint": "Trace concerns about distance and concentrated authority.",
-      "externalSource": "https://openstax.org/books/us-history/pages/7-4-the-constitutional-convention-and-federal-constitution"
-    },
-    {
-      "id": "i39",
-      "cs": "CS 7",
-      "standards": [
-        7
-      ],
-      "prompt": "Why were checks and balances insufficient for some ratification critics?",
-      "choices": [
-        "Structural limits required automatic military rule during disputes",
-        "Structural limits did not explicitly enumerate protected liberties",
-        "Structural limits gave voters direct control of court judgments",
-        "Structural limits made national taxation constitutionally impossible"
-      ],
-      "answer": 1,
-      "explanation": "Structural limits did not explicitly enumerate protected liberties.",
-      "provenance": "newly authored",
-      "source": "../../sources/block-2.html#cs-7-evidence-7",
-      "where": "Read the highlighted passage beginning “establishing a balance of power between national and.” Distinguish structural protections from explicit individual safeguards.",
-      "hint": "Distinguish structural protections from explicit individual safeguards.",
-      "externalSource": "https://openstax.org/books/us-history/pages/7-4-the-constitutional-convention-and-federal-constitution"
-    },
-    {
-      "id": "i22",
-      "cs": "CS 7",
-      "prompt": "Compare a press-freedom guarantee with confidence in elected leaders. Why demand the written protection?",
-      "choices": [
-        "Dissent requires all elected leaders to share one view",
-        "Dissent needs safeguards even when officials disapprove",
-        "Trust in officials makes public accountability constitutionally unnecessary",
-        "Trust in officials supplies an enforceable criminal remedy"
-      ],
-      "answer": 1,
-      "explanation": "Dissent needs safeguards even when officials disapprove.",
-      "standards": [
-        7
-      ],
-      "provenance": "newly authored",
-      "source": "../../sources/block-2.html#cs-7-evidence-8",
-      "where": "Read the highlighted passage beginning “freedom of speech, press, assembly, petition, religion.” Imagine a newspaper criticizing officials those voters elected.",
-      "hint": "Imagine a newspaper criticizing officials those voters elected.",
-      "externalSource": "https://openstax.org/books/us-history/pages/7-4-the-constitutional-convention-and-federal-constitution"
-    },
-    {
-      "id": "i34",
-      "cs": "CS 6",
-      "standards": [
-        6
-      ],
-      "prompt": "Why distribute governing powers among three branches?",
-      "choices": [
-        "Institutions can exercise identical exclusive duties",
-        "Institutions can eliminate competing public interests",
-        "Institutions can restrain concentrations of authority",
-        "Institutions can operate without public accountability"
-      ],
-      "answer": 2,
-      "explanation": "Institutions can restrain concentrations of authority.",
-      "provenance": "newly authored",
-      "source": "../../sources/block-2.html#cs-6-evidence-2",
-      "where": "Read the highlighted passage beginning “establishing three separate branches.” Separate branch design from the procedure for amendment.",
-      "hint": "Separate branch design from the procedure for amendment.",
-      "externalSource": "https://www.archives.gov/founding-docs/constitution-transcript"
-    },
-    {
-      "id": "i33",
-      "cs": "CS 6",
-      "standards": [
-        6
-      ],
-      "prompt": "Congress taxes directly after the Articles period. What problem did this address?",
-      "choices": [
-        "Dependence on unreliable state contributions",
-        "Dependence on foreign constitutional approval",
-        "Dependence on presidential tax ordinances",
-        "Dependence on federal judicial elections"
-      ],
-      "answer": 0,
-      "explanation": "Dependence on unreliable state contributions.",
-      "provenance": "newly authored",
-      "source": "../../sources/block-2.html#cs-6-evidence-5",
-      "where": "Read the highlighted passage beginning “giving the ability to address the issues facing.” Locate the earlier government's collection problem.",
-      "hint": "Locate the earlier government's collection problem.",
-      "externalSource": "https://www.archives.gov/founding-docs/constitution-transcript"
-    },
-    {
-      "id": "i21",
-      "cs": "CS 7",
-      "prompt": "Why did a standing army generate different ratification arguments?",
-      "choices": [
-        "National defense capacity eliminated the need for public revenue",
-        "Army recruitment required transferring all sovereignty to states",
-        "Army recruitment prevented military intervention in civilian affairs",
-        "National defense capacity could also enable domestic coercion"
-      ],
-      "answer": 3,
-      "explanation": "National defense capacity could also enable domestic coercion.",
-      "standards": [
-        7
-      ],
-      "provenance": "newly authored",
-      "source": "../../sources/block-2.html#cs-7-evidence-3",
-      "where": "Read the highlighted passage beginning “a standing army for a strong national defense.” Consider both external defense and potential internal misuse.",
-      "hint": "Consider both external defense and potential internal misuse.",
-      "externalSource": "https://openstax.org/books/us-history/pages/7-4-the-constitutional-convention-and-federal-constitution"
-    },
-    {
-      "id": "i11",
-      "cs": "CS 6",
-      "prompt": "A new amendment protects a previously excluded population. What can this demonstrate about the constitutional framework?",
-      "choices": [
-        "Rights expansion depends on dissolving the existing republic",
-        "A durable structure requires preserving initial exclusions unchanged",
-        "A durable structure can incorporate expanded protections",
-        "Rights expansion makes every government power legally unlimited"
-      ],
-      "answer": 2,
-      "explanation": "A durable structure can incorporate expanded protections.",
-      "standards": [
-        6
-      ],
-      "provenance": "newly authored",
-      "source": "../../sources/block-2.html#cs-6",
-      "where": "Under “Capacity, representation, and constitutional limits,” use the historical explanation. Ask whether adaptation requires destroying the original structure.",
-      "hint": "Ask whether adaptation requires destroying the original structure.",
-      "externalSource": "https://www.archives.gov/founding-docs/constitution-transcript"
-    },
-    {
-      "id": "i18",
-      "cs": "CS 7",
-      "prompt": "Why did explicit rights amendments address concerns beyond separated branches?",
-      "choices": [
-        "Institutional design did not enumerate each protected liberty",
-        "Separated branches gave state governments exclusive national power",
-        "Separated branches prevented Congress from collecting any revenue",
-        "Institutional design prohibited all written constitutional protections"
-      ],
-      "answer": 0,
-      "explanation": "Institutional design did not enumerate each protected liberty.",
-      "standards": [
-        7
-      ],
-      "provenance": "newly authored",
-      "source": "../../sources/block-2.html#cs-7-evidence-7",
-      "where": "Read the highlighted passage beginning “establishing a balance of power between national and.” Compare institutional architecture with named protected freedoms.",
-      "hint": "Compare institutional architecture with named protected freedoms.",
-      "externalSource": "https://openstax.org/books/us-history/pages/7-4-the-constitutional-convention-and-federal-constitution"
-    },
-    {
-      "id": "i32",
-      "cs": "CS 7",
-      "prompt": "How does protecting petition allow citizens to influence government between elections?",
-      "choices": [
-        "People can replace court verdicts with any signed request",
-        "People can challenge policy through lawful collective demands",
-        "Petitioning requires every contested policy to be repealed",
-        "Petitioning transfers permanent legislative authority to the petitioners"
-      ],
-      "answer": 1,
-      "explanation": "People can challenge policy through lawful collective demands.",
-      "standards": [
-        7
-      ],
-      "provenance": "newly authored",
-      "source": "../../sources/block-2.html#cs-7",
-      "where": "Under “Ratification arguments and individual guarantees,” use the historical explanation. Consider peaceful participation outside the voting booth.",
-      "hint": "Consider peaceful participation outside the voting booth.",
-      "externalSource": "https://openstax.org/books/us-history/pages/7-4-the-constitutional-convention-and-federal-constitution"
-    },
-    {
-      "id": "i30",
-      "cs": "CS 7",
-      "prompt": "Why do competing ratification essays provide useful evidence of constitutional priorities?",
-      "choices": [
-        "The essays establish a consistent agreement on institutional design",
-        "The essays show rights amendments were unrelated to public objections",
-        "They establish a single uncontested public opinion in 1787",
-        "They expose disagreements shaping the eventual political compromise"
-      ],
-      "answer": 3,
-      "explanation": "They expose disagreements shaping the eventual political compromise.",
-      "standards": [
-        7
-      ],
-      "provenance": "newly authored",
-      "source": "../../sources/block-2.html#cs-7-evidence-1",
-      "where": "Read the highlighted passage beginning “The Federalists published a series of essays to.” Look for evidence of disagreement rather than unanimity.",
-      "hint": "Look for evidence of disagreement rather than unanimity.",
-      "externalSource": "https://openstax.org/books/us-history/pages/7-4-the-constitutional-convention-and-federal-constitution"
-    },
-    {
-      "id": "i12",
-      "cs": "CS 6",
-      "prompt": "An official claims a good policy needs no constitutional basis. What does limited government require examining?",
-      "choices": [
-        "Whether the policy benefits more than one region",
-        "Whether critics have already won the next election",
-        "Whether the official believes the policy will succeed",
-        "Whether public institutions possess the authority claimed"
-      ],
-      "answer": 3,
-      "explanation": "Whether public institutions possess the authority claimed.",
-      "standards": [
-        6
-      ],
-      "provenance": "newly authored",
-      "source": "../../sources/block-2.html#cs-6",
-      "where": "Under “Capacity, representation, and constitutional limits,” use the historical explanation. Distinguish desirable outcomes from legally authorized action.",
-      "hint": "Distinguish desirable outcomes from legally authorized action.",
-      "externalSource": "https://www.archives.gov/founding-docs/constitution-transcript"
-    },
-    {
-      "id": "i13",
-      "cs": "CS 6",
-      "prompt": "Why might a weaker national government fail to protect people's interests despite limiting central authority?",
-      "choices": [
-        "Weak institutions give courts responsibility for national taxation",
-        "Incapacity can obstruct responses to collective problems",
-        "Fewer federal powers necessarily mean stronger local rights enforcement",
-        "State independence supplies coordination without national institutions"
-      ],
-      "answer": 1,
-      "explanation": "Incapacity can obstruct responses to collective problems.",
-      "standards": [
-        6
-      ],
-      "provenance": "newly authored",
-      "source": "../../sources/block-2.html#cs-6-evidence-6",
-      "where": "Read the highlighted passage beginning “limiting government to protect individual and civil liberties.” Consider problems a powerless government cannot address.",
-      "hint": "Consider problems a powerless government cannot address.",
-      "externalSource": "https://www.archives.gov/founding-docs/constitution-transcript"
-    },
-    {
-      "id": "i20",
-      "cs": "CS 7",
-      "prompt": "An author praises checks but asks who protects the accused from arbitrary searches. What distinction is being emphasized?",
-      "choices": [
-        "Criminal procedure concerns foreign policy rather than liberty",
-        "Judicial independence prevents disputes about executive authority",
-        "Structural restraints differ from specific legal guarantees",
-        "Search protections require popular approval in each criminal case"
-      ],
-      "answer": 2,
-      "explanation": "Structural restraints differ from specific legal guarantees.",
-      "standards": [
-        7
-      ],
-      "provenance": "newly authored",
-      "source": "../../sources/block-2.html#cs-7",
-      "where": "Under “Ratification arguments and individual guarantees,” use the historical explanation. Ask whether general restraints answer a specific rights concern.",
-      "hint": "Ask whether general restraints answer a specific rights concern.",
-      "externalSource": "https://openstax.org/books/us-history/pages/7-4-the-constitutional-convention-and-federal-constitution"
-    },
-    {
-      "id": "i15",
-      "cs": "CS 6",
-      "prompt": "How do representation and consent connect within the Constitution?",
-      "choices": [
-        "Representatives obtain power from hereditary social rank",
-        "People personally approve every administrative government decision",
-        "Representatives receive permanent authority independent of constituents",
-        "People authorize institutions through electoral participation"
-      ],
-      "answer": 3,
-      "explanation": "People authorize institutions through electoral participation.",
-      "standards": [
-        6
-      ],
-      "provenance": "newly authored",
-      "source": "../../sources/block-2.html#cs-6-evidence-5",
-      "where": "Read the highlighted passage beginning “giving the ability to address the issues facing.” Trace the claimed source of representatives' authority.",
-      "hint": "Trace the claimed source of representatives' authority.",
-      "externalSource": "https://www.archives.gov/founding-docs/constitution-transcript"
+      "source": "../../sources/block-2.html#cs-11",
+      "where": "Read the highlighted passage beginning “resistance to assimilation (e.g., Ghost Dance). The demand.” Distinguish controls over territory from controls over cultural life.",
+      "hint": "Distinguish controls over territory from controls over cultural life.",
+      "externalSource": "https://openstax.org/books/us-history/pages/17-4-the-assault-on-american-indian-life-and-culture"
     },
     {
       "id": "i05",
-      "cs": "CS 6",
-      "prompt": "Why require a demanding amendment process instead of allowing ordinary statutes to revise constitutional limits?",
+      "cs": "CS 12",
+      "prompt": "A literacy test is applied selectively. What makes this institutional discrimination?",
       "choices": [
-        "Courts alone can rewrite the text.",
-        "Constitutional changes are limited to subjects that an executive agency approves.",
-        "Constitutional changes require broader consent than ordinary laws.",
-        "Constitutional amendments give the courts sole authority to change the text."
-      ],
-      "answer": 2,
-      "explanation": "Foundational changes require broader agreement than routine policy.",
-      "standards": [
-        6
-      ],
-      "provenance": "newly authored",
-      "source": "../../sources/block-2.html#cs-6",
-      "where": "Under “Capacity, representation, and constitutional limits,” use the historical explanation. Compare ordinary policy disagreement with foundational rule changes.",
-      "hint": "Compare ordinary policy disagreement with foundational rule changes.",
-      "externalSource": "https://www.archives.gov/founding-docs/constitution-transcript"
-    },
-    {
-      "id": "i37",
-      "cs": "CS 7",
-      "standards": [
-        7
-      ],
-      "prompt": "Why did a promised Bill of Rights help secure ratification?",
-      "choices": [
-        "It eliminated the need for any federal taxation",
-        "It transferred every national power to state governors",
-        "It answered fears of unprotected individual liberties",
-        "It replaced the proposed Constitution's central structure"
-      ],
-      "answer": 2,
-      "explanation": "It answered fears of unprotected individual liberties.",
-      "provenance": "newly authored",
-      "source": "../../sources/block-2.html#cs-7-evidence-7",
-      "where": "Read the highlighted passage beginning “establishing a balance of power between national and.” Ask which objections additional written guarantees addressed.",
-      "hint": "Ask which objections additional written guarantees addressed.",
-      "externalSource": "https://openstax.org/books/us-history/pages/7-4-the-constitutional-convention-and-federal-constitution"
-    },
-    {
-      "id": "i14",
-      "cs": "CS 6",
-      "prompt": "Compare passing a statute with amending the Constitution. Why are they distinct?",
-      "choices": [
-        "Policy choices always require approval from state conventions",
-        "Policy choices operate within a harder-to-change framework",
-        "Constitutional amendments can be issued by executive departments",
-        "Constitutional amendments concern only administrative spending details"
+        "Literacy requirements establish equal educational opportunity by themselves",
+        "Official procedures reproduce unequal political access",
+        "Official procedures eliminate local discretion in registration",
+        "Literacy requirements affect only candidates seeking public office"
       ],
       "answer": 1,
-      "explanation": "Policy choices operate within a harder-to-change framework.",
+      "explanation": "Official procedures reproduce unequal political access.",
       "standards": [
-        6
+        12
       ],
       "provenance": "newly authored",
-      "source": "../../sources/block-2.html#cs-6-evidence-4",
-      "where": "Read the highlighted passage beginning “instituting the ability to pass legislation and amend.” Compare the procedures required for each kind of change.",
-      "hint": "Compare the procedures required for each kind of change.",
-      "externalSource": "https://www.archives.gov/founding-docs/constitution-transcript"
+      "source": "../../sources/block-2.html#cs-12",
+      "where": "Under “Post-Reconstruction power and institutional racism,” use the historical explanation. Look at how the rule is administered, not only its wording.",
+      "hint": "Look at how the rule is administered, not only its wording.",
+      "externalSource": "https://openstax.org/books/us-history/pages/16-4-the-collapse-of-reconstruction"
     },
     {
       "id": "i06",
-      "cs": "CS 6",
-      "prompt": "Representatives favor a popular law restricting liberty. How does limited government affect their decision?",
+      "cs": "CS 13",
+      "prompt": "Why did banking reform fit the Progressive agenda?",
       "choices": [
-        "Winning elections removes legal protections from electoral minorities",
-        "Public support operates within protected legal boundaries",
-        "Public support substitutes for constitutional authorization entirely",
-        "Winning elections confers personal ownership of legislative power"
+        "Institutional oversight sought greater financial stability and accountability",
+        "The new banking system chiefly provided direct emergency relief to unemployed families",
+        "The Federal Reserve existed only to provide emergency food relief",
+        "National coordination reduced the importance of overseeing credit and money conditions"
       ],
-      "answer": 1,
-      "explanation": "Public support operates within protected legal boundaries.",
+      "answer": 0,
+      "explanation": "Institutional oversight sought greater financial stability and accountability.",
       "standards": [
-        6
+        13
       ],
       "provenance": "newly authored",
-      "source": "../../sources/block-2.html#cs-6-evidence-6",
-      "where": "Read the highlighted passage beginning “limiting government to protect individual and civil liberties.” Separate electoral popularity from constitutional permission.",
-      "hint": "Separate electoral popularity from constitutional permission.",
-      "externalSource": "https://www.archives.gov/founding-docs/constitution-transcript"
-    },
-    {
-      "id": "i26",
-      "cs": "CS 7",
-      "prompt": "A government searches homes to suppress political pamphlets. Which connected concerns become concrete?",
-      "choices": [
-        "Electoral apportionment rules and interstate commercial competition",
-        "National borrowing limits and municipal school boundaries",
-        "Privacy protections and freedom of expression",
-        "State admission rules and international diplomatic recognition"
-      ],
-      "answer": 2,
-      "explanation": "Privacy protections and freedom of expression.",
-      "standards": [
-        7
-      ],
-      "provenance": "newly authored",
-      "source": "../../sources/block-2.html#cs-7-evidence-7",
-      "where": "Read the highlighted passage beginning “establishing a balance of power between national and.” Consider both the search and the targeted communication.",
-      "hint": "Consider both the search and the targeted communication.",
-      "externalSource": "https://openstax.org/books/us-history/pages/7-4-the-constitutional-convention-and-federal-constitution"
+      "source": "../../sources/block-2.html#cs-13",
+      "where": "Read the highlighted passage beginning “Industrial capitalism, urbanization, and political corruption contributed to.” Identify the instability reformers sought to manage.",
+      "hint": "Identify the instability reformers sought to manage.",
+      "externalSource": "https://openstax.org/books/us-history/pages/21-4-progressivism-in-the-white-house"
     },
     {
       "id": "i07",
-      "cs": "CS 6",
-      "prompt": "National armies need funds Congress must authorize. What relationship between capacity and restraint appears?",
+      "cs": "CS 13",
+      "standards": [
+        13
+      ],
+      "prompt": "Compare conservation policy and consumer protection.",
       "choices": [
-        "Effective government requires unrestricted personal executive authority",
-        "Military funding converts election results into constitutional amendments",
-        "Effective government can retain institutional checks",
-        "Military funding makes all state powers legally unnecessary"
+        "Conservation and inspection depended only on voluntary charity",
+        "Conservation regulated food labels while inspection managed forests",
+        "Both ended every form of resource extraction",
+        "Both expanded public oversight of private economic activity"
+      ],
+      "answer": 3,
+      "explanation": "Both expanded public oversight of private economic activity.",
+      "provenance": "newly authored",
+      "source": "../../sources/block-2.html#cs-13",
+      "where": "Read the highlighted passage beginning “Industrial capitalism, urbanization, and political corruption contributed to.” Use the evidence here to evaluate the scenario.",
+      "hint": "Compare the choices with the historical evidence in the question."
+    },
+    {
+      "id": "i08",
+      "cs": "CS 12",
+      "standards": [
+        12
+      ],
+      "prompt": "Why did troop withdrawal after Reconstruction matter?",
+      "choices": [
+        "Reconstruction reforms remained secure because their enforcement was wholly local",
+        "Withdrawal immediately repealed constitutional citizenship rights",
+        "Reduced enforcement enabled white supremacist political restoration",
+        "Withdrawal strengthened local institutions already enforcing equal voting participation"
       ],
       "answer": 2,
-      "explanation": "Effective government can retain institutional checks.",
+      "explanation": "Reduced enforcement enabled white supremacist political restoration.",
+      "provenance": "newly authored",
+      "source": "../../sources/block-2.html#cs-12",
+      "where": "Read the highlighted passage beginning “The removal of federal troops from the South.” Ask what changed in the enforcement of political rights.",
+      "hint": "Ask what changed in the enforcement of political rights.",
+      "externalSource": "https://openstax.org/books/us-history/pages/16-4-the-collapse-of-reconstruction"
+    },
+    {
+      "id": "i09",
+      "cs": "CS 13",
       "standards": [
-        6
+        13
+      ],
+      "prompt": "How did muckraking support Progressive reform?",
+      "choices": [
+        "Journalism eliminated disagreement over reform goals",
+        "Public reports chiefly reduced pressure for regulating industrial and political practices",
+        "Investigative exposure itself supplied legal enforcement without legislative decisions",
+        "Investigations made systemic problems publicly visible"
+      ],
+      "answer": 3,
+      "explanation": "Investigations made systemic problems publicly visible.",
+      "provenance": "newly authored",
+      "source": "../../sources/block-2.html#cs-13",
+      "where": "Read the highlighted passage beginning “Industrial capitalism, urbanization, and political corruption contributed to.” Consider how evidence of a problem reaches the public.",
+      "hint": "Consider how evidence of a problem reaches the public.",
+      "externalSource": "https://openstax.org/books/us-history/pages/21-1-the-origins-of-the-progressive-spirit-in-america"
+    },
+    {
+      "id": "i10",
+      "cs": "CS 13",
+      "standards": [
+        13
+      ],
+      "prompt": "Why did the Federal Reserve reflect Progressive institutional reform?",
+      "choices": [
+        "A national system prohibited every commercial loan",
+        "National reform made monetary stability chiefly the responsibility of state legislatures",
+        "A national system addressed money and banking instability",
+        "The system primarily supplied pensions and jobs rather than banking oversight"
+      ],
+      "answer": 2,
+      "explanation": "A national system addressed money and banking instability.",
+      "provenance": "newly authored",
+      "source": "../../sources/block-2.html#cs-13",
+      "where": "Read the highlighted passage beginning “building codes established to address concerns with tenement.” Use the evidence here to evaluate the scenario.",
+      "hint": "Compare the choices with the historical evidence in the question."
+    },
+    {
+      "id": "i11",
+      "cs": "CS 12",
+      "topic": "Continuity and Change",
+      "prompt": "What continuity remained despite the Civil War amendments?",
+      "choices": [
+        "Racial discrimination continued through law, violence, and custom",
+        "Slavery remained constitutional",
+        "Reconstruction governments stayed permanently",
+        "Voting access became fully equal"
+      ],
+      "answer": 0,
+      "source": "../../sources/block-2.html#cs-12",
+      "where": "Read Content Statement 12 in the historical reading.",
+      "explanation": "Constitutional change did not erase racial oppression.",
+      "hint": "Continuity means something persisted.",
+      "standards": [
+        12
+      ]
+    },
+    {
+      "id": "i12",
+      "cs": "CS 12",
+      "standards": [
+        12
+      ],
+      "prompt": "Compare intimidation and discriminatory election laws.",
+      "choices": [
+        "Both had the same legal basis and depended on the same authorities for enforcement.",
+        "Both used violence rather than formal rules to restrict voting.",
+        "Both excluded voters through different methods.",
+        "Both operated through formal election rules."
+      ],
+      "answer": 2,
+      "explanation": "Both reinforced racial political exclusion through different means.",
+      "provenance": "newly authored",
+      "source": "../../sources/block-2.html#cs-12",
+      "where": "Read the highlighted passage beginning “The removal of federal troops from the South.” Use the evidence here to evaluate the scenario.",
+      "hint": "Compare the choices with the historical evidence in the question."
+    },
+    {
+      "id": "i13",
+      "cs": "CS 11",
+      "standards": [
+        11
+      ],
+      "prompt": "Why is the Dawes Act linked with assimilation?",
+      "choices": [
+        "The policy treated Indigenous communal sovereignty as the basis of private ownership",
+        "Allotment expanded collective landholding while decentralizing federal supervision",
+        "Allotment undermined collective landholding and tribal autonomy",
+        "Allotment expanded collective sovereignty without interference"
+      ],
+      "answer": 2,
+      "explanation": "Allotment undermined collective landholding and tribal autonomy.",
+      "provenance": "newly authored",
+      "source": "../../sources/block-2.html#cs-11",
+      "where": "Under “Westward expansion and Indigenous sovereignty,” use the historical explanation. Distinguish individual ownership from collective sovereignty.",
+      "hint": "Distinguish individual ownership from collective sovereignty.",
+      "externalSource": "https://openstax.org/books/us-history/pages/17-4-the-assault-on-american-indian-life-and-culture"
+    },
+    {
+      "id": "i14",
+      "cs": "CS 11",
+      "prompt": "How did settler incentives affect western conflict?",
+      "choices": [
+        "Settlement guaranteed recognition of tribal sovereignty",
+        "Land policies intensified competition over Indigenous homelands",
+        "Settlement reduced demand for transportation and resource extraction",
+        "Land policies eliminated economic motives for western expansion"
+      ],
+      "answer": 1,
+      "explanation": "Land policies intensified competition over Indigenous homelands.",
+      "standards": [
+        11
       ],
       "provenance": "newly authored",
-      "source": "../../sources/block-2.html#cs-6-evidence-5",
-      "where": "Read the highlighted passage beginning “giving the ability to address the issues facing.” Consider how funding powers can check military authority.",
-      "hint": "Consider how funding powers can check military authority.",
-      "externalSource": "https://www.archives.gov/founding-docs/constitution-transcript"
+      "source": "../../sources/block-2.html#cs-11",
+      "where": "Under “Westward expansion and Indigenous sovereignty,” use the historical explanation. Trace settlement incentives into demand for land.",
+      "hint": "Trace settlement incentives into demand for land.",
+      "externalSource": "https://openstax.org/books/us-history/pages/17-4-the-assault-on-american-indian-life-and-culture"
+    },
+    {
+      "id": "i15",
+      "cs": "CS 13",
+      "standards": [
+        13
+      ],
+      "prompt": "Why evaluate reform outcomes rather than intentions alone?",
+      "choices": [
+        "Implementation and exclusions could limit promised benefits",
+        "A statute's passage establishes that affected groups received comparable benefits",
+        "Reformers' stated motives provide sufficient evidence of successful implementation",
+        "Legislation prevents historians from studying unintended effects"
+      ],
+      "answer": 0,
+      "explanation": "Implementation and exclusions could limit promised benefits.",
+      "provenance": "newly authored",
+      "source": "../../sources/block-2.html#cs-13",
+      "where": "Under “Progressive reforms and their results,” read Historical explanation and Reasoning goal. Apply the historical relationship to this scenario.",
+      "hint": "Compare the choices with the historical evidence in the question."
+    },
+    {
+      "id": "i16",
+      "cs": "CS 13",
+      "standards": [
+        13
+      ],
+      "prompt": "How could antitrust action address industrial capitalism's problems?",
+      "choices": [
+        "It challenged concentrated power restricting competition",
+        "It prohibited every large business organization",
+        "Antitrust chiefly equalized profits by regulating firms' individual production quotas",
+        "The legislation reduced public oversight by protecting exclusive control of competitors"
+      ],
+      "answer": 0,
+      "explanation": "It challenged concentrated power restricting competition.",
+      "provenance": "newly authored",
+      "source": "../../sources/block-2.html#cs-13",
+      "where": "Read the highlighted passage beginning “Industrial capitalism, urbanization, and political corruption contributed to.” Use the evidence here to evaluate the scenario.",
+      "hint": "Compare the choices with the historical evidence in the question."
+    },
+    {
+      "id": "i17",
+      "cs": "CS 13",
+      "prompt": "Why did muckraking strengthen demands for reform?",
+      "choices": [
+        "Investigations automatically enacted reporters' preferred policies",
+        "Public exposure eliminated disputes over the causes of poverty",
+        "Public exposure transferred governmental authority to newspaper editors",
+        "Investigations linked private suffering with public institutional problems"
+      ],
+      "answer": 3,
+      "explanation": "Investigations linked private suffering with public institutional problems.",
+      "standards": [
+        13
+      ],
+      "provenance": "newly authored",
+      "source": "../../sources/block-2.html#cs-13",
+      "where": "Read the highlighted passage beginning “Industrial capitalism, urbanization, and political corruption contributed to.” Trace exposure of a problem into public demands.",
+      "hint": "Trace exposure of a problem into public demands.",
+      "externalSource": "https://openstax.org/books/us-history/pages/21-1-the-origins-of-the-progressive-spirit-in-america"
+    },
+    {
+      "id": "i18",
+      "cs": "CS 12",
+      "topic": "Court Impact",
+      "prompt": "Why was Plessy v. Ferguson important?",
+      "choices": [
+        "It abolished poll taxes",
+        "It invalidated Jim Crow nationwide",
+        "It allowed segregation to continue under the separate-but-equal doctrine",
+        "It guaranteed integrated schools"
+      ],
+      "answer": 2,
+      "source": "../../sources/block-2.html#cs-12",
+      "where": "Read Content Statement 12 in the historical reading.",
+      "explanation": "The ruling legitimized segregation for decades.",
+      "hint": "Which doctrine did the Court uphold?",
+      "standards": [
+        12
+      ]
+    },
+    {
+      "id": "i19",
+      "cs": "CS 11",
+      "topic": "Land Conflict",
+      "prompt": "A railroad crosses hunting lands promised by treaty. What broader pattern does this illustrate?",
+      "choices": [
+        "Federal policy expanded communal lands",
+        "Economic expansion undermined American Indian land rights",
+        "Settlers consistently honored tribal sovereignty",
+        "Industrialization ended western settlement"
+      ],
+      "answer": 1,
+      "source": "../../sources/block-2.html#cs-11",
+      "where": "Read Content Statement 11 in the historical reading.",
+      "explanation": "Expansion repeatedly overrode treaty protections.",
+      "hint": "Compare economic development with treaty rights.",
+      "standards": [
+        11
+      ]
+    },
+    {
+      "id": "i20",
+      "cs": "CS 11",
+      "topic": "Dawes Act",
+      "prompt": "Which outcome best demonstrates the failure of the Dawes Act to protect Native land?",
+      "choices": [
+        "Communal ownership expanded",
+        "Outsiders lost access to western land",
+        "Reservations became independent nations",
+        "Tribal landholdings sharply declined after allotment"
+      ],
+      "answer": 3,
+      "source": "../../sources/block-2.html#cs-11",
+      "where": "Read Content Statement 11 in the historical reading.",
+      "explanation": "Allotment opened so-called surplus land and facilitated loss.",
+      "hint": "Did Native ownership grow or shrink?",
+      "standards": [
+        11
+      ]
+    },
+    {
+      "id": "i21",
+      "cs": "CS 11",
+      "prompt": "A railroad crosses treaty lands to reach mineral deposits. What causal relationship appears?",
+      "choices": [
+        "Transportation investment ended federal involvement in western lands",
+        "Investment decisions ensured treaty commitments were honored through voluntary agreements",
+        "Rail construction chiefly reduced settler demand for land and mineral access",
+        "Resource demand increased pressure on Indigenous territory"
+      ],
+      "answer": 3,
+      "explanation": "Resource demand increased pressure on Indigenous territory.",
+      "standards": [
+        11
+      ],
+      "provenance": "newly authored",
+      "source": "../../sources/block-2.html#cs-11",
+      "where": "Read the highlighted passage beginning “Industrialization led to increased demand for natural resources.” Connect transport and resources with competing land claims.",
+      "hint": "Connect transport and resources with competing land claims.",
+      "externalSource": "https://openstax.org/books/us-history/pages/17-4-the-assault-on-american-indian-life-and-culture"
+    },
+    {
+      "id": "i22",
+      "cs": "CS 13",
+      "prompt": "Compare building codes and settlement houses.",
+      "choices": [
+        "Settlement houses required federal ownership of immigrant businesses",
+        "Building codes dealt only with national banking policy",
+        "Regulatory and community services addressed different urban needs",
+        "Both eliminated municipalities' responsibilities for public sanitation"
+      ],
+      "answer": 2,
+      "explanation": "Regulatory and community services addressed different urban needs.",
+      "standards": [
+        13
+      ],
+      "provenance": "newly authored",
+      "source": "../../sources/block-2.html#cs-13",
+      "where": "Read the highlighted passage beginning “creation of the U.S. Forest Service and the.” Compare a legal requirement with direct community services.",
+      "hint": "Compare a legal requirement with direct community services.",
+      "externalSource": "https://openstax.org/books/us-history/pages/21-2-progressivism-at-the-grassroots-level"
+    },
+    {
+      "id": "i23",
+      "cs": "CS 11",
+      "standards": [
+        11
+      ],
+      "prompt": "Why is Wounded Knee significant to evaluating expansion?",
+      "choices": [
+        "Federal military action strengthened recognition of independent Indigenous sovereignty",
+        "Violence proved federal policy relied only on consent",
+        "The violence demonstrated that territorial control relied principally on voluntary consent",
+        "Violence exposed coercion behind control of Indigenous peoples"
+      ],
+      "answer": 3,
+      "explanation": "Violence exposed coercion behind control of Indigenous peoples.",
+      "provenance": "newly authored",
+      "source": "../../sources/block-2.html#cs-11",
+      "where": "Read the highlighted passage beginning “the Wounded Knee Massacre; and.” Use the evidence here to evaluate the scenario.",
+      "hint": "Compare the choices with the historical evidence in the question."
+    },
+    {
+      "id": "i24",
+      "cs": "CS 11",
+      "prompt": "Why did allotment threaten tribal autonomy?",
+      "choices": [
+        "Individual property titles chiefly expanded tribal authority over collective territory",
+        "Individual parcels undermined collective landholding and sovereignty",
+        "Allotment prohibited federal influence over Native education",
+        "Allotment preserved existing communal landholding while changing only farming technology"
+      ],
+      "answer": 1,
+      "explanation": "Individual parcels undermined collective landholding and sovereignty.",
+      "standards": [
+        11
+      ],
+      "provenance": "newly authored",
+      "source": "../../sources/block-2.html#cs-11",
+      "where": "Under “Westward expansion and Indigenous sovereignty,” use the historical explanation. Compare collective political control with individual allotment.",
+      "hint": "Compare collective political control with individual allotment.",
+      "externalSource": "https://openstax.org/books/us-history/pages/17-4-the-assault-on-american-indian-life-and-culture"
+    },
+    {
+      "id": "i25",
+      "cs": "CS 11",
+      "standards": [
+        11
+      ],
+      "prompt": "How did resource demand intensify western conflict?",
+      "choices": [
+        "Expansion encroached on Indigenous lands and sovereignty",
+        "Expansion guaranteed every treaty would be honored",
+        "Industrial demand ended federal assimilation policies",
+        "Industrial demand removed interest in western land"
+      ],
+      "answer": 0,
+      "explanation": "Expansion encroached on Indigenous lands and sovereignty.",
+      "provenance": "newly authored",
+      "source": "../../sources/block-2.html#cs-11",
+      "where": "Read the highlighted passage beginning “Industrialization led to increased demand for natural resources.” Connect resource incentives with control of territory.",
+      "hint": "Connect resource incentives with control of territory.",
+      "externalSource": "https://openstax.org/books/us-history/pages/17-4-the-assault-on-american-indian-life-and-culture"
+    },
+    {
+      "id": "i26",
+      "cs": "CS 11",
+      "standards": [
+        11
+      ],
+      "prompt": "Why did railroads intensify conflict on the Plains?",
+      "choices": [
+        "Railroads ended military involvement in western disputes",
+        "Transport corridors accelerated settlement and resource extraction",
+        "Transport corridors guaranteed respect for all tribal boundaries",
+        "Railroads eliminated demand for land and minerals"
+      ],
+      "answer": 1,
+      "explanation": "Transport corridors accelerated settlement and resource extraction.",
+      "provenance": "newly authored",
+      "source": "../../sources/block-2.html#cs-11",
+      "where": "Read the highlighted passage beginning “Industrialization led to increased demand for natural resources.” Use the evidence here to evaluate the scenario.",
+      "hint": "Compare the choices with the historical evidence in the question."
+    },
+    {
+      "id": "i27",
+      "cs": "CS 12",
+      "topic": "Disparity",
+      "prompt": "Which evidence best demonstrates a racial disparity during the Jim Crow era?",
+      "choices": [
+        "Voting barriers affected no group disproportionately",
+        "All citizens experienced identical treatment",
+        "Segregation laws were repealed",
+        "Black citizens received fewer political protections and inferior public facilities"
+      ],
+      "answer": 3,
+      "source": "../../sources/block-2.html#cs-12",
+      "where": "Read Content Statement 12 in the historical reading.",
+      "explanation": "Disparity means an unequal condition or outcome.",
+      "hint": "Look for an inequality between groups.",
+      "standards": [
+        12
+      ]
+    },
+    {
+      "id": "i28",
+      "cs": "CS 11",
+      "standards": [
+        11
+      ],
+      "prompt": "How did the Homestead Acts affect western land conflicts?",
+      "choices": [
+        "Homestead incentives reduced competition by reserving contested land for Indigenous communities",
+        "Settler incentives increased pressure on Indigenous territories",
+        "Settlement ended disputes over natural resources",
+        "Settlement policy mainly discouraged migration into areas with valuable natural resources"
+      ],
+      "answer": 1,
+      "explanation": "Settler incentives increased pressure on Indigenous territories.",
+      "provenance": "newly authored",
+      "source": "../../sources/block-2.html#cs-11",
+      "where": "Read the highlighted passage beginning “Industrialization led to increased demand for natural resources.” Use the evidence here to evaluate the scenario.",
+      "hint": "Compare the choices with the historical evidence in the question."
+    },
+    {
+      "id": "i29",
+      "cs": "CS 11",
+      "prompt": "Why examine Indigenous resistance rather than only federal policy?",
+      "choices": [
+        "Resistance removes the need to study military coercion",
+        "Resistance proves no treaties or negotiations ever occurred",
+        "Native communities actively contested dispossession and assimilation",
+        "Native communities shared identical responses to every policy"
+      ],
+      "answer": 2,
+      "explanation": "Native communities actively contested dispossession and assimilation.",
+      "standards": [
+        11
+      ],
+      "provenance": "newly authored",
+      "source": "../../sources/block-2.html#cs-11",
+      "where": "Read the highlighted passage beginning “resistance to assimilation (e.g., Ghost Dance). The demand.” Include choices made by the communities facing policy.",
+      "hint": "Include choices made by the communities facing policy.",
+      "externalSource": "https://openstax.org/books/us-history/pages/17-4-the-assault-on-american-indian-life-and-culture"
+    },
+    {
+      "id": "i30",
+      "cs": "CS 13",
+      "prompt": "How did consumer-protection legislation respond to industrialization?",
+      "choices": [
+        "Public oversight addressed wages while leaving product information to private sellers",
+        "Inspection laws concerned only the wages of agricultural workers",
+        "Public oversight addressed risks consumers could not easily assess",
+        "Inspection chiefly replaced consumer choice with government ownership of food producers"
+      ],
+      "answer": 2,
+      "explanation": "Public oversight addressed risks consumers could not easily assess.",
+      "standards": [
+        13
+      ],
+      "provenance": "newly authored",
+      "source": "../../sources/block-2.html#cs-13",
+      "where": "Read the highlighted passage beginning “Industrial capitalism, urbanization, and political corruption contributed to.” Consider what information consumers could obtain independently.",
+      "hint": "Consider what information consumers could obtain independently.",
+      "externalSource": "https://openstax.org/books/us-history/pages/21-4-progressivism-in-the-white-house"
+    },
+    {
+      "id": "i31",
+      "cs": "CS 13",
+      "prompt": "A conservation policy restricts timber use. What tradeoff requires evaluation?",
+      "choices": [
+        "Long-term resource protection versus immediate commercial access",
+        "Timber regulation versus equal representation in the Senate",
+        "Timber regulation versus the constitutional right to jury trials",
+        "Long-term protection versus abolition of all private property"
+      ],
+      "answer": 0,
+      "explanation": "Long-term resource protection versus immediate commercial access.",
+      "standards": [
+        13
+      ],
+      "provenance": "newly authored",
+      "source": "../../sources/block-2.html#cs-13",
+      "where": "Read the highlighted passage beginning “Industrial capitalism, urbanization, and political corruption contributed to.” Compare present access with future resource conditions.",
+      "hint": "Compare present access with future resource conditions.",
+      "externalSource": "https://openstax.org/books/us-history/pages/21-4-progressivism-in-the-white-house"
+    },
+    {
+      "id": "i32",
+      "cs": "CS 13",
+      "prompt": "How should the success of Progressive reforms be judged?",
+      "choices": [
+        "Results and exclusions compared with identified social problems",
+        "The number of statutes without their actual consequences",
+        "Reformers' good intentions without evidence of implementation",
+        "The assumption that enactment ensured equal benefits everywhere"
+      ],
+      "answer": 0,
+      "explanation": "Results and exclusions compared with identified social problems.",
+      "standards": [
+        13
+      ],
+      "provenance": "newly authored",
+      "source": "../../sources/block-2.html#cs-13",
+      "where": "Read the highlighted passage beginning “Industrial capitalism, urbanization, and political corruption contributed to.” Compare actual implementation with the problems identified.",
+      "hint": "Compare actual implementation with the problems identified.",
+      "externalSource": "https://openstax.org/books/us-history/pages/21-4-progressivism-in-the-white-house"
+    },
+    {
+      "id": "i33",
+      "cs": "CS 12",
+      "prompt": "How did Plessy influence later segregation practices?",
+      "choices": [
+        "Judicial approval prohibited racial separation in public facilities",
+        "The ruling guaranteed equal funding in every segregated institution",
+        "Judicial approval strengthened separate-but-equal legal claims",
+        "The ruling restored federal military supervision of southern elections"
+      ],
+      "answer": 2,
+      "explanation": "Judicial approval strengthened separate-but-equal legal claims.",
+      "standards": [
+        12
+      ],
+      "provenance": "newly authored",
+      "source": "../../sources/block-2.html#cs-12",
+      "where": "Read the highlighted passage beginning “limited protection of civil rights for African Americans.” Consider the effect of a legal precedent on later institutions.",
+      "hint": "Consider the effect of a legal precedent on later institutions.",
+      "externalSource": "https://openstax.org/books/us-history/pages/16-4-the-collapse-of-reconstruction"
+    },
+    {
+      "id": "i34",
+      "cs": "CS 13",
+      "standards": [
+        13
+      ],
+      "prompt": "Compare direct Senate elections and food inspection.",
+      "choices": [
+        "Both guaranteed equal participation for all residents",
+        "Both prohibited federal regulation of commercial activity",
+        "Both addressed public problems through different institutional reforms",
+        "Both transferred congressional powers to factory owners"
+      ],
+      "answer": 2,
+      "explanation": "Both addressed public problems through different institutional reforms.",
+      "provenance": "newly authored",
+      "source": "../../sources/block-2.html#cs-13",
+      "where": "Read the highlighted passage beginning “Industrial capitalism, urbanization, and political corruption contributed to.” Compare the institutions changed by each reform.",
+      "hint": "Compare the institutions changed by each reform.",
+      "externalSource": "https://openstax.org/books/us-history/pages/21-4-progressivism-in-the-white-house"
+    },
+    {
+      "id": "i35",
+      "cs": "CS 12",
+      "prompt": "Why did ending military Reconstruction affect southern political institutions?",
+      "choices": [
+        "Troop withdrawal left federal enforcement capacity unchanged in southern communities",
+        "Troop withdrawal transferred state elections to national courts",
+        "Citizenship amendments ceased having constitutional force when occupation ended",
+        "Reduced enforcement enabled white supremacist restoration of control"
+      ],
+      "answer": 3,
+      "explanation": "Reduced enforcement enabled white supremacist restoration of control.",
+      "standards": [
+        12
+      ],
+      "provenance": "newly authored",
+      "source": "../../sources/block-2.html#cs-12",
+      "where": "Read the highlighted passage beginning “The removal of federal troops from the South.” Compare formal rights with resources enforcing them.",
+      "hint": "Compare formal rights with resources enforcing them.",
+      "externalSource": "https://openstax.org/books/us-history/pages/16-4-the-collapse-of-reconstruction"
+    },
+    {
+      "id": "i36",
+      "cs": "CS 11",
+      "standards": [
+        11
+      ],
+      "prompt": "Why examine Indigenous resistance to assimilation?",
+      "choices": [
+        "Resistance makes federal policy irrelevant to historical explanation",
+        "Native peoples acted to defend communities and sovereignty",
+        "Resistance proves no treaties were negotiated",
+        "Native peoples uniformly accepted every federal program"
+      ],
+      "answer": 1,
+      "explanation": "Native peoples acted to defend communities and sovereignty.",
+      "provenance": "newly authored",
+      "source": "../../sources/block-2.html#cs-11",
+      "where": "Read the highlighted passage beginning “resistance to assimilation (e.g., Ghost Dance). The demand.” Use the evidence here to evaluate the scenario.",
+      "hint": "Compare the choices with the historical evidence in the question."
+    },
+    {
+      "id": "i37",
+      "cs": "CS 12",
+      "standards": [
+        12
+      ],
+      "prompt": "How did literacy tests restrict voting beyond their stated purpose?",
+      "choices": [
+        "Discriminatory administration excluded Black citizens",
+        "Written requirements guaranteed access by separating registration from racial administration",
+        "Testing procedures largely removed officials' discretion over Black voter eligibility",
+        "Tests applied only to candidates for federal office"
+      ],
+      "answer": 0,
+      "explanation": "Discriminatory administration excluded Black citizens.",
+      "provenance": "newly authored",
+      "source": "../../sources/block-2.html#cs-12",
+      "where": "Under “Post-Reconstruction power and institutional racism,” read Historical explanation and Reasoning goal. Apply the historical relationship to this scenario.",
+      "hint": "Compare the choices with the historical evidence in the question."
+    },
+    {
+      "id": "i38",
+      "cs": "CS 11",
+      "standards": [
+        11
+      ],
+      "prompt": "Compare reservations and residential schools.",
+      "choices": [
+        "Both imposed controls that threatened Indigenous autonomy and culture",
+        "Reservations addressed only transport while schools addressed only trade",
+        "Residential schools chiefly preserved Native languages while land rules encouraged collective ownership",
+        "Both arrangements expanded tribal choice over federal administration and cultural policy"
+      ],
+      "answer": 0,
+      "explanation": "Both imposed controls that threatened Indigenous autonomy and culture.",
+      "provenance": "newly authored",
+      "source": "../../sources/block-2.html#cs-11",
+      "where": "Read the highlighted passage beginning “Indian residential schools; and.” Use the evidence here to evaluate the scenario.",
+      "hint": "Compare the choices with the historical evidence in the question."
+    },
+    {
+      "id": "i39",
+      "cs": "CS 13",
+      "prompt": "Why did direct election of senators target corruption concerns?",
+      "choices": [
+        "Direct election transferred senators' legislative decisions to binding popular referenda",
+        "The amendment redistributed Senate seats according to each state's population",
+        "The amendment distributed Senate seats by state population size",
+        "Voters gained a more direct role in choosing senators"
+      ],
+      "answer": 3,
+      "explanation": "Voters gained a more direct role in choosing senators.",
+      "standards": [
+        13
+      ],
+      "provenance": "newly authored",
+      "source": "../../sources/block-2.html#cs-13",
+      "where": "Read the highlighted passage beginning “building codes established to address concerns with tenement.” Distinguish choosing representatives from controlling every policy vote.",
+      "hint": "Distinguish choosing representatives from controlling every policy vote.",
+      "externalSource": "https://openstax.org/books/us-history/pages/21-4-progressivism-in-the-white-house"
+    },
+    {
+      "id": "i40",
+      "cs": "CS 12",
+      "prompt": "Why describe Jim Crow as a system rather than isolated prejudice?",
+      "choices": [
+        "Legal segregation mainly reflected unrelated personal decisions outside institutional rules",
+        "Connected laws and practices sustained unequal power",
+        "Systemic patterns exclude violence from historical explanation",
+        "A systemic explanation requires identical local conditions before comparing racial exclusion"
+      ],
+      "answer": 1,
+      "explanation": "Connected laws and practices sustained unequal power.",
+      "standards": [
+        12
+      ],
+      "provenance": "newly authored",
+      "source": "../../sources/block-2.html#cs-12",
+      "where": "Read the highlighted passage beginning “The removal of federal troops from the South.” Look for connected institutions rather than a single attitude.",
+      "hint": "Look for connected institutions rather than a single attitude.",
+      "externalSource": "https://openstax.org/books/us-history/pages/16-4-the-collapse-of-reconstruction"
     }
   ]
 }</script><script>const assignment=JSON.parse(document.getElementById("assignment-data").textContent);window.BLOCK_CONFIG=assignment.config;window.BLOCK_QUESTIONS=assignment.questions;</script><script src="../../shared/core.js"></script><script src="../../shared/app.js"></script></body></html>

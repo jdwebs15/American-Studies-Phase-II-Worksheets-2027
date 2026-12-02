@@ -1,614 +1,525 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>American Studies Phase II</title><link rel="stylesheet" href="../../shared/styles.css"></head><body><main><a href="../../index.html">← All assignments</a><header><p class="eyebrow">American Studies / Phase II</p><h1 id="title"></h1><p id="description"></p></header><form id="identity"><h2>Ready to begin?</h2><label>Student name<input id="studentName" autocomplete="name" required maxlength="100"></label><label>Class period<select id="period" required><option value="">Select a period</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option></select></label><label>School email<input id="email" type="email" autocomplete="email" required maxlength="254"></label><div class="actions"><button type="submit">Start / Continue</button><button type="button" id="loadCloud" class="secondary">Load Previous from server</button><label class="fileLabel">Load progress file<input type="file" id="loadFile" accept=".json,application/json"></label></div><p>Start / Continue restores saved work on this device. Use your school email consistently. Progress files let you move work between devices.</p></form><section id="workspace" hidden><p id="stats" aria-live="polite"></p><p id="runStatus" role="status"></p><article id="questionCard" class="card"></article><section id="ticket" aria-label="Assignment result" hidden></section><div class="actions"><button id="save">Save Progress</button><button id="download" class="secondary">Download progress</button><button id="restart" class="secondary">New reshuffled run</button></div></section><p id="saveStatus" role="status" aria-live="polite"></p></main><script id="assignment-data" type="application/json">{
   "config": {
-    "assignmentKey": "AS-P2-B1-CS4,5-REVIEW-2027-V4",
-    "title": "Block 1 Review — Declaration and Northwest Ordinance",
+    "assignmentKey": "AS-P2-B1-CS8,9,10-REVIEW-2027-V5",
+    "title": "Block 1 Review — Industrialization, Labor and Urbanization",
     "type": "review",
     "block": 1,
     "standards": [
-      4,
-      5
+      8,
+      9,
+      10
     ]
   },
   "questions": [
     {
-      "id": "r08",
-      "cs": "CS 4",
+      "id": "r01",
+      "cs": "CS 9",
       "standards": [
-        4
+        9
       ],
-      "prompt": "A government protects property but denies citizens political participation. Which Declaration principle remains unmet?",
+      "prompt": "Compare individual bargaining with collective bargaining.",
       "choices": [
-        "Public consent as a source of legitimate power",
-        "Legislative supremacy as a limit on popular influence",
-        "National independence as an economic guarantee",
-        "Private ownership as a universal voting qualification"
+        "Organized workers could negotiate with greater shared leverage",
+        "Collective negotiation mainly formalized the terms individual employers had already chosen",
+        "Individual bargaining required national public ownership",
+        "Individual bargaining gave each worker leverage comparable to a coordinated labor force"
       ],
       "answer": 0,
-      "explanation": "Public consent as a source of legitimate power.",
-      "provenance": "newly authored",
-      "source": "../../sources/block-1.html#cs-4-evidence-3",
-      "where": "Read the highlighted passage beginning “responsibility of the government to protect the rights.” Use the evidence here to evaluate the scenario.",
-      "hint": "Compare the choices with the historical evidence in the question."
-    },
-    {
-      "id": "r22",
-      "cs": "CS 5",
-      "standards": [
-        5
-      ],
-      "prompt": "A historian pairs religious liberty with jury trials in the Ordinance. What common effect should be explained?",
-      "choices": [
-        "Both authorized taxation without representation",
-        "Both limited arbitrary territorial government",
-        "Both determined the size of new states",
-        "Both abolished property qualifications for voting"
-      ],
-      "answer": 1,
-      "explanation": "Both limited arbitrary territorial government.",
-      "provenance": "newly authored",
-      "source": "../../sources/block-1.html#cs-5-evidence-3",
-      "where": "Read the highlighted passage beginning “the establishment of civil liberties (e.g., religious liberty.” Use the evidence here to evaluate the scenario.",
-      "hint": "Compare the choices with the historical evidence in the question."
-    },
-    {
-      "id": "r20",
-      "cs": "CS 5",
-      "standards": [
-        5
-      ],
-      "prompt": "How did the Ordinance connect expansion with republican principles?",
-      "choices": [
-        "New states were to form republican governments",
-        "Territorial settlers were to lose religious protections",
-        "New states were to appoint hereditary governors",
-        "Territorial officials were to abolish representative bodies"
-      ],
-      "answer": 0,
-      "explanation": "New states were to form republican governments.",
-      "provenance": "newly authored",
-      "source": "../../sources/block-1.html#cs-5-evidence-5",
-      "where": "Read the highlighted passage beginning “state governments were to be republican in structure.” Use the evidence here to evaluate the scenario.",
-      "hint": "Compare the choices with the historical evidence in the question."
+      "explanation": "Organized workers could negotiate with greater shared leverage.",
+      "provenance": "newly authored"
     },
     {
       "id": "r02",
-      "cs": "CS 4",
-      "standards": [
-        4
-      ],
-      "prompt": "A legislature argues it may abolish liberty because it originally created liberty. What premise does the Declaration dispute?",
+      "cs": "CS 8",
+      "topic": "Historical Argument",
+      "prompt": "Which evidence best supports the claim that technology transformed both agriculture and industry?",
       "choices": [
-        "Governments need public institutions",
-        "Civil disputes require impartial judges",
-        "Written laws require majority votes",
-        "Basic rights exist before governments"
-      ],
-      "answer": 3,
-      "explanation": "Basic rights exist before governments.",
-      "provenance": "newly authored",
-      "source": "../../sources/block-1.html#cs-4",
-      "where": "Under “Rights, consent, and marginalized groups,” read Historical explanation and Reasoning goal. Apply the historical relationship to this scenario.",
-      "hint": "Compare the choices with the historical evidence in the question."
-    },
-    {
-      "id": "r12",
-      "cs": "CS 4",
-      "standards": [
-        4
-      ],
-      "prompt": "A government protects a popular majority while persecuting a minority. Evaluate it using Declaration ideals.",
-      "choices": [
-        "Minority status removes the need for legal protection",
-        "Minority disagreement automatically ends all authority",
-        "Majority approval proves equality has been achieved",
-        "Majority approval cannot resolve the rights violation"
-      ],
-      "answer": 3,
-      "explanation": "Majority approval cannot resolve the rights violation.",
-      "provenance": "newly authored",
-      "source": "../../sources/block-1.html#cs-4-evidence-1",
-      "where": "Read the highlighted passage beginning “The Declaration of Independence was written to express.” Use the evidence here to evaluate the scenario.",
-      "hint": "Compare the choices with the historical evidence in the question."
-    },
-    {
-      "id": "r10",
-      "cs": "CS 4",
-      "standards": [
-        4
-      ],
-      "prompt": "A public official calls rights a reward for loyalty. Which interpretation challenges that claim?",
-      "choices": [
-        "Rights belong to people independently of obedience",
-        "Rights require approval from elected representatives",
-        "Rights originate with patriotic public service",
-        "Rights increase with military and financial contributions"
+        "Farm machines reduced labor needs while factory systems increased mass output",
+        "Cities became less populated",
+        "Railroads carried fewer goods",
+        "Hand production replaced machinery"
       ],
       "answer": 0,
-      "explanation": "Rights belong to people independently of obedience.",
-      "provenance": "newly authored",
-      "source": "../../sources/block-1.html#cs-4",
-      "where": "Under “Rights, consent, and marginalized groups,” read Historical explanation and Reasoning goal. Apply the historical relationship to this scenario.",
-      "hint": "Compare the choices with the historical evidence in the question."
-    },
-    {
-      "id": "r14",
-      "cs": "CS 4",
+      "explanation": "Mechanization changed labor and productivity in both sectors.",
       "standards": [
-        4
-      ],
-      "prompt": "Why is petitioning for redress relevant to the Declaration's justification for separation?",
-      "choices": [
-        "Petitioning transferred sovereignty back to Parliament",
-        "Petitioning removed the need to document abuses",
-        "Unanswered grievances justified separation",
-        "Ignored remedies established universal voting rights"
-      ],
-      "answer": 2,
-      "explanation": "Ignored remedies strengthened the case against continued rule.",
-      "provenance": "newly authored",
-      "source": "../../sources/block-1.html#cs-4",
-      "where": "Under “Rights, consent, and marginalized groups,” read Historical explanation and Reasoning goal. Apply the historical relationship to this scenario.",
-      "hint": "Compare the choices with the historical evidence in the question."
-    },
-    {
-      "id": "r13",
-      "cs": "CS 4",
-      "standards": [
-        4
-      ],
-      "prompt": "A student calls the Declaration a description of complete equality in 1776. Which evidence refutes that reading?",
-      "choices": [
-        "Slavery persisted despite universal rights language",
-        "The colonies were separating from British government",
-        "Congress approved a public declaration of independence",
-        "The text included complaints against the king"
-      ],
-      "answer": 0,
-      "explanation": "Slavery persisted despite universal rights language.",
-      "provenance": "newly authored",
-      "source": "../../sources/block-1.html#cs-4-evidence-2",
-      "where": "Read the highlighted passage beginning “equality of rights for all citizens; and.” Use the evidence here to evaluate the scenario.",
-      "hint": "Compare the choices with the historical evidence in the question."
-    },
-    {
-      "id": "r28",
-      "cs": "CS 5",
-      "standards": [
-        5
-      ],
-      "prompt": "Compare the founding documents' treatment of rights and institutions.",
-      "choices": [
-        "The Declaration states principles of rights and consent; the Ordinance sets territorial rules and protections.",
-        "The Declaration sets admission procedures; the Ordinance explains the authority to declare independence.",
-        "The Declaration establishes territorial courts; the Ordinance makes consent the basis of colonial resistance.",
-        "The Declaration grants territorial representation; the Ordinance lists grievances against the British Crown."
-      ],
-      "answer": 0,
-      "explanation": "The Declaration states ideals; the Ordinance organizes their application.",
-      "provenance": "newly authored",
-      "source": "../../sources/block-1.html#cs-5",
-      "where": "Under “Liberties, education, and republican statehood,” read Historical explanation and Reasoning goal. Apply the historical relationship to this scenario.",
-      "hint": "Compare the choices with the historical evidence in the question."
-    },
-    {
-      "id": "r24",
-      "cs": "CS 5",
-      "standards": [
-        5
-      ],
-      "prompt": "A territorial petition asks whether a new state would have the same standing as the original states. Which feature of the Northwest Ordinance would best answer the petition?",
-      "choices": [
-        "A rule encouraging public education",
-        "Protection for religious exercise",
-        "A federally appointed territorial governor",
-        "Admission on equal footing"
-      ],
-      "answer": 3,
-      "explanation": "Equal footing meant an admitted state entered the Union with the same standing as existing states.",
-      "provenance": "newly authored",
-      "source": "../../sources/block-1.html#cs-5",
-      "where": "Find the statehood provisions. Distinguish the status of a territory from the status of an admitted state.",
-      "hint": "Compare the choices with the historical evidence in the question."
-    },
-    {
-      "id": "r11",
-      "cs": "CS 4",
-      "standards": [
-        4
-      ],
-      "prompt": "How does consent change the political role of ordinary people?",
-      "choices": [
-        "They become administrators of every public decision",
-        "They become the source of governmental authority",
-        "They become exempt from laws they oppose",
-        "They become beneficiaries of royal discretion"
-      ],
-      "answer": 1,
-      "explanation": "They become the source of governmental authority.",
-      "provenance": "newly authored",
-      "source": "../../sources/block-1.html#cs-4",
-      "where": "Under “Rights, consent, and marginalized groups,” read Historical explanation and Reasoning goal. Apply the historical relationship to this scenario.",
-      "hint": "Compare the choices with the historical evidence in the question."
-    },
-    {
-      "id": "r29",
-      "cs": "CS 4",
-      "standards": [
-        4
-      ],
-      "prompt": "A policymaker says economic success alone makes government legitimate. Which Declaration standard complicates that claim?",
-      "choices": [
-        "Government must guarantee identical income for every citizen",
-        "Government must preserve inherited status for public officials",
-        "Government must also protect rights and rest on consent",
-        "Government must give private owners final authority over law"
-      ],
-      "answer": 2,
-      "explanation": "Government must also protect rights and rest on consent.",
-      "provenance": "newly authored",
-      "source": "../../sources/block-1.html#cs-4-evidence-3",
-      "where": "Read the highlighted passage beginning “responsibility of the government to protect the rights.” Use the evidence here to evaluate the scenario.",
-      "hint": "Compare the choices with the historical evidence in the question."
-    },
-    {
-      "id": "r25",
-      "cs": "CS 5",
-      "standards": [
-        5
-      ],
-      "prompt": "How does protecting a jury trial differ from merely promising benevolent officials?",
-      "choices": [
-        "A jury-trial guarantee imposes a legal limit on officials.",
-        "Promises impose the same legal duties.",
-        "A jury-trial guarantee lets officials decide when legal protections matter.",
-        "Promises give defendants access to remedies without a legal rule requiring them."
-      ],
-      "answer": 0,
-      "explanation": "A legal safeguard constrains officials regardless of intentions.",
-      "provenance": "newly authored",
-      "source": "../../sources/block-1.html#cs-5-evidence-3",
-      "where": "Read the highlighted passage beginning “the establishment of civil liberties (e.g., religious liberty.” Use the evidence here to evaluate the scenario.",
-      "hint": "Compare the choices with the historical evidence in the question."
-    },
-    {
-      "id": "r26",
-      "cs": "CS 5",
-      "standards": [
-        5
-      ],
-      "prompt": "Why can the Ordinance be studied as both achievement and limitation?",
-      "choices": [
-        "It protected rights but limited participation",
-        "It expanded education while requiring hereditary government",
-        "It created statehood while banning representative institutions",
-        "It abolished slavery while eliminating all property rights"
-      ],
-      "answer": 0,
-      "explanation": "It advanced protections while excluding many residents politically.",
-      "provenance": "newly authored",
-      "source": "../../sources/block-1.html#cs-5",
-      "where": "Under “Liberties, education, and republican statehood,” read Historical explanation and Reasoning goal. Apply the historical relationship to this scenario.",
-      "hint": "Compare the choices with the historical evidence in the question."
-    },
-    {
-      "id": "r27",
-      "cs": "CS 5",
-      "standards": [
-        5
-      ],
-      "prompt": "A western community seeks admission with a monarch. Which Ordinance condition conflicts with its plan?",
-      "choices": [
-        "An obligation to remain below state status",
-        "A republican form of state government",
-        "A permanent ban on public education",
-        "A single approved territorial denomination"
-      ],
-      "answer": 1,
-      "explanation": "A republican form of state government.",
-      "provenance": "newly authored",
-      "source": "../../sources/block-1.html#cs-5-evidence-5",
-      "where": "Read the highlighted passage beginning “state governments were to be republican in structure.” Use the evidence here to evaluate the scenario.",
-      "hint": "Compare the choices with the historical evidence in the question."
-    },
-    {
-      "id": "r15",
-      "cs": "CS 5",
-      "standards": [
-        5
-      ],
-      "prompt": "Congress plans permanent western dependencies with fewer rights than older states. Which precedent challenges this plan?",
-      "choices": [
-        "Congressional appointment of early territorial officials",
-        "Admission of new states on equal footing",
-        "Surveying public land before settlement began",
-        "Federal management of relations with foreign nations"
-      ],
-      "answer": 1,
-      "explanation": "Admission of new states on equal footing.",
-      "provenance": "newly authored",
-      "source": "../../sources/block-1.html#cs-5",
-      "where": "Under “Liberties, education, and republican statehood,” read Historical explanation and Reasoning goal. Apply the historical relationship to this scenario.",
-      "hint": "Compare the choices with the historical evidence in the question."
-    },
-    {
-      "id": "r06",
-      "cs": "CS 4",
-      "standards": [
-        4
-      ],
-      "prompt": "A reformer quotes equality to challenge unequal schooling. What evidence best establishes the historical tension?",
-      "choices": [
-        "Public institutions required elected legislators",
-        "Public institutions used written constitutions",
-        "Public institutions depended on tax revenue",
-        "Public institutions distributed rights unequally"
-      ],
-      "answer": 3,
-      "explanation": "Public institutions distributed rights unequally.",
-      "provenance": "newly authored",
-      "source": "../../sources/block-1.html#cs-4-evidence-2",
-      "where": "Read the highlighted passage beginning “equality of rights for all citizens; and.” Use the evidence here to evaluate the scenario.",
-      "hint": "Compare the choices with the historical evidence in the question."
-    },
-    {
-      "id": "r23",
-      "cs": "CS 5",
-      "standards": [
-        5
-      ],
-      "prompt": "Which evidence best challenges a claim that founding principles were applied uniformly?",
-      "choices": [
-        "Written documents addressed government responsibilities",
-        "Congress created institutions for territorial governance",
-        "Statehood depended on an established legal process",
-        "Rights coexisted with restricted participation"
-      ],
-      "answer": 3,
-      "explanation": "Rights protections coexisted with restricted participation.",
-      "provenance": "newly authored",
-      "source": "../../sources/block-1.html#cs-5",
-      "where": "Under “Liberties, education, and republican statehood,” read Historical explanation and Reasoning goal. Apply the historical relationship to this scenario.",
-      "hint": "Compare the choices with the historical evidence in the question."
-    },
-    {
-      "id": "r19",
-      "cs": "CS 5",
-      "standards": [
-        5
-      ],
-      "prompt": "An author claims Article 6 resolved American slavery in 1787. Which geographic distinction undermines the claim?",
-      "choices": [
-        "Its prohibition concerned the Northwest Territory",
-        "Its prohibition concerned only foreign slave ships",
-        "Its prohibition covered every existing slave state",
-        "Its prohibition applied only to Atlantic ports"
-      ],
-      "answer": 0,
-      "explanation": "Its prohibition concerned the Northwest Territory.",
-      "provenance": "newly authored",
-      "source": "../../sources/block-1.html#cs-5-evidence-1",
-      "where": "Read the highlighted passage beginning “The Northwest Ordinance provided the basis for temporary.” Use the evidence here to evaluate the scenario.",
-      "hint": "Compare the choices with the historical evidence in the question."
-    },
-    {
-      "id": "r05",
-      "cs": "CS 4",
-      "standards": [
-        4
-      ],
-      "prompt": "Residents lose elections fairly and claim any defeat permits revolution. What weakens their argument?",
-      "choices": [
-        "Natural rights entitle citizens to their preferred policy outcomes",
-        "Ordinary disagreement differs from sustained rights abuses",
-        "Losing an election establishes withdrawal of the governed's consent",
-        "Representative institutions eliminate political conflict"
-      ],
-      "answer": 1,
-      "explanation": "Ordinary disagreement differs from sustained rights abuses.",
-      "provenance": "newly authored",
-      "source": "../../sources/block-1.html#cs-4",
-      "where": "Under “Rights, consent, and marginalized groups,” read Historical explanation and Reasoning goal. Apply the historical relationship to this scenario.",
-      "hint": "Compare the choices with the historical evidence in the question."
+        8
+      ]
     },
     {
       "id": "r03",
-      "cs": "CS 4",
+      "cs": "CS 10",
       "standards": [
-        4
+        10
       ],
-      "prompt": "Why does the Declaration discuss government's purpose before listing royal abuses?",
+      "prompt": "How did streetcars influence urban development?",
       "choices": [
-        "The principles establish colonial court boundaries",
-        "The principles authorize Parliament's regulations",
-        "The principles substitute for evidence of abuse",
-        "The principles supply criteria for judging conduct"
+        "Commuting expanded feasible distances between homes and jobs",
+        "Commuting connections reduced the effect of transportation on residential development",
+        "Improved transit encouraged housing to remain concentrated beside central workplaces",
+        "Streetcars ended municipal concerns about infrastructure"
       ],
-      "answer": 3,
-      "explanation": "The principles supply criteria for judging conduct.",
-      "provenance": "newly authored",
-      "source": "../../sources/block-1.html#cs-4",
-      "where": "Under “Rights, consent, and marginalized groups,” read Historical explanation and Reasoning goal. Apply the historical relationship to this scenario.",
-      "hint": "Compare the choices with the historical evidence in the question."
-    },
-    {
-      "id": "r16",
-      "cs": "CS 5",
-      "standards": [
-        5
-      ],
-      "prompt": "A territorial governor imprisons critics without review. Which Ordinance protection offers the closest remedy?",
-      "choices": [
-        "Equal footing secures eventual state admission",
-        "Republican government establishes legislative districts",
-        "School support expands civic knowledge",
-        "Habeas corpus challenges unlawful detention"
-      ],
-      "answer": 3,
-      "explanation": "Habeas corpus challenges unlawful detention.",
-      "provenance": "newly authored",
-      "source": "../../sources/block-1.html#cs-5-evidence-3",
-      "where": "Read the highlighted passage beginning “the establishment of civil liberties (e.g., religious liberty.” Use the evidence here to evaluate the scenario.",
-      "hint": "Compare the choices with the historical evidence in the question."
-    },
-    {
-      "id": "r09",
-      "cs": "CS 4",
-      "standards": [
-        4
-      ],
-      "prompt": "Why could the Declaration support criticism of American governments after independence?",
-      "choices": [
-        "Its principles expired at independence.",
-        "Its principles give a standard for judging later governments.",
-        "Its list of British grievances set the specific legal powers of every later government.",
-        "Its argument made foreign recognition the basis of the legitimacy of American governments."
-      ],
-      "answer": 1,
-      "explanation": "Its principles judge governments beyond the original dispute.",
-      "provenance": "newly authored",
-      "source": "../../sources/block-1.html#cs-4-evidence-1",
-      "where": "Read the highlighted passage beginning “The Declaration of Independence was written to express.” Use the evidence here to evaluate the scenario.",
-      "hint": "Compare the choices with the historical evidence in the question."
-    },
-    {
-      "id": "r01",
-      "cs": "CS 4",
-      "standards": [
-        4
-      ],
-      "prompt": "A ruler claims ancestry authorizes rule without public consent. Which response follows Declaration reasoning?",
-      "choices": [
-        "Authority rests on uninterrupted tradition",
-        "Authority depends on inherited obligations",
-        "Legitimacy requires public consent",
-        "Authority rests on economic prosperity"
-      ],
-      "answer": 2,
-      "explanation": "The Declaration grounds legitimate rule in the people’s consent. An inherited title does not supply that consent.",
-      "provenance": "newly authored",
-      "source": "../../sources/block-1.html#cs-4",
-      "where": "Find the list of Declaration ideals and compare the source of authority with the ruler’s claim.",
-      "hint": "Compare the choices with the historical evidence in the question."
+      "answer": 0,
+      "explanation": "Commuting expanded feasible distances between homes and jobs.",
+      "provenance": "newly authored"
     },
     {
       "id": "r04",
-      "cs": "CS 4",
+      "cs": "CS 9",
       "standards": [
-        4
+        9
       ],
-      "prompt": "A historian distinguishes independence in 1776 from later equal-rights movements. Which interpretation best connects them?",
+      "prompt": "How could violence against strikes affect union organizing?",
       "choices": [
-        "Later movements treated grievances as federal statutes",
-        "Later movements abandoned consent for hereditary rule",
-        "Later movements extended rights created by monarchs",
-        "Later movements applied founding claims to exclusions"
+        "Violence proved workers had no economic grievances",
+        "Violence eliminated public debate over industrial conditions",
+        "Repression guaranteed immediate success for every union",
+        "Repression increased risks while highlighting power imbalances"
       ],
       "answer": 3,
-      "explanation": "Later movements applied founding claims to exclusions.",
-      "provenance": "newly authored",
-      "source": "../../sources/block-1.html#cs-4-evidence-1",
-      "where": "Read the highlighted passage beginning “The Declaration of Independence was written to express.” Use the evidence here to evaluate the scenario.",
-      "hint": "Compare the choices with the historical evidence in the question."
+      "explanation": "Repression increased risks while highlighting power imbalances.",
+      "provenance": "newly authored"
     },
     {
-      "id": "r18",
-      "cs": "CS 5",
+      "id": "r05",
+      "cs": "CS 8",
       "standards": [
-        5
+        8
       ],
-      "prompt": "Compare temporary territorial government with eventual state government under the Ordinance.",
+      "prompt": "A corporation controls suppliers and distribution. What advantage can follow?",
       "choices": [
-        "State government remained subject to royal approval",
-        "Territorial government held superior constitutional rank",
-        "A staged process led toward equal membership",
-        "A staged process preserved permanent congressional rule"
-      ],
-      "answer": 2,
-      "explanation": "A staged process led toward equal membership.",
-      "provenance": "newly authored",
-      "source": "../../sources/block-1.html#cs-5-evidence-1",
-      "where": "Read the highlighted passage beginning “The Northwest Ordinance provided the basis for temporary.” Use the evidence here to evaluate the scenario.",
-      "hint": "Compare the choices with the historical evidence in the question."
-    },
-    {
-      "id": "r17",
-      "cs": "CS 5",
-      "standards": [
-        5
-      ],
-      "prompt": "Why was encouraging schools a national precedent rather than merely a private preference?",
-      "choices": [
-        "Private schooling became the only lawful education",
-        "Teachers gained authority to appoint governors",
-        "Education supported self-government",
-        "School attendance replaced eligibility for voting"
-      ],
-      "answer": 2,
-      "explanation": "Public policy linked education with good government.",
-      "provenance": "newly authored",
-      "source": "../../sources/block-1.html#cs-5-evidence-2",
-      "where": "Read the highlighted passage beginning “public education (“schools and the means of education”).” Use the evidence here to evaluate the scenario.",
-      "hint": "Compare the choices with the historical evidence in the question."
-    },
-    {
-      "id": "r21",
-      "cs": "CS 5",
-      "standards": [
-        5
-      ],
-      "prompt": "What makes the Ordinance relevant to later constitutional rights?",
-      "choices": [
-        "It amended the Bill of Rights after ratification",
-        "It codified rights before the Constitution",
-        "It replaced state courts with parliamentary tribunals",
-        "It granted Congress unlimited authority over religion"
+        "Control makes consumer demand irrelevant",
+        "Coordination can reduce costs and strengthen market power",
+        "Control eliminates the need for investment capital",
+        "Coordination guarantees competition will increase indefinitely"
       ],
       "answer": 1,
-      "explanation": "It established written protections before the Constitution.",
-      "provenance": "newly authored",
-      "source": "../../sources/block-1.html#cs-5-evidence-4",
-      "where": "Read the highlighted passage beginning “the prohibition of slavery (later included in the.” Use the evidence here to evaluate the scenario.",
-      "hint": "Compare the choices with the historical evidence in the question."
+      "explanation": "Controlling supplies and distribution can coordinate production and reduce dependence on outside companies. It can also strengthen the firm’s market position.",
+      "provenance": "newly authored"
     },
     {
-      "id": "r30",
-      "cs": "CS 5",
-      "standards": [
-        5
-      ],
-      "prompt": "How does encouraging education complement representative institutions?",
+      "id": "r06",
+      "cs": "CS 10",
+      "topic": "Push-Pull Factors",
+      "prompt": "An immigrant chooses a city with factory openings and relatives from the same homeland. These are—",
       "choices": [
-        "Educated residents no longer need constitutional protections",
-        "Public schools replace the authority of territorial legislatures",
-        "Education supports informed civic participation",
-        "Public schools appoint representatives without holding elections"
+        "antitrust policies",
+        "pull factors",
+        "methods of disenfranchisement",
+        "assimilation mandates"
       ],
-      "answer": 2,
-      "explanation": "Informed residents can participate more effectively in self-government.",
-      "provenance": "newly authored",
-      "source": "../../sources/block-1.html#cs-5-evidence-2",
-      "where": "Read the highlighted passage beginning “public education (“schools and the means of education”).” Use the evidence here to evaluate the scenario.",
-      "hint": "Compare the choices with the historical evidence in the question."
+      "answer": 1,
+      "explanation": "Jobs and community networks attract migrants.",
+      "standards": [
+        10
+      ]
     },
     {
       "id": "r07",
-      "cs": "CS 4",
-      "standards": [
-        4
-      ],
-      "prompt": "Compare unalienable rights with a government's delegated powers.",
+      "cs": "CS 9",
+      "topic": "Laissez-Faire",
+      "prompt": "A legislator opposes factory regulation because markets should govern themselves. Which idea is being applied?",
       "choices": [
-        "People obtain rights only through government offices",
-        "Governments own rights while voters receive permission",
-        "People retain rights while governments receive authority",
-        "Governments surrender authority whenever citizens petition"
+        "Conservation",
+        "Collective bargaining",
+        "Laissez-faire",
+        "Progressivism"
       ],
       "answer": 2,
-      "explanation": "People retain rights while governments receive authority.",
-      "provenance": "newly authored",
-      "source": "../../sources/block-1.html#cs-4",
-      "where": "Under “Rights, consent, and marginalized groups,” read Historical explanation and Reasoning goal. Apply the historical relationship to this scenario.",
-      "hint": "Compare the choices with the historical evidence in the question."
+      "explanation": "Laissez-faire minimizes government economic intervention.",
+      "standards": [
+        9
+      ]
+    },
+    {
+      "id": "r08",
+      "cs": "CS 10",
+      "standards": [
+        10
+      ],
+      "prompt": "Why could ethnic neighborhoods aid newcomers?",
+      "choices": [
+        "Neighborhood formation prevented cultural exchange permanently",
+        "Community institutions chiefly isolated newcomers from available employment information",
+        "Shared networks reduced cultural exchange without providing practical mutual support",
+        "Community networks supported work, language, and mutual assistance"
+      ],
+      "answer": 3,
+      "explanation": "Community networks supported work, language, and mutual assistance.",
+      "provenance": "newly authored"
+    },
+    {
+      "id": "r09",
+      "cs": "CS 8",
+      "topic": "Cause and Effect",
+      "prompt": "Farm machinery reduces the need for labor while factories expand. What population change is most likely?",
+      "choices": [
+        "Movement from cities to farms",
+        "Migration from rural areas to industrial cities",
+        "A decline in urban populations",
+        "The end of immigration"
+      ],
+      "answer": 1,
+      "explanation": "Mechanized farming pushed workers while factories pulled them.",
+      "standards": [
+        8
+      ]
+    },
+    {
+      "id": "r10",
+      "cs": "CS 10",
+      "standards": [
+        10
+      ],
+      "prompt": "Compare immigration and internal migration.",
+      "choices": [
+        "Both involved moves within the country, one from farms and one between cities.",
+        "Both drew workers from abroad using different routes.",
+        "Both increased urban population but neither supplied workers for new industrial jobs.",
+        "Both supplied urban labor, one from abroad and one from within the country."
+      ],
+      "answer": 3,
+      "explanation": "Both supplied urban labor through different geographic movements.",
+      "provenance": "newly authored"
+    },
+    {
+      "id": "r11",
+      "cs": "CS 9",
+      "topic": "Comparison",
+      "prompt": "What did unions and Progressive reformers share?",
+      "choices": [
+        "Opposition to consumer protection",
+        "Support for unsafe workplaces",
+        "A desire to end all regulation",
+        "Concern about harms created by industrialization"
+      ],
+      "answer": 3,
+      "explanation": "Both responded to industrial abuses, though their methods differed.",
+      "standards": [
+        9
+      ]
+    },
+    {
+      "id": "r12",
+      "cs": "CS 10",
+      "topic": "Reform Response",
+      "prompt": "A settlement house opens classes, childcare, and a clinic. Which problem is it addressing?",
+      "choices": [
+        "Corporate consolidation",
+        "Reservation allotment",
+        "Railroad monopolies",
+        "Limited services in crowded immigrant neighborhoods"
+      ],
+      "answer": 3,
+      "explanation": "Settlement houses supported underserved urban residents.",
+      "standards": [
+        10
+      ]
+    },
+    {
+      "id": "r13",
+      "cs": "CS 9",
+      "topic": "Union Strategy",
+      "prompt": "Workers negotiate as one group instead of individually. What advantage do they gain?",
+      "choices": [
+        "Freedom from every workplace rule",
+        "Automatic government support",
+        "Guaranteed ownership of the factory",
+        "Greater bargaining power through collective action"
+      ],
+      "answer": 3,
+      "explanation": "Unity gives workers leverage over wages and conditions.",
+      "standards": [
+        9
+      ]
+    },
+    {
+      "id": "r14",
+      "cs": "CS 8",
+      "standards": [
+        8
+      ],
+      "prompt": "Compare farm mechanization and factory mechanization.",
+      "choices": [
+        "Both guaranteed equal gains for every worker",
+        "Both increased output while changing labor demands",
+        "Farms ended production while factories abandoned machinery",
+        "Farms and factories became independent of national markets"
+      ],
+      "answer": 1,
+      "explanation": "Both increased output while changing labor demands.",
+      "provenance": "newly authored"
+    },
+    {
+      "id": "r15",
+      "cs": "CS 9",
+      "standards": [
+        9
+      ],
+      "prompt": "A court injunction halts a strike. What relationship deserves analysis?",
+      "choices": [
+        "Courts required universal union membership nationally",
+        "Government action could reinforce employers' bargaining position",
+        "Judicial action chiefly transferred ownership decisions from firms to union organizers",
+        "Court involvement operated independently of the parties' economic bargaining strength"
+      ],
+      "answer": 1,
+      "explanation": "Government action could reinforce employers' bargaining position.",
+      "provenance": "newly authored"
+    },
+    {
+      "id": "r16",
+      "cs": "CS 10",
+      "standards": [
+        10
+      ],
+      "prompt": "How did the Great Migration reshape northern culture?",
+      "choices": [
+        "Black communities expanded artistic, commercial, and political networks",
+        "Migration eliminated the influence of southern experiences",
+        "Migration occurred without economic or safety concerns",
+        "Black communities immediately ended northern racial discrimination"
+      ],
+      "answer": 0,
+      "explanation": "Black communities expanded artistic, commercial, and political networks.",
+      "provenance": "newly authored"
+    },
+    {
+      "id": "r17",
+      "cs": "CS 9",
+      "standards": [
+        9
+      ],
+      "prompt": "Why did child-labor restrictions challenge prevailing business practices?",
+      "choices": [
+        "Restrictions chiefly reduced public involvement by leaving employment terms to families",
+        "Restrictions ended every need for household income",
+        "They limited employers' access to cheap vulnerable labor",
+        "Reform preserved inexpensive child labor while focusing only on industrial production methods"
+      ],
+      "answer": 2,
+      "explanation": "They limited employers' access to cheap vulnerable labor.",
+      "provenance": "newly authored"
+    },
+    {
+      "id": "r18",
+      "cs": "CS 10",
+      "topic": "Source Analysis",
+      "prompt": "A photograph shows crowded rooms and poor ventilation in a city apartment. Which claim does it best support?",
+      "choices": [
+        "Immigration eliminated poverty",
+        "Urban services always kept pace",
+        "Rapid urbanization created unsafe tenement conditions",
+        "Industrial cities had abundant housing"
+      ],
+      "answer": 2,
+      "explanation": "The visual evidence demonstrates overcrowded housing problems.",
+      "standards": [
+        10
+      ]
+    },
+    {
+      "id": "r19",
+      "cs": "CS 8",
+      "standards": [
+        8
+      ],
+      "prompt": "Why could industrial growth worsen urban sanitation?",
+      "choices": [
+        "Population and production grew faster than services",
+        "Population growth automatically expanded every municipal budget",
+        "Factories eliminated waste and crowding",
+        "Factories prevented workers from settling near jobs"
+      ],
+      "answer": 0,
+      "explanation": "Population and production grew faster than services.",
+      "provenance": "newly authored"
+    },
+    {
+      "id": "r20",
+      "cs": "CS 8",
+      "standards": [
+        8
+      ],
+      "prompt": "Why did corporations facilitate large industrial projects?",
+      "choices": [
+        "Corporations chiefly reduced reliance on pooled capital for major industrial investments",
+        "Large projects became practical because corporate ownership removed investment uncertainty",
+        "Pooled capital supported costly infrastructure and equipment",
+        "Corporations prohibited firms from operating across state borders"
+      ],
+      "answer": 2,
+      "explanation": "Pooled capital supported costly infrastructure and equipment.",
+      "provenance": "newly authored"
+    },
+    {
+      "id": "r21",
+      "cs": "CS 10",
+      "topic": "Urban Problems",
+      "prompt": "Which municipal problem would most likely worsen first during extremely rapid population growth?",
+      "choices": [
+        "Declining demand for transportation",
+        "Too many empty schools",
+        "Overcrowding, sanitation, and housing shortages",
+        "Excess public space"
+      ],
+      "answer": 2,
+      "explanation": "Infrastructure often lagged behind population growth.",
+      "standards": [
+        10
+      ]
+    },
+    {
+      "id": "r22",
+      "cs": "CS 9",
+      "topic": "Government Policy",
+      "prompt": "Troops are sent to keep trains moving during a strike. What does this show?",
+      "choices": [
+        "Government often prioritized commerce and order over union demands",
+        "Laissez-faire prevented intervention",
+        "Workers controlled federal policy",
+        "Government always remained neutral"
+      ],
+      "answer": 0,
+      "explanation": "Official force frequently protected business operations.",
+      "standards": [
+        9
+      ]
+    },
+    {
+      "id": "r23",
+      "cs": "CS 8",
+      "topic": "National Market",
+      "prompt": "Which development most directly allowed a Chicago manufacturer to sell goods nationwide?",
+      "choices": [
+        "Jim Crow laws",
+        "Expanded railroad and communication networks",
+        "Reservation policy",
+        "Declining urbanization"
+      ],
+      "answer": 1,
+      "explanation": "Transportation and communication linked producers to distant markets.",
+      "standards": [
+        8
+      ]
+    },
+    {
+      "id": "r24",
+      "cs": "CS 10",
+      "topic": "Multiple Causation",
+      "prompt": "Which explanation best accounts for city growth after 1877?",
+      "choices": [
+        "Cities grew despite having no jobs",
+        "Industrial jobs, immigration, and migration from mechanized farms worked together",
+        "Only one invention caused all growth",
+        "Agricultural labor demand drew everyone away"
+      ],
+      "answer": 1,
+      "explanation": "Urbanization resulted from several reinforcing causes.",
+      "standards": [
+        10
+      ]
+    },
+    {
+      "id": "r25",
+      "cs": "CS 8",
+      "topic": "Worker Impact",
+      "prompt": "A factory assigns each employee one repeated step. Which conclusion is best supported?",
+      "choices": [
+        "Each worker controls the whole product",
+        "Production will become slower",
+        "Output may rise while work becomes less skilled and more repetitive",
+        "Standardized goods will disappear"
+      ],
+      "answer": 2,
+      "explanation": "Task specialization increased efficiency but reduced worker autonomy.",
+      "standards": [
+        8
+      ]
+    },
+    {
+      "id": "r26",
+      "cs": "CS 8",
+      "topic": "Industrial Power",
+      "prompt": "A company buys suppliers, distributors, and competitors. What is the likely purpose?",
+      "choices": [
+        "To control costs, markets, and competition",
+        "To return to craft production",
+        "To encourage more rivals",
+        "To shrink its influence"
+      ],
+      "answer": 0,
+      "explanation": "Corporate consolidation increased economic control.",
+      "standards": [
+        8
+      ]
+    },
+    {
+      "id": "r27",
+      "cs": "CS 9",
+      "topic": "Labor Conflict",
+      "prompt": "Why did employers resist unions and strikes?",
+      "choices": [
+        "They supported every wage demand",
+        "They wanted longer shutdowns",
+        "They feared higher costs and loss of control over production",
+        "They opposed private property"
+      ],
+      "answer": 2,
+      "explanation": "Union demands could reduce profits and managerial authority.",
+      "standards": [
+        9
+      ]
+    },
+    {
+      "id": "r28",
+      "cs": "CS 10",
+      "standards": [
+        10
+      ],
+      "prompt": "Why did tenement growth create policy pressures?",
+      "choices": [
+        "Dense housing exposed sanitation and safety problems",
+        "Dense construction generally supplied sanitation services without municipal intervention",
+        "Housing growth chiefly reduced pressure for fire, safety, and building standards",
+        "Tenements prevented immigrants from forming neighborhoods"
+      ],
+      "answer": 0,
+      "explanation": "Dense housing exposed sanitation and safety problems.",
+      "provenance": "newly authored"
+    },
+    {
+      "id": "r29",
+      "cs": "CS 9",
+      "standards": [
+        9
+      ],
+      "prompt": "Why could laissez-faire policy intensify labor conflict?",
+      "choices": [
+        "Laissez-faire policy kept public institutions separate from responses to strikes",
+        "Limited regulation left employers broad control over conditions",
+        "Limited oversight distributed bargaining leverage more equally between firms and workers",
+        "Limited regulation guaranteed workers equal bargaining power"
+      ],
+      "answer": 1,
+      "explanation": "Limited regulation left employers broad control over conditions.",
+      "provenance": "newly authored"
+    },
+    {
+      "id": "r30",
+      "cs": "CS 8",
+      "standards": [
+        8
+      ],
+      "prompt": "How did assembly lines change skill requirements?",
+      "choices": [
+        "Assembly lines ended the use of machines",
+        "The production system required workers to perform more complete product assembly individually",
+        "Assembly production generally increased each worker's control over the full craft process",
+        "Tasks could be divided into narrower repeated operations"
+      ],
+      "answer": 3,
+      "explanation": "Tasks could be divided into narrower repeated operations.",
+      "provenance": "newly authored"
     }
   ]
 }</script><script>const assignment=JSON.parse(document.getElementById("assignment-data").textContent);window.BLOCK_CONFIG=assignment.config;window.BLOCK_QUESTIONS=assignment.questions;</script><script src="../../shared/core.js"></script><script src="../../shared/app.js"></script></body></html>

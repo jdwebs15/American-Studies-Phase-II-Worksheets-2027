@@ -1,0 +1,432 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>American Studies Phase II</title><link rel="stylesheet" href="../../shared/styles.css"></head><body><main><a href="../../index.html">← All assignments</a><header><p class="eyebrow">American Studies / Phase II</p><h1 id="title"></h1><p id="description"></p></header><form id="identity"><h2>Ready to begin?</h2><label>Student name<input id="studentName" autocomplete="name" required maxlength="100"></label><label>Class period<select id="period" required><option value="">Select a period</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option></select></label><label>School email<input id="email" type="email" autocomplete="email" required maxlength="254"></label><div class="actions"><button type="submit">Start / Continue</button><button type="button" id="loadCloud" class="secondary">Load Previous from server</button><label class="fileLabel">Load progress file<input type="file" id="loadFile" accept=".json,application/json"></label></div><p>Start / Continue restores saved work on this device. Use your school email consistently. Progress files let you move work between devices.</p></form><section id="workspace" hidden><p id="stats" aria-live="polite"></p><p id="runStatus" role="status"></p><article id="questionCard" class="card"></article><section id="ticket" aria-label="Assignment result" hidden></section><div class="actions"><button id="save">Save Progress</button><button id="download" class="secondary">Download progress</button><button id="restart" class="secondary">New reshuffled run</button></div></section><p id="saveStatus" role="status" aria-live="polite"></p></main><script id="assignment-data" type="application/json">{
+  "config": {
+    "assignmentKey": "AS-P2-B12-CS6–7-VOCAB-2027-V4",
+    "title": "Block 12 Vocabulary — Constitution and Ratification",
+    "description": "CS 6–7 • Phase II correctable vocabulary mastery • 28 questions.",
+    "practice": "Use feedback and hints to master the essential vocabulary for CS 6–7.",
+    "type": "vocabulary",
+    "block": 12
+  },
+  "questions": [
+    {
+      "id": "v10",
+      "cs": "CS 6",
+      "prompt": "Which term matches this definition? Carrying out and enforcing laws",
+      "choices": [
+        "Anti-Federalist",
+        "Supremacy Clause",
+        "Search and seizure",
+        "Executive power"
+      ],
+      "answer": 3,
+      "explanation": "Executive power is the authority to administer and enforce laws.",
+      "hint": "Identify the exact historical term described by the definition, then eliminate terms from other events or concepts.",
+      "topic": "CS 6 Vocabulary"
+    },
+    {
+      "id": "v08",
+      "cs": "CS 6",
+      "prompt": "Which term matches this definition? A formal addition or change to a constitution",
+      "choices": [
+        "Individual liberty",
+        "Ratification",
+        "Amendment",
+        "Commerce Clause"
+      ],
+      "answer": 2,
+      "explanation": "An amendment formally adds to or changes constitutional text.",
+      "hint": "Identify the exact historical term described by the definition, then eliminate terms from other events or concepts.",
+      "topic": "CS 6 Vocabulary"
+    },
+    {
+      "id": "v20",
+      "cs": "CS 7",
+      "prompt": "Which term matches this definition? A supporter of the proposed Constitution",
+      "choices": [
+        "Federalism",
+        "Individual liberty",
+        "Federalist",
+        "Legislative power"
+      ],
+      "answer": 2,
+      "explanation": "Federalists worked for ratification of the proposed Constitution.",
+      "hint": "Identify the exact historical term described by the definition, then eliminate terms from other events or concepts.",
+      "topic": "CS 7 Vocabulary"
+    },
+    {
+      "id": "v27",
+      "cs": "CS 7",
+      "prompt": "Which term matches this definition? Government examination or taking of a person, place, or property for evidence",
+      "choices": [
+        "Search and seizure",
+        "Executive power",
+        "Separation of powers",
+        "Enumerated powers"
+      ],
+      "answer": 0,
+      "explanation": "The term concerns government searches for and taking of people or property, constrained by the Fourth Amendment.",
+      "hint": "Identify the exact historical term described by the definition, then eliminate terms from other events or concepts.",
+      "topic": "CS 7 Vocabulary"
+    },
+    {
+      "id": "v01",
+      "cs": "CS 6",
+      "prompt": "Which term matches this definition? Governmental authority comes from the people",
+      "choices": [
+        "Republic",
+        "Popular sovereignty",
+        "Consent of the governed",
+        "Bicameralism"
+      ],
+      "answer": 1,
+      "explanation": "Popular sovereignty means the people are the source of governmental authority.",
+      "hint": "Identify the exact historical term described by the definition, then eliminate terms from other events or concepts.",
+      "topic": "CS 6 Vocabulary"
+    },
+    {
+      "id": "v25",
+      "cs": "CS 7",
+      "prompt": "Which term matches this definition? A protected personal freedom",
+      "choices": [
+        "Necessary and Proper Clause",
+        "Amendment",
+        "Limited government",
+        "Individual liberty"
+      ],
+      "answer": 3,
+      "explanation": "Individual liberties protect personal freedom from improper governmental interference.",
+      "hint": "Identify the exact historical term described by the definition, then eliminate terms from other events or concepts.",
+      "topic": "CS 7 Vocabulary"
+    },
+    {
+      "id": "v06",
+      "cs": "CS 6",
+      "prompt": "Which term matches this definition? Government in which people govern through elected representatives",
+      "choices": [
+        "Judicial power",
+        "Implied powers",
+        "Publius",
+        "Republic"
+      ],
+      "answer": 3,
+      "explanation": "In a republic, citizens exercise political power through representatives.",
+      "hint": "Identify the exact historical term described by the definition, then eliminate terms from other events or concepts.",
+      "topic": "CS 6 Vocabulary"
+    },
+    {
+      "id": "v14",
+      "cs": "CS 6",
+      "prompt": "Which term matches this definition? Authority for Congress to make laws needed to carry out its listed powers",
+      "choices": [
+        "Supremacy Clause",
+        "Commerce Clause",
+        "Necessary and Proper Clause",
+        "Tenth Amendment"
+      ],
+      "answer": 2,
+      "explanation": "The clause authorizes laws needed to execute Congress's enumerated powers.",
+      "hint": "Identify the exact historical term described by the definition, then eliminate terms from other events or concepts.",
+      "topic": "CS 6 Vocabulary"
+    },
+    {
+      "id": "v21",
+      "cs": "CS 7",
+      "prompt": "Which term matches this definition? An opponent of ratification who feared concentrated national power",
+      "choices": [
+        "Executive power",
+        "Due process of law",
+        "Anti-Federalist",
+        "Separation of powers"
+      ],
+      "answer": 2,
+      "explanation": "Anti-Federalists opposed ratification and emphasized dangers to state power and individual liberty.",
+      "hint": "Identify the exact historical term described by the definition, then eliminate terms from other events or concepts.",
+      "topic": "CS 7 Vocabulary"
+    },
+    {
+      "id": "v18",
+      "cs": "CS 6",
+      "prompt": "Which term matches this definition? Legitimate government depends on the people's agreement and authority",
+      "choices": [
+        "Publius",
+        "Popular sovereignty",
+        "Constitution",
+        "Consent of the governed"
+      ],
+      "answer": 3,
+      "explanation": "Consent of the governed means political authority rests on the people's authorization.",
+      "hint": "Identify the exact historical term described by the definition, then eliminate terms from other events or concepts.",
+      "topic": "CS 6 Vocabulary"
+    },
+    {
+      "id": "v19",
+      "cs": "CS 7",
+      "prompt": "Which term matches this definition? Formal approval of a proposed constitution or amendment",
+      "choices": [
+        "Ratification",
+        "Amendment",
+        "Standing army",
+        "Limited government"
+      ],
+      "answer": 0,
+      "explanation": "Ratification is the act of formally approving a proposed governing document.",
+      "hint": "Identify the exact historical term described by the definition, then eliminate terms from other events or concepts.",
+      "topic": "CS 7 Vocabulary"
+    },
+    {
+      "id": "v02",
+      "cs": "CS 6",
+      "prompt": "Which term matches this definition? Limited government",
+      "choices": [
+        "Constitution",
+        "Commerce Clause",
+        "Ratification",
+        "Limited government"
+      ],
+      "answer": 3,
+      "explanation": "Limited government restricts public officials and institutions to lawful, granted powers.",
+      "hint": "Identify the exact historical term described by the definition, then eliminate terms from other events or concepts.",
+      "topic": "CS 6 Vocabulary"
+    },
+    {
+      "id": "v23",
+      "cs": "CS 7",
+      "prompt": "Which term matches this definition? The shared pen name used by Federalist Papers authors",
+      "choices": [
+        "Republic",
+        "Bill of Rights",
+        "Publius",
+        "Bicameralism"
+      ],
+      "answer": 2,
+      "explanation": "Hamilton, Madison, and Jay published the essays under the name Publius.",
+      "hint": "Identify the exact historical term described by the definition, then eliminate terms from other events or concepts.",
+      "topic": "CS 7 Vocabulary"
+    },
+    {
+      "id": "v24",
+      "cs": "CS 7",
+      "prompt": "Which term matches this definition? A permanent professional military force maintained in peacetime",
+      "choices": [
+        "Popular sovereignty",
+        "Commerce Clause",
+        "Constitution",
+        "Standing army"
+      ],
+      "answer": 3,
+      "explanation": "A standing army is a permanent military force, not one created only for a temporary emergency.",
+      "hint": "Identify the exact historical term described by the definition, then eliminate terms from other events or concepts.",
+      "topic": "CS 7 Vocabulary"
+    },
+    {
+      "id": "v13",
+      "cs": "CS 6",
+      "prompt": "Which term matches this definition? Congress's power to regulate commerce with foreign nations, among states, and with tribes",
+      "choices": [
+        "Commerce Clause",
+        "Consent of the governed",
+        "Limited government",
+        "Standing army"
+      ],
+      "answer": 0,
+      "explanation": "The Commerce Clause gives Congress authority over interstate and international commerce.",
+      "hint": "Identify the exact historical term described by the definition, then eliminate terms from other events or concepts.",
+      "topic": "CS 6 Vocabulary"
+    },
+    {
+      "id": "v15",
+      "cs": "CS 6",
+      "prompt": "Which term matches this definition? The rule that the Constitution and valid federal laws prevail over conflicting state law",
+      "choices": [
+        "Supremacy Clause",
+        "Separation of powers",
+        "Due process of law",
+        "Federalist"
+      ],
+      "answer": 0,
+      "explanation": "The Supremacy Clause resolves conflicts in favor of the Constitution and valid federal law.",
+      "hint": "Identify the exact historical term described by the definition, then eliminate terms from other events or concepts.",
+      "topic": "CS 6 Vocabulary"
+    },
+    {
+      "id": "v03",
+      "cs": "CS 6",
+      "prompt": "Which term matches this definition? Federalism",
+      "choices": [
+        "Federalist",
+        "Amendment",
+        "Federalism",
+        "Necessary and Proper Clause"
+      ],
+      "answer": 2,
+      "explanation": "Federalism divides power between national and state governments.",
+      "hint": "Identify the exact historical term described by the definition, then eliminate terms from other events or concepts.",
+      "topic": "CS 6 Vocabulary"
+    },
+    {
+      "id": "v09",
+      "cs": "CS 6",
+      "prompt": "Which term matches this definition? Making laws",
+      "choices": [
+        "Legislative power",
+        "Due process of law",
+        "Federalist",
+        "Necessary and Proper Clause"
+      ],
+      "answer": 0,
+      "explanation": "Legislative power is the authority to make laws.",
+      "hint": "Identify the exact historical term described by the definition, then eliminate terms from other events or concepts.",
+      "topic": "CS 6 Vocabulary"
+    },
+    {
+      "id": "v16",
+      "cs": "CS 6",
+      "prompt": "Which term matches this definition? Powers specifically listed in the Constitution",
+      "choices": [
+        "Enumerated powers",
+        "Checks and balances",
+        "Search and seizure",
+        "Anti-Federalist"
+      ],
+      "answer": 0,
+      "explanation": "Enumerated powers are expressly written into the Constitution.",
+      "hint": "Identify the exact historical term described by the definition, then eliminate terms from other events or concepts.",
+      "topic": "CS 6 Vocabulary"
+    },
+    {
+      "id": "v28",
+      "cs": "CS 7",
+      "prompt": "Which term matches this definition? The first ten amendments protecting liberties and limiting government",
+      "choices": [
+        "Checks and balances",
+        "Judicial power",
+        "Implied powers",
+        "Bill of Rights"
+      ],
+      "answer": 3,
+      "explanation": "The Bill of Rights consists of the Constitution's first ten amendments.",
+      "hint": "Identify the exact historical term described by the definition, then eliminate terms from other events or concepts.",
+      "topic": "CS 7 Vocabulary"
+    },
+    {
+      "id": "v04",
+      "cs": "CS 6",
+      "prompt": "Which term matches this definition? Separation of powers",
+      "choices": [
+        "Supremacy Clause",
+        "Separation of powers",
+        "Legislative power",
+        "Anti-Federalist"
+      ],
+      "answer": 1,
+      "explanation": "Separation of powers distributes major governmental functions among three branches.",
+      "hint": "Identify the exact historical term described by the definition, then eliminate terms from other events or concepts.",
+      "topic": "CS 6 Vocabulary"
+    },
+    {
+      "id": "v17",
+      "cs": "CS 6",
+      "prompt": "Which term matches this definition? Powers reasonably inferred from enumerated powers",
+      "choices": [
+        "Bill of Rights",
+        "Implied powers",
+        "Federalist Papers",
+        "Republic"
+      ],
+      "answer": 1,
+      "explanation": "Implied powers are not stated word-for-word but are reasonably derived from granted powers.",
+      "hint": "Identify the exact historical term described by the definition, then eliminate terms from other events or concepts.",
+      "topic": "CS 6 Vocabulary"
+    },
+    {
+      "id": "v12",
+      "cs": "CS 6",
+      "prompt": "Which term matches this definition? A legislature organized into two chambers",
+      "choices": [
+        "Bicameralism",
+        "Publius",
+        "Popular sovereignty",
+        "Implied powers"
+      ],
+      "answer": 0,
+      "explanation": "Congress is bicameral because it contains two chambers.",
+      "hint": "Identify the exact historical term described by the definition, then eliminate terms from other events or concepts.",
+      "topic": "CS 6 Vocabulary"
+    },
+    {
+      "id": "v22",
+      "cs": "CS 7",
+      "prompt": "Which term matches this definition? Essays defending the Constitution and urging ratification",
+      "choices": [
+        "Judicial power",
+        "Federalist Papers",
+        "Search and seizure",
+        "Checks and balances"
+      ],
+      "answer": 1,
+      "explanation": "The Federalist Papers were persuasive essays supporting ratification.",
+      "hint": "Identify the exact historical term described by the definition, then eliminate terms from other events or concepts.",
+      "topic": "CS 7 Vocabulary"
+    },
+    {
+      "id": "v11",
+      "cs": "CS 6",
+      "prompt": "Which term matches this definition? Interpreting law while deciding cases",
+      "choices": [
+        "Federalist Papers",
+        "Judicial power",
+        "Bill of Rights",
+        "Enumerated powers"
+      ],
+      "answer": 1,
+      "explanation": "Judicial power involves applying and interpreting law in legal cases.",
+      "hint": "Identify the exact historical term described by the definition, then eliminate terms from other events or concepts.",
+      "topic": "CS 6 Vocabulary"
+    },
+    {
+      "id": "v05",
+      "cs": "CS 6",
+      "prompt": "Which term matches this definition? Ways each branch can restrain the others",
+      "choices": [
+        "Federalist Papers",
+        "Executive power",
+        "Checks and balances",
+        "Enumerated powers"
+      ],
+      "answer": 2,
+      "explanation": "Checks and balances prevent one branch from exercising unchecked authority.",
+      "hint": "Identify the exact historical term described by the definition, then eliminate terms from other events or concepts.",
+      "topic": "CS 6 Vocabulary"
+    },
+    {
+      "id": "v26",
+      "cs": "CS 7",
+      "prompt": "Which term matches this definition? Fair legal procedures government must follow before depriving a person of life, liberty, or property",
+      "choices": [
+        "Legislative power",
+        "Due process of law",
+        "Federalism",
+        "Supremacy Clause"
+      ],
+      "answer": 1,
+      "explanation": "Due process requires government to follow fair and established legal procedures.",
+      "hint": "Identify the exact historical term described by the definition, then eliminate terms from other events or concepts.",
+      "topic": "CS 7 Vocabulary"
+    },
+    {
+      "id": "v07",
+      "cs": "CS 6",
+      "prompt": "Which term matches this definition? A fundamental framework establishing and limiting government",
+      "choices": [
+        "Bicameralism",
+        "Constitution",
+        "Standing army",
+        "Consent of the governed"
+      ],
+      "answer": 1,
+      "explanation": "A constitution creates the governmental framework, assigns powers, and places limits.",
+      "hint": "Identify the exact historical term described by the definition, then eliminate terms from other events or concepts.",
+      "topic": "CS 6 Vocabulary"
+    }
+  ]
+}</script><script>const assignment=JSON.parse(document.getElementById("assignment-data").textContent);window.BLOCK_CONFIG=assignment.config;window.BLOCK_QUESTIONS=assignment.questions;</script><script src="../../shared/core.js"></script><script src="../../shared/app.js"></script></body></html>
