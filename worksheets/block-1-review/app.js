@@ -1,80 +1,31 @@
-const APPS_SCRIPT_URL="https://script.google.com/macros/s/AKfycbxOkyzvD3SgH2O2VH1I5NAGU8aWANuIiqZPlJGzj5QX90DZluNZ0T9dVSNag-P_w5t9Yw/exec";
-const questions=window.BLOCK_QUESTIONS;
-const C=window.BLOCK_CONFIG;
-const IS_REVIEW=/REVIEW/i.test(C.assignmentKey)||/Review/i.test(C.title);
-const $=id=>document.getElementById(id);
-const freshState=()=>({answers:{},mastered:{},attempts:{},firstResponses:{},firstResponseAt:{},wrongTotal:0,currentIndex:0,firstStart:new Date().toISOString(),sessions:1,activeSeconds:0,awaySeconds:0,tabLeaves:0,events:[],questionSeconds:{},lastTick:Date.now(),status:"in progress"});
-let state=freshState(),saveTimer=null,advanceTimer=null,started=false;
-
-function init(){
-  $("pageTitle").textContent=C.title;$("pageDescription").textContent=C.description;$("practiceText").textContent=C.practice;
-  $("scoringText").textContent=IS_REVIEW?"Your first answer to every question is recorded for your score. Afterward, use feedback and hints until every question is mastered.":"Use feedback and hints until every term is mastered. All attempts and your accuracy remain recorded.";
-  $("startBtn").onclick=start;$("loadBtn").onclick=loadCloud;$("saveBtn").onclick=()=>cloudSave(true);$("resetBtn").onclick=resetAssignment;$("submitBtn").onclick=submit;
-  ["studentName","email"].forEach(id=>$(id).addEventListener("change",restoreLocal));$("period").addEventListener("change",saveLocal);
-  document.addEventListener("visibilitychange",()=>{tick();if(document.hidden)state.tabLeaves++;event(document.hidden?"leave":"return")});
-  setInterval(()=>{tick();updateStats();if(started)saveLocal()},1000);
-}
-function student(){return{name:$("studentName").value.trim(),period:$("period").value,email:$("email").value.trim().toLowerCase()}}
-function valid(show=true){const s=student(),ok=s.name&&s.period&&/^\S+@\S+\.\S+$/.test(s.email);if(!ok&&show)$("saveStatus").textContent="Enter full name, class period, and a valid school email first.";return ok}
-function storageKey(){return `${C.assignmentKey}|${student().email}`}
-function start(){if(!valid())return;restoreLocal();started=true;$("studentPanel").classList.add("hidden");$("workspace").classList.remove("hidden");goToFirstUnmastered();renderQuestion();queueCloudSave()}
-function currentQuestion(){return questions[state.currentIndex]}
-function goToFirstUnmastered(){const i=questions.findIndex(q=>!state.mastered[q.id]);state.currentIndex=i<0?questions.length:i}
-function renderQuestion(){
-  if(state.currentIndex>=questions.length){showCompletion();return}
-  const q=currentQuestion(),letters=["A","B","C","D"];
-  $("questionCard").innerHTML=`<div class="qmeta"><span>Question ${state.currentIndex+1} of ${questions.length}</span><span>${safe(q.cs)}</span></div><h2>${safe(q.topic||q.cs)}</h2><p class="prompt">${safe(q.prompt)}</p><div class="choices">${q.choices.map((choice,i)=>`<button class="choice" data-choice="${i}"><span class="choice-letter">${letters[i]}.</span><span>${safe(choice)}</span></button>`).join("")}</div><div id="feedback" class="feedback" role="status"></div>${q.source?`<div class="source-box"><a href="${q.source}" target="_blank" rel="noopener">Open supporting source ↗</a>${q.where?`<p><strong>Where to look:</strong> ${safe(q.where)}</p>`:""}</div>`:""}`;
-  document.querySelectorAll("[data-choice]").forEach(b=>b.onclick=()=>answer(Number(b.dataset.choice),b));updateStats();
-}
-function answer(choice,button){
-  if(advanceTimer)return;const q=currentQuestion(),f=$("feedback"),now=new Date().toISOString();
-  if(state.firstResponses[q.id]===undefined){state.firstResponses[q.id]=choice;state.firstResponseAt[q.id]=now}
-  state.answers[q.id]=choice;state.attempts[q.id]=(state.attempts[q.id]||0)+1;
-  if(choice===q.answer){
-    state.mastered[q.id]=true;button.classList.add("correct");document.querySelectorAll("[data-choice]").forEach(b=>b.disabled=true);
-    f.className="feedback good";f.innerHTML=`<strong>Correct.</strong> ${safe(q.explanation)}<span class="advance-note">Advancing…</span>`;event("correct",q.id,choice);saveLocal();updateStats();queueCloudSave();
-    advanceTimer=setTimeout(()=>{advanceTimer=null;state.currentIndex++;while(state.currentIndex<questions.length&&state.mastered[questions[state.currentIndex].id])state.currentIndex++;renderQuestion()},1200);
-  }else{
-    state.wrongTotal++;button.classList.add("wrong");setTimeout(()=>button.classList.remove("wrong"),500);f.className="feedback bad";f.innerHTML=`<strong>Not yet.</strong> Hint: ${safe(q.hint||"Eliminate choices that do not match the question, then try again.")}`;event("wrong",q.id,choice);saveLocal();updateStats();queueCloudSave();
-  }
-}
-function firstCorrect(){return questions.filter(q=>Number(state.firstResponses[q.id])===Number(q.answer)).length}
-function masteredCount(){return questions.filter(q=>state.mastered[q.id]).length}
-function totalAttempts(){return Object.values(state.attempts).reduce((a,b)=>a+(Number(b)||0),0)}
-function updateStats(){
-  const mastered=masteredCount(),attempts=totalAttempts(),accuracy=attempts?Math.round(mastered/attempts*100):100;
-  $("progressStat").textContent=`${mastered} / ${questions.length}`;$("scoreLabel").textContent=IS_REVIEW?"First-attempt score":"Accuracy";$("scoreStat").textContent=IS_REVIEW?`${firstCorrect()} / ${Object.keys(state.firstResponses).length}`:`${accuracy}%`;$("runtimeStat").textContent=formatTime(state.activeSeconds);
-}
-function showCompletion(){
-  started=false;state.status="completed";state.completedAt=state.completedAt||new Date().toISOString();$("workspace").classList.add("hidden");$("completion").classList.remove("hidden");
-  const accuracy=totalAttempts()?Math.round(questions.length/totalAttempts()*100):100;
-  $("completionSummary").textContent=IS_REVIEW?`Mastery ticket earned: ${questions.length} of ${questions.length} mastered. First-attempt score: ${firstCorrect()} of ${questions.length}. Corrections do not replace that score.`:`Mastery ticket earned: ${questions.length} of ${questions.length} terms mastered in ${totalAttempts()} attempts (${accuracy}% accuracy).`;
-  saveLocal();queueCloudSave();
-}
-function payload(){
-  tick();const mastered=masteredCount(),fc=firstCorrect(),attempts=totalAttempts(),accuracy=attempts?Math.round(mastered/attempts*100):100;
-  return{assignmentKey:C.assignmentKey,assignmentTitle:C.title,course:"American Studies Phase II",assignmentType:IS_REVIEW?"review":"vocabulary",student:student(),state:{...state},answers:{...state.answers},mastered:{...state.mastered},firstResponses:{...state.firstResponses},score:IS_REVIEW?fc:mastered,total:questions.length,percent:IS_REVIEW?Math.round(fc/questions.length*100):Math.round(mastered/questions.length*100),masteryScore:mastered,masteryPercent:Math.round(mastered/questions.length*100),firstAttemptScore:fc,firstAttemptPercent:Math.round(fc/questions.length*100),attemptCount:attempts,accuracy,wrongAttempts:state.wrongTotal,updatedAt:new Date().toISOString()}
-}
-function saveLocal(){if(student().email)localStorage.setItem(storageKey(),JSON.stringify(payload()))}
-function restoreLocal(){if(!student().email)return;const raw=localStorage.getItem(storageKey());if(raw)try{mergeDraft(JSON.parse(raw));$("saveStatus").textContent="Saved work restored on this device."}catch{}}
-function mergeDraft(d){
-  if(!d)return;const s=d.state||d;
-  Object.assign(state.mastered,s.mastered||d.mastered||{});
-  for(const [id,v] of Object.entries(s.answers||d.answers||{}))if(state.answers[id]===undefined)state.answers[id]=v;
-  for(const [id,v] of Object.entries(s.attempts||{}))state.attempts[id]=Math.max(state.attempts[id]||0,Number(v)||0);
-  const remoteFirst=s.firstResponses||d.firstResponses||{},remoteAt=s.firstResponseAt||{};
-  for(const [id,v] of Object.entries(remoteFirst)){const localAt=state.firstResponseAt[id],cloudAt=remoteAt[id];if(state.firstResponses[id]===undefined||(cloudAt&&(!localAt||cloudAt<localAt))){state.firstResponses[id]=v;state.firstResponseAt[id]=cloudAt||localAt||""}}
-  state.wrongTotal=Math.max(state.wrongTotal||0,s.wrongTotal||d.wrongAttempts||0);state.activeSeconds=Math.max(state.activeSeconds||0,s.activeSeconds||0);state.awaySeconds=Math.max(state.awaySeconds||0,s.awaySeconds||0);state.tabLeaves=Math.max(state.tabLeaves||0,s.tabLeaves||0);state.firstStart=s.firstStart||state.firstStart;state.events=mergeEvents(state.events,s.events);state.questionSeconds=mergeMax(state.questionSeconds,s.questionSeconds);goToFirstUnmastered();updateStats();
-}
-function mergeEvents(a=[],b=[]){const m=new Map();[...a,...(b||[])].forEach(x=>m.set(`${x.at}|${x.type}|${x.question||""}|${x.choice??""}`,x));return [...m.values()].sort((x,y)=>String(x.at).localeCompare(String(y.at))).slice(-500)}
-function mergeMax(a={},b={}){const out={...a};for(const[k,v]of Object.entries(b||{}))out[k]=Math.max(out[k]||0,Number(v)||0);return out}
-function queueCloudSave(){clearTimeout(saveTimer);saveTimer=setTimeout(()=>cloudSave(false),750)}
-async function cloudSave(manual){if(!valid(false))return;saveLocal();try{await fetch(APPS_SCRIPT_URL,{method:"POST",mode:"no-cors",headers:{"Content-Type":"application/x-www-form-urlencoded"},body:new URLSearchParams({action:"save",payload:JSON.stringify(payload())})});$("saveStatus").textContent="Saved on this device and sent to the teacher record."}catch{if(manual)$("saveStatus").textContent="Saved on this device; cloud save could not be confirmed."}}
-function loadCloud(){if(!valid())return;const cb=`load_${Date.now()}`,script=document.createElement("script");window[cb]=r=>{try{if(r&&r.found)mergeDraft(r.payload);saveLocal();$("saveStatus").textContent=r&&r.found?"Previous work merged safely.":"No cloud draft was found."}finally{delete window[cb];script.remove()}};script.src=`${APPS_SCRIPT_URL}?action=load&assignmentKey=${encodeURIComponent(C.assignmentKey)}&email=${encodeURIComponent(student().email)}&callback=${cb}`;script.onerror=()=>{$("saveStatus").textContent="Could not load the cloud draft.";delete window[cb];script.remove()};document.body.appendChild(script)}
-async function resetAssignment(){if(!valid())return;if(!confirm("Reset this assignment? This clears saved answers, attempts, scores, and mastery for this assignment only."))return;localStorage.removeItem(storageKey());state=freshState();await fetch(APPS_SCRIPT_URL,{method:"POST",mode:"no-cors",headers:{"Content-Type":"application/x-www-form-urlencoded"},body:new URLSearchParams({action:"reset",course:"American Studies Phase II",assignmentKey:C.assignmentKey,email:student().email,payload:JSON.stringify({course:"American Studies Phase II",assignmentKey:C.assignmentKey,student:student()})})}).catch(()=>{});location.reload()}
-async function submit(){if(!valid()||masteredCount()!==questions.length)return;state.status="submitted";state.submittedAt=new Date().toISOString();await cloudSave(true);$("submitStatus").textContent="Submitted successfully. Your mastery ticket and recorded performance have been saved.";$("submitBtn").disabled=true}
-function tick(){const now=Date.now(),sec=Math.min(15,Math.max(0,(now-state.lastTick)/1000));if(started){if(document.hidden)state.awaySeconds+=sec;else state.activeSeconds+=sec;const q=currentQuestion();if(q)state.questionSeconds[q.id]=(state.questionSeconds[q.id]||0)+sec}state.lastTick=now}
-function event(type,question="",choice=""){state.events.push({type,question,choice,at:new Date().toISOString()});state.events=state.events.slice(-500)}
-function formatTime(s){s=Math.max(0,Math.floor(s||0));const m=Math.floor(s/60),sec=s%60;return `${m}:${String(sec).padStart(2,"0")}`}
-function safe(v){return String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
-init();
+'use strict';
+const APPS_SCRIPT_URL="https://script.google.com/macros/s/AKfycbxENUBm5pd966tRn1g9R7HH0zSXcEI10LGLivzQzN0pn6b0ytZHJdV8HU9i0ihYtHJW/exec";
+const C=window.BLOCK_CONFIG,Q=window.BLOCK_QUESTIONS,K=PhaseCore,$=id=>document.getElementById(id);
+let wasHidden=document.hidden;
+let state=null,started=false,locked=false,timer=null,last=Date.now(),currentId=null,cloudTimer;
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const who=()=>({name:$('studentName').value.trim(),period:$('period').value,email:$('email').value.trim().toLowerCase()});
+const key=()=>`${C.assignmentKey}|${who().email}`;
+const run=()=>state.runs.find(r=>r.id===state.currentRun);
+const result=()=>K.stats(run(),Q,C.type);
+function valid(){if(!$('identity').reportValidity())return false;return true}
+function notice(t){$('saveStatus').textContent=t}
+function save(){if(!state)return;tick();try{localStorage.setItem(key(),JSON.stringify(state));localStorage.setItem(C.assignmentKey+'|identity',JSON.stringify(who()));notice('Progress saved on this device.')}catch{notice('Device storage unavailable. Download a progress file before closing.')}}
+function loadLocal(){try{const v=localStorage.getItem(key());if(v)state=K.merge(state,JSON.parse(v),Q,C.assignmentKey)}catch(e){notice('Could not restore device save: '+e.message)}}
+function begin(){if(!valid())return;state=null;loadLocal();if(!state)state={version:2,assignmentKey:C.assignmentKey,student:who(),firstStart:new Date().toISOString(),runs:[],currentRun:null};if(!state.runs.length){const r=K.newRun(Q);state.runs.push(r);state.currentRun=r.id}else run().sessions++;state.student=who();started=true;last=Date.now();$('identity').hidden=true;$('workspace').hidden=false;render();save()}
+function render(){clearTimeout(timer);locked=false;const s=result();$('stats').textContent=`${s.mastered.length} / ${Q.length} mastered · First answers ${s.firstCorrect} / ${Object.keys(s.first).length} · ${s.attempts} attempts · Run ${state.runs.length}`;$('runStatus').textContent=C.type==='review'?(s.failed?'This run cannot earn a ticket. Continue practicing or start a new run.':'Ticket requires every first answer correct in this run.'):'Correct every question to earn your ticket. Your first score stays recorded.';
+currentId=run().order.find(id=>!s.mastered.includes(id));if(!currentId){complete();return}$('ticket').hidden=true;$('questionCard').hidden=false;const q=Q.find(x=>x.id===currentId);$('questionCard').innerHTML=`<p class="eyebrow">Question ${s.mastered.length+1} of ${Q.length} · ${esc(q.cs)}</p><h2 id="prompt" tabindex="-1">${esc(q.prompt)}</h2><div class="choices">${run().options[q.id].map((o,i)=>`<button class="choice" data-option="${o}"><b>${'ABCD'[i]}</b><span>${esc(q.choices[o])}</span></button>`).join('')}</div><p id="feedback" role="status" aria-live="polite"></p>${C.type==='introduction'?`<aside><a href="${esc(q.source)}" target="_blank" rel="noopener">Read the supporting source ↗</a><p><b>Where to look:</b> ${esc(q.where)}</p></aside>`:''}`;
+$('questionCard').querySelectorAll('[data-option]').forEach(b=>b.onclick=()=>answer(Number(b.dataset.option),b));$('prompt').focus()}
+function answer(choice,button){if(locked)return;tick();const q=Q.find(q=>q.id===currentId);run().events.push({id:K.uid(),seq:run().events.length,q:q.id,choice,at:new Date().toISOString()});const latest=result();$('stats').textContent=`${latest.mastered.length} / ${Q.length} mastered · First answers ${latest.firstCorrect} / ${Object.keys(latest.first).length} · ${latest.attempts} attempts · Run ${state.runs.length}`;if(choice===q.answer){locked=true;document.querySelectorAll('[data-option]').forEach(b=>b.disabled=true);$('feedback').textContent='Correct. '+q.explanation;button.classList.add('correct');save();timer=setTimeout(render,4000)}else{$('feedback').textContent=C.type!=='review'?'Reconsider: '+q.hint:'Incorrect. '+q.explanation+' This run cannot earn a completion ticket; corrections remain practice.';button.classList.add('wrong');$('runStatus').textContent=C.type==='review'?'This run cannot earn a ticket. Start a new run when ready.':'Try again. Your original first answer stays recorded.';save()}clearTimeout(cloudTimer);cloudTimer=setTimeout(()=>send(false),1500)}
+function complete(){tick();const s=result();run().completedAt=run().completedAt||new Date().toISOString();started=false;$('questionCard').hidden=true;$('ticket').hidden=false;const cumulative=state.runs.reduce((n,r)=>n+r.events.length,0);const first=K.stats(state.runs[0],Q,C.type);$('ticket').innerHTML=s.success?`<p class="eyebrow">COMPLETION CERTIFICATE</p><h2 class="student">${esc(state.student.name)}</h2><h3>${esc(C.title)}</h3><div class="total">100%<span>PERFECT RUN</span></div><p>Period ${esc(state.student.period)} · ${esc(new Date(run().completedAt).toLocaleString())}</p><button id="submitRecord">Send completion record</button><button onclick="window.print()" class="secondary">Print certificate</button>`:`<p class="eyebrow">PRACTICE RECORD — NO CERTIFICATE</p><p>Start a new reshuffled run to attempt first-answer mastery.</p>`;if(s.success)$('submitRecord').onclick=()=>send(true);save()}
+function restart(){if(!state)return;if(!confirm('Start a new reshuffled run? All previous runs and attempts will remain recorded.'))return;clearTimeout(timer);tick();const r=K.newRun(Q);state.runs.push(r);state.currentRun=r.id;started=true;last=Date.now();save();render()}
+function tick(){const now=Date.now(),sec=Math.max(0,(now-last)/1000);last=now;if(!started||!state||locked){wasHidden=document.hidden;return}const r=run();if(wasHidden)r.awaySeconds+=sec;else{r.activeSeconds+=sec;if(currentId)r.questionSeconds[currentId]=(r.questionSeconds[currentId]||0)+sec}wasHidden=document.hidden}
+function payload(){tick();const r=run(),s=result(),all=state.runs,cumulative=all.reduce((n,r)=>n+r.events.length,0);return{assignmentKey:C.assignmentKey,assignmentTitle:C.title,course:'American Studies Phase II',assignmentType:C.type,student:state.student,state:structuredClone(state),answers:Object.fromEntries(r.events.map(e=>[e.q,e.choice])),mastered:Object.fromEntries(s.mastered.map(id=>[id,true])),firstResponses:s.first,score:s.firstCorrect,total:Q.length,percent:Math.round(s.firstCorrect/Q.length*100),masteryScore:s.mastered.length,masteryPercent:Math.round(s.mastered.length/Q.length*100),firstAttemptScore:s.firstCorrect,firstAttemptPercent:Math.round(s.firstCorrect/Q.length*100),originalFirstAttemptScore:K.stats(all[0],Q,C.type).firstCorrect,attemptCount:cumulative,totalAttempts:cumulative,currentRunAttempts:s.attempts,cumulativeAttempts:cumulative,wrongAttempts:all.reduce((n,r)=>n+r.events.filter(e=>Q.find(q=>q.id===e.q)?.answer!==e.choice).length,0),firstStart:state.firstStart,endTime:r.completedAt||null,elapsedSeconds:(Date.now()-Date.parse(state.firstStart))/1000,activeSeconds:all.reduce((n,r)=>n+r.activeSeconds,0),awaySeconds:all.reduce((n,r)=>n+r.awaySeconds,0),tabLeaves:all.reduce((n,r)=>n+r.tabLeaves,0),copyCount:all.reduce((n,r)=>n+r.copyCount,0),pasteCount:all.reduce((n,r)=>n+r.pasteCount,0),questionSeconds:r.questionSeconds,sessions:all.reduce((n,r)=>n+r.sessions,0),runs:all.length,successfulRun:s.success,completionResult:s.success?'completed':s.done?'practice only':'in progress',updatedAt:new Date().toISOString()}}
+async function send(manual){if(!state)return;save();try{await fetch(APPS_SCRIPT_URL,{method:'POST',mode:'no-cors',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams({action:'save',payload:JSON.stringify(payload())})});notice('Saved on device. Record sent; server receipt cannot be confirmed by this browser.')}catch{notice('Saved on device. Network send failed; download progress and retry later.')}}
+function download(){if(!state){notice('Start or continue before downloading progress.');return}save();const blob=new Blob([JSON.stringify(state,null,2)],{type:'application/json'}),a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=C.assignmentKey+'-progress.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}
+function applyLoaded(d){const incoming=d.state||d;K.validate(incoming,Q,C.assignmentKey);if(incoming.student.email!==who().email)throw Error('Saved email does not match.');loadLocal();state=K.merge(state,incoming,Q,C.assignmentKey);state.student=who();save();notice('Progress restored, including previous runs. Press Start / Continue.');}
+function cloudLoad(){if(!valid())return;const cb='phaseLoad_'+Date.now(),script=document.createElement('script');let timeout;function clean(){clearTimeout(timeout);delete window[cb];script.remove()}window[cb]=r=>{try{if(r?.found)applyLoaded(r.payload);else notice('No server draft found. Device progress is available through Start / Continue.')}catch(e){notice('Server draft could not be loaded: '+e.message)}finally{clean()}};script.src=APPS_SCRIPT_URL+'?'+new URLSearchParams({action:'load',assignmentKey:C.assignmentKey,email:who().email,callback:cb});script.onerror=()=>{clean();notice('Server load failed. Use a device save or progress file.')};timeout=setTimeout(()=>{clean();notice('Server load timed out. Use a device save or progress file.')},12000);document.body.append(script)}
+$('title').textContent=C.title;document.title=C.title;$('description').textContent=C.type==='review'?'30 questions · Independent mastery · Every first answer must be correct in one run.':`${Q.length} questions · ${C.type==='vocabulary'?'Vocabulary practice':'Supported introduction'} · Correct every question; first answers remain recorded.`;
+$('identity').onsubmit=e=>{e.preventDefault();begin()};$('restart').onclick=restart;$('save').onclick=()=>send(true);$('download').onclick=download;$('loadCloud').onclick=cloudLoad;$('loadFile').onchange=async e=>{if(!valid())return;const startButton=$('identity').querySelector('[type=submit]');startButton.disabled=true;try{applyLoaded(JSON.parse(await e.target.files[0].text()))}catch(err){notice('Progress file could not be loaded: '+err.message)}e.target.value='';startButton.disabled=false};
+try{const v=JSON.parse(localStorage.getItem(C.assignmentKey+'|identity'));if(v){$('studentName').value=v.name;$('email').value=v.email;$('period').value=v.period}}catch{}
+document.addEventListener('visibilitychange',()=>{tick();if(state&&started&&document.hidden)run().tabLeaves++;save()});for(const ev of ['copy','paste'])document.addEventListener(ev,()=>{if(state&&started){run()[ev+'Count']++;save()}});window.addEventListener('pagehide',save);setInterval(()=>{tick();if(started)save()},5000);
